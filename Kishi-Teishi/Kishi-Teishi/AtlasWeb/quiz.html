@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>3D Bone Landmark Quiz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body, html {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: transparent;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      touch-action: none;
+    }
+    #canvas-container {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+    #pins-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 10;
+    }
+    /* Pin Marker Styles */
+    .pin {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      pointer-events: auto;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s ease;
+      touch-action: manipulation;
+      padding: 4px;
+    }
+    .pin:active {
+      transform: translate(-50%, -50%) scale(0.92);
+    }
+    .pin-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #1e293b;
+      border: 3px solid #ffffff;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      position: relative;
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .pin-badge::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2px solid rgba(51, 65, 85, 0.4);
+      animation: pulse 2.4s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .pin-label {
+      display: none !important;
+    }
+    /* Pin States */
+    .pin.selected .pin-badge {
+      background: #2563eb;
+      transform: scale(1.22);
+      box-shadow: 0 0 20px rgba(37, 99, 235, 0.7);
+      border-color: #ffffff;
+    }
+    .pin.correct .pin-badge {
+      background: #10b981;
+      transform: scale(1.3);
+      box-shadow: 0 0 24px rgba(16, 185, 129, 0.9);
+      border-color: #ffffff;
+    }
+    .pin.incorrect .pin-badge {
+      background: #ef4444;
+      opacity: 0.85;
+      border-color: #ffffff;
+    }
+    .pin.obscured {
+      opacity: 0.35;
+    }
+    /* Quick View Controls */
+    .quick-controls {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      z-index: 20;
+    }
+    .control-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      color: #334155;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      touch-action: manipulation;
+    }
+    .control-btn:active {
+      transform: scale(0.92);
+      background: #e2e8f0;
+    }
+    .status-toast {
+      display: none !important;
+    }
+    .loading-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      z-index: 50;
+      transition: opacity 0.4s ease;
+    }
+    .spinner {
+      width: 36px;
+      height: 44px;
+      border: 3px solid #e2e8f0;
+      border-top-color: #3b82f6;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading" class="loading-overlay">
+    <div class="spinner"></div>
+    <div id="loading-text" style="font-size: 13px; color: #64748b; font-weight: 600;">3D骨格モデルを準備中...</div>
+  </div>
+
+  <div id="canvas-container"></div>
+  <svg id="leaders" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:9"></svg>
+  <div id="pins-container"></div>
+
+  <div class="quick-controls">
+    <button class="control-btn" id="btn-front" title="前面">前</button>
+    <button class="control-btn" id="btn-back" title="後面">後</button>
+    <button class="control-btn" id="btn-reset" title="斜め">¾</button>
+  </div>
+
+  <script type="module">
+    import * as THREE from "./three.module.js";
+    import { OrbitControls } from "./OrbitControls.js";
+
+    // 1. Bone Groups Definition (All Bones)
+    const BONE_GROUPS = {
+      "shoulder": {
+        parts: ["Scapula.r", "Humerus.r", "Clavicle.r"],
+        center: [-0.155, 1.256, -0.039],
+        dist: 0.60
+      },
+      "forearm": {
+        parts: ["Radius.r", "Ulna.r", "Humerus.r"],
+        center: [-0.243, 0.984, -0.013],
+        dist: 0.52
+      },
+      "pelvis": {
+        parts: ["Hip bone.r", "Sacrum", "Femur.r"],
+        center: [-0.070, 0.902, -0.015],
+        dist: 0.52
+      },
+      "femur_knee": {
+        parts: ["Femur.r", "Patella.r", "Hip bone.r", "Tibia.r"],
+        center: [-0.090, 0.646, -0.017],
+        dist: 0.74
+      },
+      "crus_foot": {
+        parts: ["Tibia.r", "Fibula.r", "Patella.r", "Calcaneus.r", "Talus.r"],
+        center: [-0.090, 0.226, -0.036],
+        dist: 0.71
+      },
+      "thorax_spine": {
+        parts: ["Manubrium of sternum", "Body of sternum", "Xiphoid process", "First rib.r", "Second rib.r", "Third rib.r", "Fourth rib.r", "Fifth rib.r", "Vertebra L5", "Sacrum"],
+        center: [0.001, 1.170, 0.034],
+        dist: 0.71
+      },
+      "skull_mandible": {
+        parts: ["Mandible", "Frontal bone", "Occipital bone", "Temporal bone.r", "Parietal bone.r"],
+        center: [0.002, 1.574, 0.004],
+        dist: 0.36
+      }
+    };
+
+    // 2. Comprehensive 3D Anatomical Landmarks Map (43 Landmarks)
+    // 骨指標の座標は landmarks.json（Swift側の出題データと共通）から読み込む
+    const LANDMARKS_MAP = {};
+
+    let activeLandmarks = [
+      { id: "supraspinous", label: "A" },
+      { id: "infraspinous", label: "B" },
+      { id: "subscapular-fossa", label: "C" }
+    ];
+    let selectedLandmarkID = null;
+    let quizState = "answering"; // answering, correct, incorrect
+    let currentBoneGroup = "shoulder";
+    let atlas = null;
+
+    const container = document.getElementById("canvas-container");
+    const pinsContainer = document.getElementById("pins-container");
+    const loadingEl = document.getElementById("loading");
+    const loadingText = document.getElementById("loading-text");
+
+    // 3. Scene & Renderer
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, window.innerWidth / window.innerHeight, 0.01, 20);
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.1;
+    container.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.08;
+    controls.minDistance = 0.15;
+    controls.maxDistance = 1.4;
+
+    // Lights
+    scene.add(new THREE.AmbientLight(0xffffff, 1.5));
+    const keyLight = new THREE.DirectionalLight(0xfffaf0, 2.2);
+    keyLight.position.set(-1.5, 3.0, 2.5);
+    scene.add(keyLight);
+
+    const rimLight = new THREE.DirectionalLight(0xe0f2fe, 1.8);
+    rimLight.position.set(1.5, 2.0, -2.5);
+    scene.add(rimLight);
+
+    const boneMat = new THREE.MeshStandardMaterial({
+      color: 0xf4f1e8,
+      roughness: 0.50,
+      metalness: 0.04,
+      side: THREE.DoubleSide
+    });
+
+    let boneGroup = new THREE.Group();
+    scene.add(boneGroup);
+
+    // 4. Chunk Buffer Cache & Geometry Loader
+    const chunkCache = new Map();
+
+    async function getChunkBuffer(chunkIdx) {
+      if (chunkCache.has(chunkIdx)) return chunkCache.get(chunkIdx);
+      const res = await fetch(`/models/body-${chunkIdx}.bin`);
+      if (!res.ok) {
+        throw new Error(`Failed to load body-${chunkIdx}.bin (status: ${res.status})`);
+      }
+      const buf = await res.arrayBuffer();
+      chunkCache.set(chunkIdx, buf);
+      return buf;
+    }
+
+    let pendingView = "three-quarter-front";
+
+    async function switchBoneGroup(groupName) {
+      const groupKey = BONE_GROUPS[groupName] ? groupName : "shoulder";
+      currentBoneGroup = groupKey;
+      if (!atlas) return;
+
+      const cfg = BONE_GROUPS[groupKey];
+
+      // Clear existing meshes
+      while (boneGroup.children.length > 0) {
+        const obj = boneGroup.children[0];
+        if (obj.geometry) obj.geometry.dispose();
+        boneGroup.remove(obj);
+      }
+
+      for (const pName of cfg.parts) {
+        const p = atlas.parts.find(x => x.name === pName);
+        if (!p) continue;
+        try {
+          const buffer = await getChunkBuffer(p.chunk);
+          const geom = new THREE.BufferGeometry();
+          geom.setAttribute("position", new THREE.BufferAttribute(new Float32Array(buffer, p.positions, p.vertexCount * 3), 3));
+          geom.setAttribute("normal", new THREE.BufferAttribute(new Int16Array(buffer, p.normals, p.vertexCount * 3), 3, true));
+          geom.setIndex(new THREE.BufferAttribute(new Uint32Array(buffer, p.indices, p.indexCount), 1));
+          const mesh = new THREE.Mesh(geom, boneMat);
+          mesh.name = p.name;
+          boneGroup.add(mesh);
+        } catch (e) {
+          console.warn("Failed loading part:", pName, e);
+        }
+      }
+
+      controls.target.set(cfg.center[0], cfg.center[1], cfg.center[2]);
+      controls.update();
+    }
+
+    async function initAtlas() {
+      try {
+        const lmRes = await fetch("/landmarks.json");
+        for (const lm of await lmRes.json()) LANDMARKS_MAP[lm.id] = lm;
+        const atlasRes = await fetch("/models/atlas.json");
+        atlas = await atlasRes.json();
+        await switchBoneGroup(currentBoneGroup);
+
+        if (loadingEl) {
+          loadingEl.style.opacity = "0";
+          setTimeout(() => loadingEl.remove(), 400);
+        }
+        setCameraView(pendingView);
+        updatePins();
+      } catch (err) {
+        console.error("Failed to load atlas:", err);
+        if (loadingEl) {
+          loadingEl.innerHTML = '<div style="color:#ef4444;font-size:13px;padding:20px;">3Dモデルの読み込みに失敗しました</div>';
+        }
+      }
+    }
+    initAtlas();
+
+    // 5. Camera Views with Bone-Centered Focus
+    function setCameraView(view) {
+      const cfg = BONE_GROUPS[currentBoneGroup] || BONE_GROUPS["shoulder"];
+      const cx = cfg.center[0], cy = cfg.center[1], cz = cfg.center[2];
+      const dist = cfg.dist || 0.44;
+
+      if (view === "back") {
+        camera.position.set(cx, cy + 0.03, cz - dist);
+      } else if (view === "front") {
+        camera.position.set(cx - 0.02, cy + 0.02, cz + dist);
+      } else if (view === "three-quarter-back") {
+        camera.position.set(cx + 0.12, cy + 0.05, cz - dist * 0.92);
+      } else if (view === "three-quarter-front") {
+        camera.position.set(cx - 0.12, cy + 0.04, cz + dist * 0.92);
+      }
+      controls.target.set(cx, cy, cz);
+      controls.update();
+    }
+
+    document.getElementById("btn-front").addEventListener("click", () => setCameraView("three-quarter-front"));
+    document.getElementById("btn-back").addEventListener("click", () => setCameraView("three-quarter-back"));
+    document.getElementById("btn-reset").addEventListener("click", () => setCameraView("three-quarter-back"));
+
+    // 6. 3D Pin Rendering (Alphabet Only)
+    function updatePins() {
+      pinsContainer.innerHTML = "";
+      activeLandmarks.forEach((lm, index) => {
+        const info = LANDMARKS_MAP[lm.id] || { name: lm.name || lm.id, pos: [-0.15, 1.35, -0.04] };
+        const pin = document.createElement("div");
+        pin.className = "pin";
+        pin.id = `pin-${lm.id}`;
+
+        if (selectedLandmarkID === lm.id) pin.classList.add("selected");
+        if (quizState === "correct" && lm.id === window.currentCorrectID) pin.classList.add("correct");
+        if (quizState === "incorrect" && selectedLandmarkID === lm.id) pin.classList.add("incorrect");
+        if (quizState === "incorrect" && lm.id === window.currentCorrectID) pin.classList.add("correct");
+
+        const letter = String.fromCharCode(65 + index); // A, B, C...
+        pin.innerHTML = `
+          <div class="pin-badge">${letter}</div>
+        `;
+
+        pin.addEventListener("click", (e) => {
+          e.stopPropagation();
+          selectLandmark(lm.id);
+        });
+
+        pinsContainer.appendChild(pin);
+      });
+    }
+
+    function selectLandmark(id) {
+      if (quizState !== "answering") return;
+      selectedLandmarkID = id;
+      updatePins();
+
+      // Notify Swift
+      if (window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.acuBridge) {
+        window.webkit.messageHandlers.acuBridge.postMessage({
+          type: "LANDMARK_SELECTED",
+          landmarkId: id
+        });
+      }
+    }
+
+    const tempV = new THREE.Vector3();
+    const camDir = new THREE.Vector3();
+
+    const leaders = document.getElementById("leaders");
+    const MIN_GAP = 50;   // ピンの中心どうしの最小距離(px)。バッジは44px
+    function positionPins() {
+      camera.getWorldDirection(camDir);
+      const items = [];
+      activeLandmarks.forEach((lm) => {
+        const pinEl = document.getElementById(`pin-${lm.id}`);
+        const info = LANDMARKS_MAP[lm.id];
+        if (!pinEl || !info) return;
+        tempV.set(info.pos[0], info.pos[1], info.pos[2]);
+        tempV.project(camera);
+        if (tempV.z > 1.0) { pinEl.style.display = "none"; return; }
+        pinEl.style.display = "flex";
+        if (info.normal) {
+          const dot = new THREE.Vector3(...info.normal).dot(camDir);
+          pinEl.classList.toggle("obscured", dot > 0.18);
+        }
+        const x = (tempV.x * 0.5 + 0.5) * window.innerWidth, y = (-tempV.y * 0.5 + 0.5) * window.innerHeight;
+        items.push({ el: pinEl, ax: x, ay: y, x, y });
+      });
+      // 押し離し(数回の反復)
+      for (let it = 0; it < 12; it++) {
+        for (let i = 0; i < items.length; i++) for (let j = i + 1; j < items.length; j++) {
+          const p = items[i], q = items[j];
+          let dx = q.x - p.x, dy = q.y - p.y, d = Math.hypot(dx, dy);
+          if (d >= MIN_GAP) continue;
+          if (d < 0.01) { dx = 1; dy = 0; d = 1; }
+          const push = (MIN_GAP - d) / 2;
+          p.x -= dx / d * push; p.y -= dy / d * push; q.x += dx / d * push; q.y += dy / d * push;
+        }
+      }
+      let svg = "";
+      for (const p of items) {
+        p.x = Math.min(window.innerWidth - 26, Math.max(26, p.x));
+        p.y = Math.min(window.innerHeight - 26, Math.max(26, p.y));
+        p.el.style.left = `${p.x}px`;
+        p.el.style.top = `${p.y}px`;
+        if (Math.hypot(p.x - p.ax, p.y - p.ay) > 6) {
+          svg += `<line x1="${p.ax}" y1="${p.ay}" x2="${p.x}" y2="${p.y}" stroke="#1e293b" stroke-width="2" opacity=".55"/>`;
+        }
+        svg += `<circle cx="${p.ax}" cy="${p.ay}" r="4" fill="#1e293b" stroke="#fff" stroke-width="1.5"/>`;
+      }
+      leaders.innerHTML = svg;
+    }
+
+    // 7. Swift Bridge API
+    window.setQuestion = async function(landmarks, correctId, defaultView, boneGroup) {
+      activeLandmarks = landmarks;
+      window.currentCorrectID = correctId;
+      selectedLandmarkID = null;
+      quizState = "answering";
+
+      const targetGroup = boneGroup || (LANDMARKS_MAP[correctId]?.boneGroup) || "shoulder";
+      currentBoneGroup = targetGroup;
+      pendingView = defaultView === "back" ? "three-quarter-back" : "three-quarter-front";
+
+      if (atlas) {
+        await switchBoneGroup(targetGroup);
+        setCameraView(pendingView);
+      }
+
+      updatePins();
+    };
+
+    window.showAnswer = function(selectedId, correctId, isCorrect) {
+      selectedLandmarkID = selectedId;
+      window.currentCorrectID = correctId;
+      quizState = isCorrect ? "correct" : "incorrect";
+      updatePins();
+
+      const info = LANDMARKS_MAP[correctId];
+      if (info && info.view === "front") {
+        setCameraView("three-quarter-front");
+      } else {
+        setCameraView("three-quarter-back");
+      }
+    };
+
+    window.resetQuiz = function() {
+      selectedLandmarkID = null;
+      quizState = "answering";
+      updatePins();
+    };
+
+    // 8. Render Loop
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      positionPins();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    updatePins();
+  </script>
+</body>
+</html>

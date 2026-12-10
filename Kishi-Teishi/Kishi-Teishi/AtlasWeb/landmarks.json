@@ -1,0 +1,762 @@
+[
+ {
+  "id": "supraspinous",
+  "name": "棘上窩",
+  "subtitle": "肩甲骨後面",
+  "muscle": "棘上筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1038,
+   1.3943,
+   -0.0547
+  ],
+  "normal": [
+   -0.676,
+   0.596,
+   -0.433
+  ],
+  "view": "back"
+ },
+ {
+  "id": "infraspinous",
+  "name": "棘下窩",
+  "subtitle": "肩甲骨後面",
+  "muscle": "棘下筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1152,
+   1.3225,
+   -0.079
+  ],
+  "normal": [
+   -0.555,
+   0.275,
+   -0.785
+  ],
+  "view": "back"
+ },
+ {
+  "id": "subscapular-fossa",
+  "name": "肩甲下窩",
+  "subtitle": "肩甲骨前面",
+  "muscle": "肩甲下筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1099,
+   1.3401,
+   -0.0755
+  ],
+  "normal": [
+   0.71,
+   -0.102,
+   0.697
+  ],
+  "view": "front"
+ },
+ {
+  "id": "lateral-border",
+  "name": "肩甲骨外側縁",
+  "subtitle": "肩甲骨外側縁",
+  "muscle": "小円筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1332,
+   1.3328,
+   -0.0609
+  ],
+  "normal": [
+   -0.789,
+   -0.56,
+   0.253
+  ],
+  "view": "back"
+ },
+ {
+  "id": "acromion",
+  "name": "肩峰",
+  "subtitle": "肩甲骨外側端",
+  "muscle": "三角筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1583,
+   1.4127,
+   -0.0546
+  ],
+  "normal": [
+   -0.053,
+   0.889,
+   -0.455
+  ],
+  "view": "back"
+ },
+ {
+  "id": "coracoid",
+  "name": "烏口突起",
+  "subtitle": "肩甲骨前上面",
+  "muscle": "烏口腕筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1347,
+   1.3918,
+   0.0011
+  ],
+  "normal": [
+   0.147,
+   0.129,
+   0.981
+  ],
+  "view": "front"
+ },
+ {
+  "id": "greater-tubercle",
+  "name": "上腕骨大結節",
+  "subtitle": "上腕骨近位外側",
+  "muscle": "棘上筋・棘下筋・小円筋",
+  "isOrigin": false,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1949,
+   1.3802,
+   -0.0209
+  ],
+  "normal": [
+   -0.858,
+   0.511,
+   -0.056
+  ],
+  "view": "front"
+ },
+ {
+  "id": "lesser-tubercle",
+  "name": "上腕骨小結節",
+  "subtitle": "上腕骨近位前面",
+  "muscle": "肩甲下筋",
+  "isOrigin": false,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1705,
+   1.3816,
+   -0.0013
+  ],
+  "normal": [
+   0.177,
+   0.14,
+   0.974
+  ],
+  "view": "front"
+ },
+ {
+  "id": "deltoid-tuberosity",
+  "name": "三角筋粗面",
+  "subtitle": "上腕骨体外側面",
+  "muscle": "三角筋",
+  "isOrigin": false,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.2138,
+   1.2474,
+   -0.0314
+  ],
+  "normal": [
+   -0.997,
+   0.068,
+   -0.044
+  ],
+  "view": "front"
+ },
+ {
+  "id": "medial-epicondyle",
+  "name": "上腕骨内側上顆",
+  "subtitle": "上腕骨遠位内側",
+  "muscle": "円回内筋・前腕屈筋群",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.1835,
+   1.107,
+   -0.0356
+  ],
+  "normal": [
+   0.99,
+   -0.035,
+   0.135
+  ],
+  "view": "front"
+ },
+ {
+  "id": "lateral-epicondyle",
+  "name": "上腕骨外側上顆",
+  "subtitle": "上腕骨遠位外側",
+  "muscle": "前腕伸筋群・回外筋",
+  "isOrigin": true,
+  "boneGroup": "shoulder",
+  "region": "上肢",
+  "pos": [
+   -0.2385,
+   1.1,
+   -0.0288
+  ],
+  "normal": [
+   0.049,
+   -0.541,
+   0.84
+  ],
+  "view": "front"
+ },
+ {
+  "id": "olecranon",
+  "name": "尺骨肘頭",
+  "subtitle": "尺骨近位後面",
+  "muscle": "上腕三頭筋・肘筋",
+  "isOrigin": false,
+  "boneGroup": "forearm",
+  "region": "上肢",
+  "pos": [
+   -0.2129,
+   1.111,
+   -0.0475
+  ],
+  "normal": [
+   -0.005,
+   0.995,
+   -0.103
+  ],
+  "view": "back"
+ },
+ {
+  "id": "ulnar-tuberosity",
+  "name": "尺骨粗面",
+  "subtitle": "尺骨近位前面",
+  "muscle": "上腕筋",
+  "isOrigin": false,
+  "boneGroup": "forearm",
+  "region": "上肢",
+  "pos": [
+   -0.221,
+   1.0721,
+   -0.031
+  ],
+  "normal": [
+   -0.104,
+   -0.328,
+   0.939
+  ],
+  "view": "front"
+ },
+ {
+  "id": "radial-tuberosity",
+  "name": "橈骨粗面",
+  "subtitle": "橈骨近位前内側",
+  "muscle": "上腕二頭筋",
+  "isOrigin": false,
+  "boneGroup": "forearm",
+  "region": "上肢",
+  "pos": [
+   -0.2431,
+   1.0619,
+   -0.0116
+  ],
+  "normal": [
+   -0.051,
+   0.281,
+   0.958
+  ],
+  "view": "front"
+ },
+ {
+  "id": "radial-styloid",
+  "name": "橈骨茎状突起",
+  "subtitle": "橈骨遠位外側",
+  "muscle": "腕橈骨筋",
+  "isOrigin": false,
+  "boneGroup": "forearm",
+  "region": "上肢",
+  "pos": [
+   -0.2857,
+   0.8563,
+   0.017
+  ],
+  "normal": [
+   -0.221,
+   -0.923,
+   -0.314
+  ],
+  "view": "front"
+ },
+ {
+  "id": "iliac-crest",
+  "name": "腸骨稜",
+  "subtitle": "寛骨上縁",
+  "muscle": "腹横筋・内腹斜筋・広背筋",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "下肢",
+  "pos": [
+   -0.0952,
+   1.0116,
+   -0.0279
+  ],
+  "normal": [
+   0.485,
+   0.719,
+   0.498
+  ],
+  "view": "front"
+ },
+ {
+  "id": "asis",
+  "name": "上前腸骨棘（ASIS）",
+  "subtitle": "腸骨前上端",
+  "muscle": "縫工筋・大腿筋膜張筋",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "下肢",
+  "pos": [
+   -0.1213,
+   0.9483,
+   0.0558
+  ],
+  "normal": [
+   -0.149,
+   0.141,
+   0.979
+  ],
+  "view": "front"
+ },
+ {
+  "id": "aiis",
+  "name": "下前腸骨棘（AIIS）",
+  "subtitle": "腸骨前下端",
+  "muscle": "大腿直筋",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "下肢",
+  "pos": [
+   -0.0964,
+   0.9033,
+   0.0302
+  ],
+  "normal": [
+   0.003,
+   -0.083,
+   0.997
+  ],
+  "view": "front"
+ },
+ {
+  "id": "ischial-tuberosity",
+  "name": "坐骨結節",
+  "subtitle": "坐骨後下部",
+  "muscle": "ハムストリングス（大腿二頭筋長頭など）",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "下肢",
+  "pos": [
+   -0.04,
+   0.798,
+   -0.0334
+  ],
+  "normal": [
+   0.394,
+   -0.896,
+   -0.206
+  ],
+  "view": "back"
+ },
+ {
+  "id": "pubic-tubercle",
+  "name": "恥骨体前面",
+  "subtitle": "恥骨前部",
+  "muscle": "長内転筋・薄筋",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "下肢",
+  "pos": [
+   -0.0134,
+   0.848,
+   0.0547
+  ],
+  "normal": [
+   0.418,
+   -0.378,
+   0.826
+  ],
+  "view": "front"
+ },
+ {
+  "id": "median-sacral-crest",
+  "name": "正中仙骨稜",
+  "subtitle": "仙骨後面正中",
+  "muscle": "大殿筋・脊柱起立筋",
+  "isOrigin": true,
+  "boneGroup": "pelvis",
+  "region": "体幹",
+  "pos": [
+   -0.0055,
+   0.8832,
+   -0.0878
+  ],
+  "normal": [
+   0.552,
+   -0.233,
+   0.801
+  ],
+  "view": "back"
+ },
+ {
+  "id": "greater-trochanter",
+  "name": "大腿骨大転子",
+  "subtitle": "大腿骨近位外側",
+  "muscle": "中殿筋・小殿筋・梨状筋",
+  "isOrigin": false,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.1471,
+   0.8324,
+   -0.0092
+  ],
+  "normal": [
+   -0.544,
+   -0.112,
+   0.832
+  ],
+  "view": "front"
+ },
+ {
+  "id": "lesser-trochanter",
+  "name": "大腿骨小転子",
+  "subtitle": "大腿骨近位内後面",
+  "muscle": "腸腰筋（腸骨筋・大腰筋）",
+  "isOrigin": false,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.0652,
+   0.8462,
+   -0.0094
+  ],
+  "normal": [
+   0.679,
+   -0.721,
+   -0.136
+  ],
+  "view": "back"
+ },
+ {
+  "id": "gluteal-tuberosity",
+  "name": "殿筋粗面",
+  "subtitle": "大腿骨近位後面",
+  "muscle": "大殿筋",
+  "isOrigin": false,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.1173,
+   0.7794,
+   -0.0273
+  ],
+  "normal": [
+   -0.194,
+   -0.31,
+   -0.931
+  ],
+  "view": "back"
+ },
+ {
+  "id": "femur-medial-epicondyle",
+  "name": "大腿骨内側上顆",
+  "subtitle": "大腿骨遠位内側",
+  "muscle": "腓腹筋内側頭",
+  "isOrigin": true,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.0319,
+   0.465,
+   -0.0353
+  ],
+  "normal": [
+   0.996,
+   -0.084,
+   0.008
+  ],
+  "view": "back"
+ },
+ {
+  "id": "femur-lateral-epicondyle",
+  "name": "大腿骨外側上顆",
+  "subtitle": "大腿骨遠位外側",
+  "muscle": "腓腹筋外側頭・膝窩筋・足底筋",
+  "isOrigin": true,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.1161,
+   0.4581,
+   -0.0318
+  ],
+  "normal": [
+   -0.995,
+   -0.073,
+   0.061
+  ],
+  "view": "back"
+ },
+ {
+  "id": "patella",
+  "name": "膝蓋骨",
+  "subtitle": "膝前面",
+  "muscle": "大腿四頭筋・膝蓋靭帯",
+  "isOrigin": false,
+  "boneGroup": "femur_knee",
+  "region": "下肢",
+  "pos": [
+   -0.081,
+   0.4463,
+   0.0178
+  ],
+  "normal": [
+   0.033,
+   -0.371,
+   0.928
+  ],
+  "view": "front"
+ },
+ {
+  "id": "tibial-tuberosity",
+  "name": "脛骨粗面",
+  "subtitle": "脛骨近位前面",
+  "muscle": "大腿四頭筋（膝蓋靭帯）",
+  "isOrigin": false,
+  "boneGroup": "crus_foot",
+  "region": "下肢",
+  "pos": [
+   -0.0801,
+   0.4052,
+   0.0031
+  ],
+  "normal": [
+   0.174,
+   0.36,
+   0.916
+  ],
+  "view": "front"
+ },
+ {
+  "id": "fibular-head",
+  "name": "腓骨頭",
+  "subtitle": "腓骨近位外側",
+  "muscle": "長腓骨筋",
+  "isOrigin": true,
+  "boneGroup": "crus_foot",
+  "region": "下肢",
+  "pos": [
+   -0.1123,
+   0.4173,
+   -0.0459
+  ],
+  "normal": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "view": "back"
+ },
+ {
+  "id": "calcaneal-tuberosity",
+  "name": "踵骨隆起",
+  "subtitle": "踵骨後部",
+  "muscle": "アキレス腱（下腿三頭筋）",
+  "isOrigin": false,
+  "boneGroup": "crus_foot",
+  "region": "下肢",
+  "pos": [
+   -0.0804,
+   0.0348,
+   -0.0916
+  ],
+  "normal": [
+   -0.377,
+   0.052,
+   -0.925
+  ],
+  "view": "back"
+ },
+ {
+  "id": "sternal-manubrium",
+  "name": "胸骨柄",
+  "subtitle": "胸骨上部",
+  "muscle": "胸鎖乳突筋（胸骨頭）",
+  "isOrigin": true,
+  "boneGroup": "thorax_spine",
+  "region": "体幹",
+  "pos": [
+   -0.0023,
+   1.3593,
+   0.0831
+  ],
+  "normal": [
+   -0.354,
+   0.517,
+   0.779
+  ],
+  "view": "front"
+ },
+ {
+  "id": "sternal-body",
+  "name": "胸骨体",
+  "subtitle": "胸骨中部",
+  "muscle": "大胸筋胸肋部・胸横筋",
+  "isOrigin": true,
+  "boneGroup": "thorax_spine",
+  "region": "体幹",
+  "pos": [
+   -0.005,
+   1.2902,
+   0.1018
+  ],
+  "normal": [
+   -0.087,
+   0.192,
+   0.978
+  ],
+  "view": "front"
+ },
+ {
+  "id": "xiphoid-process",
+  "name": "剣状突起",
+  "subtitle": "胸骨下端",
+  "muscle": "腹直筋",
+  "isOrigin": false,
+  "boneGroup": "thorax_spine",
+  "region": "体幹",
+  "pos": [
+   -0.0103,
+   1.239,
+   0.1019
+  ],
+  "normal": [
+   -0.926,
+   -0.247,
+   0.285
+  ],
+  "view": "front"
+ },
+ {
+  "id": "spinous-process",
+  "name": "腰椎棘突起",
+  "subtitle": "第5腰椎後面突出部",
+  "muscle": "広背筋・多裂筋・棘筋",
+  "isOrigin": true,
+  "boneGroup": "thorax_spine",
+  "region": "体幹",
+  "pos": [
+   -0.0,
+   0.9806,
+   -0.0699
+  ],
+  "normal": [
+   0.0,
+   -0.514,
+   -0.858
+  ],
+  "view": "back"
+ },
+ {
+  "id": "angle-of-mandible",
+  "name": "下顎角",
+  "subtitle": "下顎骨後下角",
+  "muscle": "咬筋・内側翼突筋",
+  "isOrigin": false,
+  "boneGroup": "skull_mandible",
+  "region": "頭頸部",
+  "pos": [
+   -0.0498,
+   1.5672,
+   0.0099
+  ],
+  "normal": [
+   -0.682,
+   -0.158,
+   0.714
+  ],
+  "view": "front"
+ },
+ {
+  "id": "coronoid-process-mandible",
+  "name": "下顎骨筋突起",
+  "subtitle": "下顎骨前上突起",
+  "muscle": "側頭筋",
+  "isOrigin": false,
+  "boneGroup": "skull_mandible",
+  "region": "頭頸部",
+  "pos": [
+   -0.0409,
+   1.5568,
+   0.0291
+  ],
+  "normal": [
+   0.847,
+   0.516,
+   0.129
+  ],
+  "view": "front"
+ },
+ {
+  "id": "mastoid-process",
+  "name": "側頭骨乳様突起",
+  "subtitle": "側頭骨耳後部",
+  "muscle": "胸鎖乳突筋・頭板状筋",
+  "isOrigin": false,
+  "boneGroup": "skull_mandible",
+  "region": "頭頸部",
+  "pos": [
+   -0.0394,
+   1.5511,
+   -0.0003
+  ],
+  "normal": [
+   -0.531,
+   -0.393,
+   -0.751
+  ],
+  "view": "back"
+ },
+ {
+  "id": "ext-occipital",
+  "name": "外後頭隆起",
+  "subtitle": "後頭骨後面正中",
+  "muscle": "僧帽筋・項靭帯",
+  "isOrigin": true,
+  "boneGroup": "skull_mandible",
+  "region": "頭頸部",
+  "pos": [
+   -0.0067,
+   1.623,
+   -0.1034
+  ],
+  "normal": [
+   -0.05,
+   0.086,
+   -0.995
+  ],
+  "view": "back"
+ }
+]

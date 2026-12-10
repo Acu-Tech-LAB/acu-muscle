@@ -1,0 +1,1534 @@
+{
+ "version": 1,
+ "note": "ガイド学習の「動作ごと」。監修前は draft(リリース版には出さない)。筋の起始・停止・作用は muscle_book.json から表示する。tools/build_learn_content.py で生成",
+ "movements": [
+  {
+   "id": "neck_flexion",
+   "joint": "頭と首",
+   "title": "首の屈曲",
+   "view": "side",
+   "definition": "あごを胸に近づけるように、首を前へ曲げます。",
+   "primary": [
+    {
+     "id": "muscle_0157"
+    },
+    {
+     "id": "muscle_0158"
+    },
+    {
+     "id": "muscle_0159"
+    },
+    {
+     "id": "muscle_0146"
+    },
+    {
+     "id": "muscle_0154"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0160"
+    },
+    {
+     "id": "muscle_0155"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "neck_extension",
+   "joint": "頭と首",
+   "title": "首の伸展",
+   "view": "back",
+   "definition": "頭を後ろへ起こし、首を反らします。",
+   "primary": [
+    {
+     "id": "muscle_0033"
+    },
+    {
+     "id": "muscle_0035"
+    },
+    {
+     "id": "muscle_0037"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0026",
+     "part": "上部線維"
+    },
+    {
+     "id": "muscle_0146"
+    },
+    {
+     "id": "muscle_0038"
+    },
+    {
+     "id": "muscle_0041"
+    },
+    {
+     "id": "muscle_0040"
+    },
+    {
+     "id": "muscle_0042"
+    },
+    {
+     "id": "muscle_0043"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "neck_lateral",
+   "joint": "頭と首",
+   "title": "首の側屈",
+   "view": "front",
+   "definition": "耳を肩に近づけるように、首を横へ曲げます。",
+   "primary": [
+    {
+     "id": "muscle_0154"
+    },
+    {
+     "id": "muscle_0155"
+    },
+    {
+     "id": "muscle_0156"
+    },
+    {
+     "id": "muscle_0033"
+    },
+    {
+     "id": "muscle_0037"
+    },
+    {
+     "id": "muscle_0035"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0146"
+    },
+    {
+     "id": "muscle_0026",
+     "part": "上部線維"
+    },
+    {
+     "id": "muscle_0042"
+    },
+    {
+     "id": "muscle_0043"
+    },
+    {
+     "id": "muscle_0160"
+    },
+    {
+     "id": "muscle_0157"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "neck_rotation",
+   "joint": "頭と首",
+   "title": "首の回旋(同じ側へ)",
+   "view": "back",
+   "definition": "働く筋がある側へ、顔を向けます。",
+   "primary": [
+    {
+     "id": "muscle_0033"
+    },
+    {
+     "id": "muscle_0035"
+    },
+    {
+     "id": "muscle_0043"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0154"
+    },
+    {
+     "id": "muscle_0155"
+    },
+    {
+     "id": "muscle_0156"
+    },
+    {
+     "id": "muscle_0041"
+    },
+    {
+     "id": "muscle_0042"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "jaw_elevation",
+   "joint": "あご",
+   "title": "下顎の挙上(口を閉じる)",
+   "view": "side",
+   "definition": "下あごを引き上げて、口を閉じます。",
+   "primary": [
+    {
+     "id": "muscle_0142"
+    },
+    {
+     "id": "muscle_0141"
+    },
+    {
+     "id": "muscle_0144"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "jaw_depression",
+   "joint": "あご",
+   "title": "下顎の下制(口を開く)",
+   "view": "side",
+   "definition": "下あごを引き下げて、口を開きます。",
+   "primary": [
+    {
+     "id": "muscle_0143"
+    },
+    {
+     "id": "muscle_0148"
+    },
+    {
+     "id": "muscle_0147"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0149"
+    },
+    {
+     "id": "muscle_0151"
+    },
+    {
+     "id": "muscle_0150"
+    },
+    {
+     "id": "muscle_0152"
+    },
+    {
+     "id": "muscle_0153"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "jaw_protrusion",
+   "joint": "あご",
+   "title": "下顎の前突",
+   "view": "side",
+   "definition": "下あごを前へ突き出します。",
+   "primary": [
+    {
+     "id": "muscle_0143"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0141",
+     "part": "浅部"
+    },
+    {
+     "id": "muscle_0144"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "jaw_retraction",
+   "joint": "あご",
+   "title": "下顎の後退",
+   "view": "side",
+   "definition": "前に出た下あごを後ろへ引き戻します。",
+   "primary": [
+    {
+     "id": "muscle_0142",
+     "part": "後部線維"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0141",
+     "part": "深部"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "trunk_flexion",
+   "joint": "体幹",
+   "title": "体幹の屈曲",
+   "view": "front",
+   "definition": "背中を丸めて、胸を骨盤に近づけます。",
+   "primary": [
+    {
+     "id": "muscle_0012"
+    },
+    {
+     "id": "muscle_0015"
+    },
+    {
+     "id": "muscle_0014"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0013"
+    },
+    {
+     "id": "muscle_0086"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "trunk_extension",
+   "joint": "体幹",
+   "title": "体幹の伸展",
+   "view": "back",
+   "definition": "背すじを伸ばし、後ろへ反らします。",
+   "primary": [
+    {
+     "id": "muscle_0034"
+    },
+    {
+     "id": "muscle_0035"
+    },
+    {
+     "id": "muscle_0036"
+    },
+    {
+     "id": "muscle_0037"
+    },
+    {
+     "id": "muscle_0033"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0038"
+    },
+    {
+     "id": "muscle_0039"
+    },
+    {
+     "id": "muscle_0041"
+    },
+    {
+     "id": "muscle_0040"
+    },
+    {
+     "id": "muscle_0042"
+    },
+    {
+     "id": "muscle_0043"
+    },
+    {
+     "id": "muscle_0017"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "trunk_lateral",
+   "joint": "体幹",
+   "title": "体幹の側屈",
+   "view": "back",
+   "definition": "体を横へ倒します。働く側の筋が縮みます。",
+   "primary": [
+    {
+     "id": "muscle_0034"
+    },
+    {
+     "id": "muscle_0035"
+    },
+    {
+     "id": "muscle_0036"
+    },
+    {
+     "id": "muscle_0017"
+    },
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0015"
+    },
+    {
+     "id": "muscle_0014"
+    },
+    {
+     "id": "muscle_0154"
+    },
+    {
+     "id": "muscle_0155"
+    },
+    {
+     "id": "muscle_0156"
+    },
+    {
+     "id": "muscle_0033"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0010"
+    },
+    {
+     "id": "muscle_0146"
+    },
+    {
+     "id": "muscle_0042"
+    },
+    {
+     "id": "muscle_0043"
+    },
+    {
+     "id": "muscle_0160"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "trunk_rotation",
+   "joint": "体幹",
+   "title": "体幹の回旋",
+   "view": "back",
+   "definition": "背骨を軸にして、体をひねります。",
+   "primary": [
+    {
+     "id": "muscle_0015"
+    },
+    {
+     "id": "muscle_0014"
+    },
+    {
+     "id": "muscle_0039"
+    },
+    {
+     "id": "muscle_0038"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0037"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "inspiration",
+   "joint": "呼吸",
+   "title": "息を吸う(肋骨の挙上)",
+   "view": "front",
+   "definition": "胸郭を広げて、空気を吸いこみます。",
+   "primary": [
+    {
+     "id": "muscle_0005"
+    },
+    {
+     "id": "muscle_0011"
+    },
+    {
+     "id": "muscle_0154"
+    },
+    {
+     "id": "muscle_0155"
+    },
+    {
+     "id": "muscle_0156"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0010"
+    },
+    {
+     "id": "muscle_0031"
+    },
+    {
+     "id": "muscle_0002"
+    },
+    {
+     "id": "muscle_0004"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "expiration",
+   "joint": "呼吸",
+   "title": "息を吐く(肋骨の下制)",
+   "view": "front",
+   "definition": "胸郭を狭めて、空気を吐き出します。",
+   "primary": [
+    {
+     "id": "muscle_0006"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0032"
+    },
+    {
+     "id": "muscle_0007"
+    },
+    {
+     "id": "muscle_0009"
+    },
+    {
+     "id": "muscle_0012"
+    },
+    {
+     "id": "muscle_0014"
+    },
+    {
+     "id": "muscle_0015"
+    },
+    {
+     "id": "muscle_0016"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_adduction",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の内転",
+   "view": "back",
+   "definition": "肩甲骨を背骨へ寄せます(胸を張る動き)。",
+   "primary": [
+    {
+     "id": "muscle_0026",
+     "part": "中部線維"
+    },
+    {
+     "id": "muscle_0030"
+    },
+    {
+     "id": "muscle_0029"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0027"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_abduction",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の外転",
+   "view": "side",
+   "definition": "肩甲骨を背骨から離して前へ送ります(手を前へ伸ばす動き)。",
+   "primary": [
+    {
+     "id": "muscle_0004"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0002"
+    },
+    {
+     "id": "muscle_0001"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_elevation",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の挙上",
+   "view": "back",
+   "definition": "肩をすくめるように、肩甲骨を引き上げます。",
+   "primary": [
+    {
+     "id": "muscle_0026",
+     "part": "上部線維"
+    },
+    {
+     "id": "muscle_0028"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0030"
+    },
+    {
+     "id": "muscle_0029"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_depression",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の下制",
+   "view": "back",
+   "definition": "肩甲骨を引き下げます。",
+   "primary": [
+    {
+     "id": "muscle_0026",
+     "part": "下部線維"
+    },
+    {
+     "id": "muscle_0004",
+     "part": "下部線維"
+    },
+    {
+     "id": "muscle_0001",
+     "part": "腹部線維"
+    },
+    {
+     "id": "muscle_0002"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0003"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_upward",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の上方回旋",
+   "view": "back",
+   "definition": "関節窩が上を向くように回します。腕を上げるときに起こります。",
+   "primary": [
+    {
+     "id": "muscle_0026",
+     "part": "上部・下部線維"
+    },
+    {
+     "id": "muscle_0004"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapula_downward",
+   "joint": "肩甲骨",
+   "title": "肩甲骨の下方回旋",
+   "view": "back",
+   "definition": "関節窩が下を向くように回します。上げた腕を下ろすときに起こります。",
+   "primary": [
+    {
+     "id": "muscle_0028"
+    },
+    {
+     "id": "muscle_0030"
+    },
+    {
+     "id": "muscle_0029"
+    },
+    {
+     "id": "muscle_0002"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0001",
+     "part": "腹部線維"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_flexion",
+   "joint": "肩関節",
+   "title": "肩の屈曲",
+   "view": "front",
+   "definition": "腕を前から上へ上げます。",
+   "primary": [
+    {
+     "id": "muscle_0047",
+     "part": "前部線維"
+    },
+    {
+     "id": "muscle_0001",
+     "part": "鎖骨部"
+    },
+    {
+     "id": "muscle_0050"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0051"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_extension",
+   "joint": "肩関節",
+   "title": "肩の伸展",
+   "view": "back",
+   "definition": "腕を後ろへ引きます。",
+   "primary": [
+    {
+     "id": "muscle_0047",
+     "part": "後部線維"
+    },
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0049"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0053",
+     "part": "長頭"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_abduction",
+   "joint": "肩関節",
+   "title": "肩の外転",
+   "view": "back",
+   "definition": "腕を体の横から上へ上げます。",
+   "primary": [
+    {
+     "id": "muscle_0044"
+    },
+    {
+     "id": "muscle_0047",
+     "part": "中部線維"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0045"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_adduction",
+   "joint": "肩関節",
+   "title": "肩の内転",
+   "view": "front",
+   "definition": "横に上げた腕を体へ寄せます。",
+   "primary": [
+    {
+     "id": "muscle_0001"
+    },
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0049"
+    },
+    {
+     "id": "muscle_0050"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0053",
+     "part": "長頭"
+    },
+    {
+     "id": "muscle_0048"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_internal",
+   "joint": "肩関節",
+   "title": "肩の内旋",
+   "view": "front",
+   "definition": "上腕を内側へひねります。",
+   "primary": [
+    {
+     "id": "muscle_0048"
+    },
+    {
+     "id": "muscle_0049"
+    },
+    {
+     "id": "muscle_0001"
+    },
+    {
+     "id": "muscle_0027"
+    },
+    {
+     "id": "muscle_0047",
+     "part": "前部線維"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_external",
+   "joint": "肩関節",
+   "title": "肩の外旋",
+   "view": "back",
+   "definition": "上腕を外側へひねります。",
+   "primary": [
+    {
+     "id": "muscle_0045"
+    },
+    {
+     "id": "muscle_0046"
+    },
+    {
+     "id": "muscle_0047",
+     "part": "後部線維"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_horizontal_abd",
+   "joint": "肩関節",
+   "title": "肩の水平外転",
+   "view": "back",
+   "definition": "前に出した腕を、水平のまま後ろへ開きます。",
+   "primary": [
+    {
+     "id": "muscle_0047",
+     "part": "後部線維"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0045"
+    },
+    {
+     "id": "muscle_0046"
+    },
+    {
+     "id": "muscle_0049"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "shoulder_horizontal_add",
+   "joint": "肩関節",
+   "title": "肩の水平内転",
+   "view": "front",
+   "definition": "横に開いた腕を、水平のまま前へ閉じます。",
+   "primary": [
+    {
+     "id": "muscle_0001"
+    },
+    {
+     "id": "muscle_0047",
+     "part": "前部線維"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0050"
+    },
+    {
+     "id": "muscle_0048"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "elbow_flexion",
+   "joint": "肘と前腕",
+   "title": "肘の屈曲",
+   "view": "front",
+   "definition": "肘を曲げます。",
+   "primary": [
+    {
+     "id": "muscle_0051"
+    },
+    {
+     "id": "muscle_0052"
+    },
+    {
+     "id": "muscle_0063"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0055"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "elbow_extension",
+   "joint": "肘と前腕",
+   "title": "肘の伸展",
+   "view": "back",
+   "definition": "曲げた肘を伸ばします。",
+   "primary": [
+    {
+     "id": "muscle_0053"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0054"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "forearm_pronation",
+   "joint": "肘と前腕",
+   "title": "前腕の回内",
+   "view": "front",
+   "definition": "手のひらを下に向けるように、前腕をひねります。",
+   "primary": [
+    {
+     "id": "muscle_0055"
+    },
+    {
+     "id": "muscle_0062"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0056"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "forearm_supination",
+   "joint": "肘と前腕",
+   "title": "前腕の回外",
+   "view": "front",
+   "definition": "手のひらを上に向けるように、前腕をひねります。",
+   "primary": [
+    {
+     "id": "muscle_0069"
+    },
+    {
+     "id": "muscle_0051"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "wrist_flexion",
+   "joint": "手首と指",
+   "title": "手首の屈曲(掌屈)",
+   "view": "front",
+   "definition": "手首を手のひら側へ曲げます。",
+   "primary": [
+    {
+     "id": "muscle_0056"
+    },
+    {
+     "id": "muscle_0059"
+    },
+    {
+     "id": "muscle_0057"
+    },
+    {
+     "id": "muscle_0058"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0060"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "wrist_extension",
+   "joint": "手首と指",
+   "title": "手首の伸展(背屈)",
+   "view": "back",
+   "definition": "手首を手の甲側へ反らします。",
+   "primary": [
+    {
+     "id": "muscle_0064"
+    },
+    {
+     "id": "muscle_0065"
+    },
+    {
+     "id": "muscle_0068"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0066"
+    },
+    {
+     "id": "muscle_0073"
+    },
+    {
+     "id": "muscle_0067"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "wrist_radial",
+   "joint": "手首と指",
+   "title": "手首の橈屈",
+   "view": "front",
+   "definition": "手首を親指側へ倒します。",
+   "primary": [
+    {
+     "id": "muscle_0064"
+    },
+    {
+     "id": "muscle_0065"
+    },
+    {
+     "id": "muscle_0056"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0070"
+    },
+    {
+     "id": "muscle_0071"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "wrist_ulnar",
+   "joint": "手首と指",
+   "title": "手首の尺屈",
+   "view": "back",
+   "definition": "手首を小指側へ倒します。",
+   "primary": [
+    {
+     "id": "muscle_0068"
+    },
+    {
+     "id": "muscle_0059"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "finger_flexion",
+   "joint": "手首と指",
+   "title": "指の屈曲",
+   "view": "front",
+   "definition": "指を曲げて握ります。",
+   "primary": [
+    {
+     "id": "muscle_0058"
+    },
+    {
+     "id": "muscle_0060"
+    },
+    {
+     "id": "muscle_0080"
+    },
+    {
+     "id": "muscle_0082",
+     "part": "中手指節関節"
+    },
+    {
+     "id": "muscle_0084",
+     "part": "中手指節関節"
+    },
+    {
+     "id": "muscle_0083",
+     "part": "中手指節関節"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "finger_extension",
+   "joint": "手首と指",
+   "title": "指の伸展",
+   "view": "back",
+   "definition": "指を伸ばして開きます。",
+   "primary": [
+    {
+     "id": "muscle_0066"
+    },
+    {
+     "id": "muscle_0073"
+    },
+    {
+     "id": "muscle_0067"
+    },
+    {
+     "id": "muscle_0082",
+     "part": "指節間関節"
+    },
+    {
+     "id": "muscle_0084",
+     "part": "指節間関節"
+    },
+    {
+     "id": "muscle_0083",
+     "part": "指節間関節"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_flexion",
+   "joint": "股関節",
+   "title": "股関節の屈曲",
+   "view": "front",
+   "definition": "太ももを前へ上げます。",
+   "primary": [
+    {
+     "id": "muscle_0086"
+    },
+    {
+     "id": "muscle_0085"
+    },
+    {
+     "id": "muscle_0097"
+    },
+    {
+     "id": "muscle_0096"
+    },
+    {
+     "id": "muscle_0090"
+    },
+    {
+     "id": "muscle_0102"
+    },
+    {
+     "id": "muscle_0103"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0104"
+    },
+    {
+     "id": "muscle_0106"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_extension",
+   "joint": "股関節",
+   "title": "股関節の伸展",
+   "view": "back",
+   "definition": "太ももを後ろへ引きます。立ち上がりや歩行で働きます。",
+   "primary": [
+    {
+     "id": "muscle_0087"
+    },
+    {
+     "id": "muscle_0108"
+    },
+    {
+     "id": "muscle_0110"
+    },
+    {
+     "id": "muscle_0111"
+    },
+    {
+     "id": "muscle_0105",
+     "part": "後部線維"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0088",
+     "part": "後部線維"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_abduction",
+   "joint": "股関節",
+   "title": "股関節の外転",
+   "view": "side",
+   "definition": "脚を横へ開きます。",
+   "primary": [
+    {
+     "id": "muscle_0088"
+    },
+    {
+     "id": "muscle_0089"
+    },
+    {
+     "id": "muscle_0090"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0096"
+    },
+    {
+     "id": "muscle_0087"
+    },
+    {
+     "id": "muscle_0091"
+    },
+    {
+     "id": "muscle_0092",
+     "part": "股関節屈曲位"
+    },
+    {
+     "id": "muscle_0093",
+     "part": "股関節屈曲位"
+    },
+    {
+     "id": "muscle_0094",
+     "part": "股関節屈曲位"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_adduction",
+   "joint": "股関節",
+   "title": "股関節の内転",
+   "view": "front",
+   "definition": "開いた脚を閉じます。",
+   "primary": [
+    {
+     "id": "muscle_0103"
+    },
+    {
+     "id": "muscle_0104"
+    },
+    {
+     "id": "muscle_0105"
+    },
+    {
+     "id": "muscle_0102"
+    },
+    {
+     "id": "muscle_0106"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0107"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_external",
+   "joint": "股関節",
+   "title": "股関節の外旋",
+   "view": "back",
+   "definition": "太ももを外側へひねり、つま先を外へ向けます。",
+   "primary": [
+    {
+     "id": "muscle_0087"
+    },
+    {
+     "id": "muscle_0091"
+    },
+    {
+     "id": "muscle_0095"
+    },
+    {
+     "id": "muscle_0092"
+    },
+    {
+     "id": "muscle_0107"
+    },
+    {
+     "id": "muscle_0093"
+    },
+    {
+     "id": "muscle_0094"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0086"
+    },
+    {
+     "id": "muscle_0096"
+    },
+    {
+     "id": "muscle_0104"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hip_internal",
+   "joint": "股関節",
+   "title": "股関節の内旋",
+   "view": "side",
+   "definition": "太ももを内側へひねり、つま先を内へ向けます。",
+   "primary": [
+    {
+     "id": "muscle_0088",
+     "part": "前部線維"
+    },
+    {
+     "id": "muscle_0089",
+     "part": "前部線維"
+    },
+    {
+     "id": "muscle_0090"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "knee_flexion",
+   "joint": "膝関節",
+   "title": "膝の屈曲",
+   "view": "back",
+   "definition": "膝を曲げて、かかとをお尻に近づけます。",
+   "primary": [
+    {
+     "id": "muscle_0108"
+    },
+    {
+     "id": "muscle_0109"
+    },
+    {
+     "id": "muscle_0110"
+    },
+    {
+     "id": "muscle_0111"
+    },
+    {
+     "id": "muscle_0106"
+    },
+    {
+     "id": "muscle_0096"
+    },
+    {
+     "id": "muscle_0118"
+    },
+    {
+     "id": "muscle_0119"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0122"
+    },
+    {
+     "id": "muscle_0121"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "knee_extension",
+   "joint": "膝関節",
+   "title": "膝の伸展",
+   "view": "front",
+   "definition": "膝を伸ばします。",
+   "primary": [
+    {
+     "id": "muscle_0097"
+    },
+    {
+     "id": "muscle_0098"
+    },
+    {
+     "id": "muscle_0100"
+    },
+    {
+     "id": "muscle_0099"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0090"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "knee_external",
+   "joint": "膝関節",
+   "title": "膝の外旋",
+   "view": "back",
+   "definition": "膝を曲げた姿勢で、すねを外側へ回します。",
+   "primary": [
+    {
+     "id": "muscle_0108"
+    },
+    {
+     "id": "muscle_0109"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0090"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "knee_internal",
+   "joint": "膝関節",
+   "title": "膝の内旋",
+   "view": "back",
+   "definition": "膝を曲げた姿勢で、すねを内側へ回します。",
+   "primary": [
+    {
+     "id": "muscle_0110"
+    },
+    {
+     "id": "muscle_0111"
+    },
+    {
+     "id": "muscle_0106"
+    },
+    {
+     "id": "muscle_0096"
+    },
+    {
+     "id": "muscle_0122"
+    }
+   ],
+   "support": [],
+   "review_status": "draft"
+  },
+  {
+   "id": "ankle_dorsiflexion",
+   "joint": "足首",
+   "title": "足首の背屈",
+   "view": "front",
+   "definition": "つま先をすねの方へ引き上げます。",
+   "primary": [
+    {
+     "id": "muscle_0112"
+    },
+    {
+     "id": "muscle_0114"
+    },
+    {
+     "id": "muscle_0113"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0115"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "ankle_plantarflexion",
+   "joint": "足首",
+   "title": "足首の底屈",
+   "view": "back",
+   "definition": "つま先を下へ向けます。つま先立ちの動きです。",
+   "primary": [
+    {
+     "id": "muscle_0118"
+    },
+    {
+     "id": "muscle_0119"
+    },
+    {
+     "id": "muscle_0120"
+    },
+    {
+     "id": "muscle_0123"
+    },
+    {
+     "id": "muscle_0124"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0121"
+    },
+    {
+     "id": "muscle_0116"
+    },
+    {
+     "id": "muscle_0117"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "ankle_eversion",
+   "joint": "足首",
+   "title": "足の外返し(外反)",
+   "view": "side",
+   "definition": "足の裏を外側へ向けます。",
+   "primary": [
+    {
+     "id": "muscle_0116"
+    },
+    {
+     "id": "muscle_0117"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0115"
+    },
+    {
+     "id": "muscle_0114"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "ankle_inversion",
+   "joint": "足首",
+   "title": "足の内返し(内反)",
+   "view": "front",
+   "definition": "足の裏を内側へ向けます。",
+   "primary": [
+    {
+     "id": "muscle_0112"
+    },
+    {
+     "id": "muscle_0123"
+    }
+   ],
+   "support": [
+    {
+     "id": "muscle_0113"
+    },
+    {
+     "id": "muscle_0124"
+    }
+   ],
+   "review_status": "draft"
+  }
+ ]
+}

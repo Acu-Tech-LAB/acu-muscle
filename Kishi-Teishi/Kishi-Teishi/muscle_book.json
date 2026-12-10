@@ -1,0 +1,7974 @@
+[
+  {
+    "id": "muscle_0001",
+    "name": "大胸筋",
+    "regions": [
+      "浅胸筋"
+    ],
+    "origin": "鎖骨(内側1/2)、胸骨、肋軟骨、腹直筋鞘",
+    "insertion": "上腕骨大結節稜",
+    "innervation": "内側胸筋神経、外側胸筋神経",
+    "action": "肩関節の屈曲・内転・内旋",
+    "bones": [
+      "鎖骨",
+      "胸骨",
+      "肋骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "鎖骨",
+      "胸骨",
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Costal cartilage of first rib.r",
+      "Costal cartilage of second rib.r",
+      "Costal cartilage of third rib.r",
+      "Costal cartilage of fourth rib.r",
+      "Costal cartilage of fifth rib.r",
+      "Costal cartilage of sixth rib.r",
+      "Clavicle.r",
+      "Manubrium of sternum",
+      "Body of sternum",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Costal cartilage of first rib.l",
+      "Costal cartilage of second rib.l",
+      "Costal cartilage of third rib.l",
+      "Costal cartilage of fourth rib.l",
+      "Costal cartilage of fifth rib.l",
+      "Costal cartilage of sixth rib.l",
+      "Clavicle.l",
+      "Manubrium of sternum",
+      "Body of sternum",
+      "Humerus.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pectoralis_major"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0002",
+    "name": "小胸筋",
+    "regions": [
+      "浅胸筋"
+    ],
+    "origin": "第2〜5肋骨",
+    "insertion": "肩甲骨烏口突起",
+    "innervation": "内側胸筋神経、外側胸筋神経",
+    "action": "呼吸補助筋",
+    "bones": [
+      "肋骨",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%83%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pectoralis_minor"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0003",
+    "name": "鎖骨下筋",
+    "regions": [
+      "浅胸筋"
+    ],
+    "origin": "第1肋骨（第1肋軟骨との結合部）",
+    "insertion": "鎖骨外側1/3の下面（鎖骨下筋溝）",
+    "innervation": "鎖骨下筋神経 (C5〜C6)",
+    "action": "鎖骨を下内方に引き、胸鎖関節を保護する",
+    "bones": [
+      "第1肋骨",
+      "肋骨",
+      "鎖骨"
+    ],
+    "origin_bones": [
+      "第1肋骨",
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "鎖骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Costal cartilage of first rib.r",
+      "Clavicle.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Costal cartilage of first rib.l",
+      "Clavicle.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始と停止の記載が混ざっていたため整理（第1肋骨から鎖骨下面へ）"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subclavius_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0004",
+    "name": "前鋸筋",
+    "regions": [
+      "浅胸筋"
+    ],
+    "origin": "第1〜8肋骨",
+    "insertion": "肩甲骨内側縁",
+    "innervation": "長胸神経",
+    "action": "肩甲骨を前に引く。下角を前に引いて肩甲骨を回す",
+    "bones": [
+      "肋骨",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0005",
+    "name": "外肋間筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "上位肋骨下縁",
+    "insertion": "下位肋骨上縁",
+    "innervation": "肋間神経",
+    "action": "肋骨を引き上げて胸郭を広げ、息を吸いこむ（吸気筋）",
+    "bones": [
+      "肋骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/External_intercostal_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0006",
+    "name": "内肋間筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "上位肋骨下縁",
+    "insertion": "下位肋骨上縁",
+    "innervation": "肋間神経 (T1〜T11)",
+    "action": "肋骨を引きさげて胸郭を狭め、息を吐き出す（呼気筋）",
+    "bones": [
+      "肋骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_intercostal_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0007",
+    "name": "最内肋間筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "上位肋骨下縁",
+    "insertion": "下位肋骨上縁",
+    "innervation": "肋間神経 (T1〜T11)",
+    "action": "肋骨を引き下げ、呼気を補助する",
+    "bones": [
+      "肋骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0008",
+    "name": "肋下筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "下位肋骨の肋骨上縁",
+    "insertion": "1つあるいは2つ上位の肋骨の下縁",
+    "innervation": "肋間神経 (T7〜T11)",
+    "action": "下位肋骨を引き下げ、呼気を補助する",
+    "bones": [
+      "肋骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subcostalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0009",
+    "name": "胸横筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "胸骨体の下1/3部と剣状突起の内面",
+    "insertion": "第2〜6肋軟骨",
+    "innervation": "肋間神経 (T2〜T6)",
+    "action": "第2〜第6肋軟骨を引き下げ、呼気を補助する",
+    "bones": [
+      "胸骨体",
+      "剣状突起",
+      "肋骨"
+    ],
+    "origin_bones": [
+      "胸骨体",
+      "剣状突起"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "Body of sternum",
+      "Xiphoid process",
+      "Costal cartilage of second rib.r",
+      "Costal cartilage of third rib.r",
+      "Costal cartilage of fourth rib.r",
+      "Costal cartilage of fifth rib.r",
+      "Costal cartilage of sixth rib.r"
+    ],
+    "bones_left": [
+      "Body of sternum",
+      "Xiphoid process",
+      "Costal cartilage of second rib.l",
+      "Costal cartilage of third rib.l",
+      "Costal cartilage of fourth rib.l",
+      "Costal cartilage of fifth rib.l",
+      "Costal cartilage of sixth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0010",
+    "name": "肋骨挙筋",
+    "regions": [
+      "深胸筋"
+    ],
+    "origin": "第7頚椎、第1〜11胸椎の棘突起",
+    "insertion": "下位肋骨の上縁あるいは外面で肋骨結節と肋骨角の間",
+    "innervation": "脊髄神経後枝",
+    "action": "肋骨を引き上げて息を吸う（吸気筋）",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "肋骨"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0011",
+    "name": "横隔膜",
+    "regions": [
+      "横隔膜"
+    ],
+    "origin": "腰椎部：第1〜4腰椎の椎体前面、第12肋骨尖端、肋骨部：第7〜12肋軟骨の内面、胸骨部：胸骨の剣状突起後面",
+    "insertion": "腱中心",
+    "innervation": "横隔神経",
+    "action": "吸気筋（収縮すると胸腔が広がり、息を吸いこむ）",
+    "bones": [
+      "剣状突起",
+      "肋骨",
+      "腰椎"
+    ],
+    "origin_bones": [
+      "剣状突起",
+      "肋骨",
+      "腰椎"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Costal cartilage of seventh rib.r",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Xiphoid process"
+    ],
+    "bones_left": [
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Costal cartilage of seventh rib.l",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Xiphoid process"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0012",
+    "name": "腹直筋",
+    "regions": [
+      "前腹筋"
+    ],
+    "origin": "恥骨結合、恥骨",
+    "insertion": "第5〜7肋軟骨前面、剣状突起前面",
+    "innervation": "肋間神経",
+    "action": "体幹を前屈",
+    "bones": [
+      "恥骨",
+      "肋骨",
+      "剣状突起"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "肋骨",
+      "剣状突起"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Costal cartilage of fifth rib.r",
+      "Costal cartilage of sixth rib.r",
+      "Costal cartilage of seventh rib.r",
+      "Xiphoid process"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Costal cartilage of fifth rib.l",
+      "Costal cartilage of sixth rib.l",
+      "Costal cartilage of seventh rib.l",
+      "Xiphoid process"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%85%B9%E7%9B%B4%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0013",
+    "name": "錐体筋",
+    "regions": [
+      "前腹筋"
+    ],
+    "origin": "恥骨",
+    "insertion": "白線",
+    "innervation": "肋下神経、腸骨下腹神経",
+    "action": "腹直筋の働きを助ける",
+    "bones": [
+      "恥骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramidalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0014",
+    "name": "外腹斜筋",
+    "regions": [
+      "側腹筋"
+    ],
+    "origin": "第5〜12肋骨の外面",
+    "insertion": "腹直筋鞘、鼠径靭帯、腸骨稜",
+    "innervation": "肋間神経、腸骨下腹神経",
+    "action": "肋骨を引き下げ、脊柱を前屈",
+    "bones": [
+      "肋骨",
+      "腸骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "腸骨",
+      "恥骨"
+    ],
+    "bones_right": [
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E8%85%B9%E6%96%9C%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0015",
+    "name": "内腹斜筋",
+    "regions": [
+      "側腹筋"
+    ],
+    "origin": "胸腰筋膜、腸骨稜、鼠径靭帯",
+    "insertion": "第10〜12肋骨下縁、腹直筋鞘",
+    "innervation": "肋間神経 (T7〜T12)、腸骨下腹神経、腸骨鼠径神経 (L1)",
+    "action": "体幹をまわし、側屈",
+    "bones": [
+      "腸骨",
+      "肋骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "肋骨",
+      "恥骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0016",
+    "name": "腹横筋",
+    "regions": [
+      "側腹筋"
+    ],
+    "origin": "第7〜12肋軟骨内面、胸腰筋膜、腸骨稜、鼠径靭帯",
+    "insertion": "腹直筋鞘",
+    "innervation": "肋間神経 (T7〜T12)、腸骨下腹神経、腸骨鼠径神経 (L1)",
+    "action": "腹圧を高める",
+    "bones": [
+      "肋骨",
+      "腸骨",
+      "腰椎",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "肋骨",
+      "腸骨",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "恥骨"
+    ],
+    "bones_right": [
+      "Costal cartilage of seventh rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Costal cartilage of seventh rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0017",
+    "name": "腰方形筋",
+    "regions": [
+      "後腹筋"
+    ],
+    "origin": "腸骨稜",
+    "insertion": "第12肋骨",
+    "innervation": "腰神経叢",
+    "action": "腰椎の側屈、両側が同時に働けば腰椎の後屈",
+    "bones": [
+      "腸骨",
+      "腰椎",
+      "第12肋骨"
+    ],
+    "origin_bones": [
+      "腸骨",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "第12肋骨",
+      "腰椎"
+    ],
+    "bones_right": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Hip bone.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Hip bone.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0018",
+    "name": "恥骨尾骨筋\n(肛門挙筋)",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "恥骨の内面",
+    "insertion": "尾骨",
+    "innervation": "仙骨神経叢",
+    "action": "尾骨筋と共に骨盤隔膜を作り、骨盤底を形成し骨盤内臓を支持する",
+    "bones": [
+      "恥骨",
+      "尾骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "尾骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Coccyx"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Coccyx"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0019",
+    "name": "腸骨尾骨筋\n(肛門挙筋)",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "腸骨内面",
+    "insertion": "肛門尾骨靭帯",
+    "innervation": "仙骨神経叢 (S3〜S4)、陰部神経枝",
+    "action": "骨盤底を形成し、骨盤内臓を挙上・支持する",
+    "bones": [
+      "腸骨",
+      "坐骨",
+      "尾骨"
+    ],
+    "origin_bones": [
+      "腸骨",
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "尾骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Coccyx"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Coccyx"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0020",
+    "name": "尾骨筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "坐骨棘",
+    "insertion": "尾骨",
+    "innervation": "仙骨神経叢枝 (S3〜S5)",
+    "action": "肛門挙筋の後方を補足する筋",
+    "bones": [
+      "坐骨",
+      "尾骨",
+      "仙骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "尾骨",
+      "仙骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Coccyx",
+      "Sacrum"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Coccyx",
+      "Sacrum"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0021",
+    "name": "外肛門括約筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "肛門尾骨靭帯（尾骨）",
+    "insertion": "会陰腱中心（会陰体）",
+    "innervation": "陰部神経",
+    "action": "肛門を締める",
+    "bones": [
+      "尾骨",
+      "恥骨",
+      "坐骨"
+    ],
+    "origin_bones": [
+      "尾骨"
+    ],
+    "insertion_bones": [
+      "恥骨",
+      "坐骨"
+    ],
+    "bones_right": [
+      "Coccyx",
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Coccyx",
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "修正: 起始・停止が外尿道括約筋のものになっていた。外肛門括約筋は肛門尾骨靭帯から会陰腱中心へ（資料なし。解剖学的知識による修正のため要確認）"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0022",
+    "name": "浅会陰横筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "会陰体",
+    "innervation": "陰部神経（会陰神経, S2〜S4）",
+    "action": "会陰腱中心を安定させる",
+    "bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "bones_right": [
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0023",
+    "name": "深会陰横筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "坐骨枝",
+    "insertion": "会陰腱中心",
+    "innervation": "陰部神経（会陰神経, S2〜S4）",
+    "action": "会陰腱中心を安定させる",
+    "bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "bones_right": [
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0024",
+    "name": "坐骨海綿体筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "坐骨枝",
+    "insertion": "陰茎海綿体（男性）",
+    "innervation": "陰部神経（会陰神経, S2〜S4）",
+    "action": "勃起した陰茎体と陰核体へ血液を送る",
+    "bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "恥骨"
+    ],
+    "bones_right": [
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0025",
+    "name": "球海綿体筋",
+    "regions": [
+      "会陰筋"
+    ],
+    "origin": "会陰体、尿道球、尿道海綿体の後部（男性）",
+    "insertion": "陰茎海綿体（男性）",
+    "innervation": "陰部神経（会陰神経, S2〜S4）",
+    "action": "陰茎と陰核の亀頭へ血液を送る",
+    "bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "origin_bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "恥骨"
+    ],
+    "bones_right": [
+      "Hip bone.r"
+    ],
+    "bones_left": [
+      "Hip bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0026",
+    "name": "僧帽筋",
+    "regions": [
+      "浅背筋"
+    ],
+    "origin": "外後頭隆起、項靭帯、棘突起（第7頚椎＋全胸椎）",
+    "insertion": "肩甲棘、肩峰、鎖骨外側1/3",
+    "innervation": "副神経、第2〜4頚神経",
+    "action": "上部は肩甲骨と鎖骨の挙上、中部は肩甲骨を内方に引き固定、下部は肩甲骨を回転し、上腕の挙上を助ける",
+    "bones": [
+      "後頭骨",
+      "頚椎",
+      "胸椎",
+      "鎖骨",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "後頭骨",
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "鎖骨",
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Occipital bone",
+      "Clavicle.r",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Occipital bone",
+      "Clavicle.l",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%83%A7%E5%B8%BD%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trapezius"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0027",
+    "name": "広背筋",
+    "regions": [
+      "浅背筋"
+    ],
+    "origin": "棘突起（第7胸椎以下の胸椎、腰椎、仙骨）、腸骨稜、下位（第9〜12）肋骨、肩甲骨下角",
+    "insertion": "小結節稜",
+    "innervation": "胸背神経",
+    "action": "肩関節の内転・内旋さらに背部へ回るように働く",
+    "bones": [
+      "胸椎",
+      "腰椎",
+      "仙骨",
+      "腸骨",
+      "肋骨",
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "胸椎",
+      "腰椎",
+      "仙骨",
+      "腸骨",
+      "肋骨",
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Sacrum",
+      "Hip bone.r",
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Sacrum",
+      "Hip bone.l",
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 椎骨の起始範囲が資料により異なる(第7胸椎以下／第5胸椎〜)。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E8%83%8C%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0028",
+    "name": "肩甲挙筋",
+    "regions": [
+      "浅背筋"
+    ],
+    "origin": "第1〜4頚椎横突起",
+    "insertion": "肩甲骨上角",
+    "innervation": "肩甲背神経",
+    "action": "肩甲骨を上内方に引く",
+    "bones": [
+      "頚椎",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "Atlas (C1)",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "Atlas (C1)",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0029",
+    "name": "小菱形筋",
+    "regions": [
+      "浅背筋"
+    ],
+    "origin": "第6、7頚椎棘突起",
+    "insertion": "肩甲骨内側縁上部",
+    "innervation": "肩甲背神経 (C4〜C5)",
+    "action": "肩甲骨を上内方に引く",
+    "bones": [
+      "頚椎",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "Vertebra C6",
+      "Vertebra C7",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "Vertebra C6",
+      "Vertebra C7",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 日本の教科書は第6・7頚椎棘突起、Gray's系は C7〜T1。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0030",
+    "name": "大菱形筋",
+    "regions": [
+      "浅背筋"
+    ],
+    "origin": "第1〜4胸椎棘突起",
+    "insertion": "肩甲骨内側縁",
+    "innervation": "肩甲背神経 (C4〜C5)",
+    "action": "肩甲骨を内側上方へ引き寄せ、固定する（下方回旋）",
+    "bones": [
+      "胸椎",
+      "肩甲骨"
+    ],
+    "origin_bones": [
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "肩甲骨"
+    ],
+    "bones_right": [
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Scapula.r"
+    ],
+    "bones_left": [
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Scapula.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 第1〜4胸椎(日本)と T2〜T5(英)で範囲が異なる。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0031",
+    "name": "上後鋸筋",
+    "regions": [
+      "深背筋 第１層（棘肋筋）"
+    ],
+    "origin": "第5頚椎〜第2胸椎の棘突起、項靭帯",
+    "insertion": "第2〜5肋骨",
+    "innervation": "肋間神経",
+    "action": "肋骨を引き上げる（吸息の補助筋）",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "肋骨"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r"
+    ],
+    "bones_left": [
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 起始の範囲が資料により異なる(第5頚椎〜第2胸椎／C7〜T3)。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0032",
+    "name": "下後鋸筋",
+    "regions": [
+      "深背筋 第２層（棘肋筋）"
+    ],
+    "origin": "第10胸椎〜第2腰椎の棘突起",
+    "insertion": "第9〜12肋骨",
+    "innervation": "肋間神経 (T9〜T11)、肋下神経 (T12)",
+    "action": "肋骨を引き下げる（呼息の補助筋）",
+    "bones": [
+      "胸椎",
+      "腰椎",
+      "肋骨"
+    ],
+    "origin_bones": [
+      "胸椎",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "肋骨"
+    ],
+    "bones_right": [
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r"
+    ],
+    "bones_left": [
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 起始の範囲が資料により異なる(第10胸椎〜第2腰椎／T11〜L2)。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0033",
+    "name": "板状筋",
+    "regions": [
+      "深背筋 第2層 (固有背筋)"
+    ],
+    "origin": "下位（第4〜7）頚椎および上位（第1〜5）胸椎の棘突起",
+    "insertion": "乳様突起（側頭骨）、第1〜2頚椎横突起",
+    "innervation": "脊髄神経後枝",
+    "action": "頭および脊柱の背屈と側屈",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "後頭骨",
+      "側頭骨"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "後頭骨",
+      "側頭骨",
+      "頚椎"
+    ],
+    "bones_right": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Atlas (C1)",
+      "Axis (C2)",
+      "Occipital bone",
+      "Temporal bone.r"
+    ],
+    "bones_left": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Atlas (C1)",
+      "Axis (C2)",
+      "Occipital bone",
+      "Temporal bone.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0034",
+    "name": "腸肋筋(脊柱起立筋)",
+    "regions": [
+      "深背筋 第3層 (固有背筋)"
+    ],
+    "origin": "第3〜6肋骨上縁、下位6本の肋骨上縁、胸腰筋膜",
+    "insertion": "第4〜6頚椎横突起、肋骨角（第1〜12肋骨）",
+    "innervation": "脊髄神経後枝",
+    "action": "頭および脊柱の背屈と側屈",
+    "bones": [
+      "仙骨",
+      "腸骨",
+      "腰椎",
+      "肋骨",
+      "頚椎"
+    ],
+    "origin_bones": [
+      "仙骨",
+      "腸骨",
+      "腰椎",
+      "肋骨"
+    ],
+    "insertion_bones": [
+      "肋骨",
+      "頚椎"
+    ],
+    "bones_right": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Sacrum",
+      "Hip bone.r",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6"
+    ],
+    "bones_left": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Sacrum",
+      "Hip bone.l",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 多部位に分かれる筋で、起始の記載が部分的。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iliocostalis"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0035",
+    "name": "最長筋(脊柱起立筋)",
+    "regions": [
+      "深背筋 第4層 (固有背筋)"
+    ],
+    "origin": "上位胸椎と下位頚椎の横突起、胸椎棘突起、腰椎、仙骨後面",
+    "insertion": "側頭骨乳様突起の後縁、第2〜6頚椎横突起、第3〜12胸椎横突起および肋骨",
+    "innervation": "脊髄神経後枝",
+    "action": "頭および脊柱の背屈と側屈",
+    "bones": [
+      "仙骨",
+      "腰椎",
+      "胸椎",
+      "頚椎",
+      "側頭骨",
+      "肋骨"
+    ],
+    "origin_bones": [
+      "仙骨",
+      "腰椎",
+      "胸椎",
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "胸椎",
+      "頚椎",
+      "側頭骨",
+      "肋骨"
+    ],
+    "bones_right": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Sacrum",
+      "Axis (C2)",
+      "Vertebra C3",
+      "First rib.r",
+      "Second rib.r",
+      "Third rib.r",
+      "Fourth rib.r",
+      "Fifth rib.r",
+      "Sixth rib.r",
+      "Seventh rib.r",
+      "Eighth rib.r",
+      "Ninth rib.r",
+      "Tenth rib.r",
+      "Eleventh rib.r",
+      "Twelfth rib.r",
+      "Temporal bone.r"
+    ],
+    "bones_left": [
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Sacrum",
+      "Axis (C2)",
+      "Vertebra C3",
+      "First rib.l",
+      "Second rib.l",
+      "Third rib.l",
+      "Fourth rib.l",
+      "Fifth rib.l",
+      "Sixth rib.l",
+      "Seventh rib.l",
+      "Eighth rib.l",
+      "Ninth rib.l",
+      "Tenth rib.l",
+      "Eleventh rib.l",
+      "Twelfth rib.l",
+      "Temporal bone.l"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 多部位に分かれる筋で、資料の記載が簡略。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Longissimus"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0036",
+    "name": "棘筋(脊柱起立筋)",
+    "regions": [
+      "深背筋 第5層 (固有背筋)"
+    ],
+    "origin": "下位頚椎と上位胸椎の棘突起、下位胸椎と上位腰椎の棘突起",
+    "insertion": "半棘筋内側縁、第2〜4頚椎棘突起、第2〜9胸椎棘突起",
+    "innervation": "脊髄神経後枝",
+    "action": "頭および脊柱の背屈と側屈",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "bones_right": [
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9"
+    ],
+    "bones_left": [
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 多部位に分かれる筋で、資料の記載が簡略。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spinalis"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0037",
+    "name": "半棘筋(横突棘筋)",
+    "regions": [
+      "深背筋 第7層 (固有背筋)"
+    ],
+    "origin": "下位3〜4頚椎棘突起、胸椎の横突起",
+    "insertion": "後頭骨の上項線と下項線の間、第2〜6頚椎棘突起、上位胸椎棘突起",
+    "innervation": "脊髄神経後枝",
+    "action": "両側が働くと脊柱と頭部を後屈（伸展）し、一側が働くと反対側へ回旋する",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "後頭骨",
+      "頚椎",
+      "胸椎"
+    ],
+    "bones_right": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Axis (C2)",
+      "Vertebra C3",
+      "Occipital bone"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 頭・頚・胸の3部に分かれ、資料の記載が簡略。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0038",
+    "name": "多裂筋(横突棘筋)",
+    "regions": [
+      "深背筋 第9層 (固有背筋)"
+    ],
+    "origin": "第4頚椎から仙骨背面に至る間の横突起",
+    "insertion": "2〜4個上位の棘突起",
+    "innervation": "脊髄神経後枝",
+    "action": "両側が働くと脊柱を後屈（伸展）し、一側が働くと脊柱を同側屈曲・反対側回旋する",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎",
+      "仙骨"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎",
+      "仙骨"
+    ],
+    "insertion_bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "bones_right": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Sacrum",
+      "Axis (C2)",
+      "Vertebra C3"
+    ],
+    "bones_left": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Sacrum",
+      "Axis (C2)",
+      "Vertebra C3"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 起始の記載が資料により異なる。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Multifidus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0039",
+    "name": "回旋筋(横突棘筋)",
+    "regions": [
+      "深背筋 第11層 (固有背筋)"
+    ],
+    "origin": "椎骨（環椎を除く）の横突起",
+    "insertion": "1〜2個上位の椎骨の椎弓",
+    "innervation": "脊髄神経後枝",
+    "action": "両側が働くと脊柱を伸展し、一側が働くと脊柱を反対側へ回旋する",
+    "bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "頚椎",
+      "胸椎",
+      "腰椎"
+    ],
+    "bones_right": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5"
+    ],
+    "bones_left": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Vertebra T4",
+      "Vertebra T5",
+      "Vertebra T6",
+      "Vertebra T7",
+      "Vertebra T8",
+      "Vertebra T9",
+      "Vertebra T10",
+      "Vertebra T11",
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5"
+    ],
+    "four_region": "体幹",
+    "review_status": "draft",
+    "review_notes": [
+      "判断保留: 資料の記載が簡略。教科書で確認"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rotatores_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0040",
+    "name": "小後頭直筋",
+    "regions": [
+      "体幹の筋 – 背筋 – 後頭下筋"
+    ],
+    "origin": "第1頚椎（環椎）の後結節",
+    "insertion": "後頭骨の下項線の内側1/3部",
+    "innervation": "後頭下神経（C1後枝）",
+    "action": "頭を後ろに引いて直立位に保持する。一側が働けば同側に曲がる",
+    "bones": [
+      "環椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "環椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 後頭下筋群は後頭下神経（C1後枝）。「脊髄神経後枝」では広すぎるため具体化"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0041",
+    "name": "大後頭直筋",
+    "regions": [
+      "体幹の筋 – 背筋 – 後頭下筋"
+    ],
+    "origin": "第2頚椎（軸椎）の棘突起",
+    "insertion": "後頭骨の下項線の中央部",
+    "innervation": "後頭下神経（C1後枝）",
+    "action": "両側が働くと頭部を後屈（伸展）し、一側が働くと頭部を同側に回旋する",
+    "bones": [
+      "軸椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "軸椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Axis (C2)",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Axis (C2)",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 後頭下筋群は後頭下神経（C1後枝）。「脊髄神経後枝」では広すぎるため具体化"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0042",
+    "name": "上頭斜筋",
+    "regions": [
+      "体幹の筋 – 背筋 – 後頭下筋"
+    ],
+    "origin": "第1頚椎（環椎）の横突起",
+    "insertion": "上項線と下項線との間で頭半棘筋の外側の後頭骨",
+    "innervation": "後頭下神経（C1後枝）",
+    "action": "両側が働くと頭部を後屈（伸展）し、一側が働くと頭部を同側に側屈する",
+    "bones": [
+      "環椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "環椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 後頭下筋群は後頭下神経（C1後枝）。「脊髄神経後枝」では広すぎるため具体化"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0043",
+    "name": "下頭斜筋",
+    "regions": [
+      "体幹の筋 – 背筋 – 後頭下筋"
+    ],
+    "origin": "第2頚椎（軸椎）の棘突起",
+    "insertion": "第1頚椎（環椎）の横突起",
+    "innervation": "後頭下神経（C1後枝）",
+    "action": "頭部（環椎）を同側に回旋する",
+    "bones": [
+      "軸椎",
+      "環椎"
+    ],
+    "origin_bones": [
+      "軸椎"
+    ],
+    "insertion_bones": [
+      "環椎"
+    ],
+    "bones_right": [
+      "Axis (C2)",
+      "Atlas (C1)"
+    ],
+    "bones_left": [
+      "Axis (C2)",
+      "Atlas (C1)"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 後頭下筋群は後頭下神経（C1後枝）。「脊髄神経後枝」では広すぎるため具体化"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0044",
+    "name": "棘上筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "棘上窩",
+    "insertion": "大結節",
+    "innervation": "肩甲上神経",
+    "action": "肩関節の外転",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8A%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0045",
+    "name": "棘下筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "棘下窩",
+    "insertion": "大結節",
+    "innervation": "肩甲上神経",
+    "action": "肩関節の外旋",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8B%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0046",
+    "name": "小円筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "肩甲骨外側縁",
+    "insertion": "大結節",
+    "innervation": "腋窩神経",
+    "action": "肩関節の外旋",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%86%86%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teres_minor_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0047",
+    "name": "三角筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "肩甲骨の肩峰、肩甲棘、鎖骨の外側1/3",
+    "insertion": "上腕骨の三角筋粗面",
+    "innervation": "腋窩神経 (C5〜C6)",
+    "action": "肩関節の外転（側方挙上）、屈曲（前方挙上）、伸展（後方挙上）",
+    "bones": [
+      "鎖骨",
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "鎖骨",
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Clavicle.r",
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Clavicle.l",
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deltoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0048",
+    "name": "肩甲下筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "肩甲下窩",
+    "insertion": "小結節",
+    "innervation": "上肩甲下神経・下肩甲下神経 (C5〜C6)",
+    "action": "肩関節の内旋",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%82%A9%E7%94%B2%E4%B8%8B%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subscapularis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0049",
+    "name": "大円筋",
+    "regions": [
+      "上肢帯の筋"
+    ],
+    "origin": "肩甲骨下角",
+    "insertion": "小結節稜",
+    "innervation": "下肩甲下神経 (C5〜C6)",
+    "action": "肩関節の内旋・内転",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%86%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teres_major_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0050",
+    "name": "烏口腕筋",
+    "regions": [
+      "上腕の屈筋群"
+    ],
+    "origin": "烏口突起",
+    "insertion": "上腕骨体",
+    "innervation": "筋皮神経",
+    "action": "肩関節の屈曲・内転",
+    "bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "上腕骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%83%8F%E5%8F%A3%E8%85%95%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0051",
+    "name": "上腕二頭筋",
+    "regions": [
+      "上腕の屈筋群"
+    ],
+    "origin": "長頭：関節上結節、短頭：烏口突起",
+    "insertion": "橈骨粗面",
+    "innervation": "筋皮神経",
+    "action": "肘関節の屈曲・前腕の回外",
+    "bones": [
+      "肩甲骨",
+      "橈骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "橈骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Radius.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Radius.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%BA%8C%E9%A0%AD%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Biceps"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0052",
+    "name": "上腕筋",
+    "regions": [
+      "上腕の屈筋群"
+    ],
+    "origin": "上腕骨前面の下半部",
+    "insertion": "尺骨粗面",
+    "innervation": "筋皮神経（C5〜C6）、橈骨神経（外側の一部）",
+    "action": "肘関節の屈曲",
+    "bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "尺骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 筋皮神経と橈骨神経の二重支配（外側の一部は橈骨神経）"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brachialis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0053",
+    "name": "上腕三頭筋",
+    "regions": [
+      "上腕の伸筋群"
+    ],
+    "origin": "長頭：関節下結節、外側頭：上腕骨外側面、内側頭：上腕骨後面",
+    "insertion": "肘頭",
+    "innervation": "橈骨神経",
+    "action": "肘関節の伸展",
+    "bones": [
+      "肩甲骨",
+      "上腕骨",
+      "尺骨"
+    ],
+    "origin_bones": [
+      "肩甲骨",
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "尺骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Humerus.r",
+      "Ulna.r"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Humerus.l",
+      "Ulna.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%B8%89%E9%A0%AD%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Triceps"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0054",
+    "name": "肘筋",
+    "regions": [
+      "上腕の伸筋群"
+    ],
+    "origin": "外側上顆",
+    "insertion": "尺骨上部後面",
+    "innervation": "橈骨神経",
+    "action": "肘関節の伸展",
+    "bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "尺骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%82%98%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anconeus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0055",
+    "name": "円回内筋",
+    "regions": [
+      "前腕の屈筋群(浅層)"
+    ],
+    "origin": "上腕頭：内側上顆、尺骨頭：鈎状突起",
+    "insertion": "橈骨中部の外側面（回内筋粗面）",
+    "innervation": "正中神経",
+    "action": "前腕の回内と肘関節の屈曲",
+    "bones": [
+      "上腕骨",
+      "尺骨",
+      "橈骨"
+    ],
+    "origin_bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "橈骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r",
+      "Radius.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l",
+      "Radius.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%9B%9E%E5%86%85%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0056",
+    "name": "橈側手根屈筋",
+    "regions": [
+      "前腕の屈筋群(浅層)"
+    ],
+    "origin": "内側上顆",
+    "insertion": "第2、3中手骨底",
+    "innervation": "正中神経",
+    "action": "手関節の屈曲・外転（橈屈）",
+    "bones": [
+      "上腕骨",
+      "第2中手骨",
+      "第3中手骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "第2中手骨",
+      "第3中手骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Second metacarpal bone.r",
+      "Third metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Second metacarpal bone.l",
+      "Third metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0057",
+    "name": "長掌筋",
+    "regions": [
+      "前腕の屈筋群(浅層)"
+    ],
+    "origin": "内側上顆",
+    "insertion": "手掌腱膜",
+    "innervation": "正中神経",
+    "action": "手関節の屈曲",
+    "bones": [
+      "上腕骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Humerus.r"
+    ],
+    "bones_left": [
+      "Humerus.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%8E%8C%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palmaris_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0058",
+    "name": "浅指屈筋",
+    "regions": [
+      "前腕の屈筋群(浅層)"
+    ],
+    "origin": "上腕尺骨頭：内側上顆、尺骨粗面",
+    "insertion": "第2〜5中節骨底",
+    "innervation": "正中神経",
+    "action": "第2〜5指のMP関節およびPIP関節を屈曲",
+    "bones": [
+      "上腕骨",
+      "尺骨",
+      "橈骨",
+      "中節骨"
+    ],
+    "origin_bones": [
+      "上腕骨",
+      "尺骨",
+      "橈骨"
+    ],
+    "insertion_bones": [
+      "中節骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r",
+      "Radius.r",
+      "Middle phalanx of second finger of hand.r",
+      "Middle phalanx of third finger of hand.r",
+      "Middle phalanx of fourth finger of hand.r",
+      "Middle phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l",
+      "Radius.l",
+      "Middle phalanx of second finger of hand.l",
+      "Middle phalanx of third finger of hand.l",
+      "Middle phalanx of fourth finger of hand.l",
+      "Middle phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E6%8C%87%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0059",
+    "name": "尺側手根屈筋",
+    "regions": [
+      "前腕の屈筋群(浅層)"
+    ],
+    "origin": "上腕頭：内側上顆、尺骨頭：尺骨上半部の後縁",
+    "insertion": "豆状骨（豆鈎靱帯を介して有鈎骨まで腱が伸びる）、第5中手骨底",
+    "innervation": "尺骨神経",
+    "action": "関節の屈曲と内転（尺屈）",
+    "bones": [
+      "上腕骨",
+      "尺骨",
+      "豆状骨",
+      "有鈎骨",
+      "第5中手骨"
+    ],
+    "origin_bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "豆状骨",
+      "有鈎骨",
+      "第5中手骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r",
+      "Fifth metacarpal bone.r",
+      "Pisiform bone.r",
+      "Hamate bone.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l",
+      "Fifth metacarpal bone.l",
+      "Pisiform bone.l",
+      "Hamate bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0060",
+    "name": "深指屈筋",
+    "regions": [
+      "前腕の屈筋群(深層)"
+    ],
+    "origin": "尺骨前面、前腕骨間膜",
+    "insertion": "第2〜5末節骨底",
+    "innervation": "橈側半は正中神経（前骨間神経）、尺側半は尺骨神経",
+    "action": "第2〜5指のDIP関節を屈曲",
+    "bones": [
+      "尺骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "末節骨"
+    ],
+    "bones_right": [
+      "Ulna.r",
+      "Distal phalanx of second finger of hand.r",
+      "Distal phalanx of third finger of hand.r",
+      "Distal phalanx of fourth finger of hand.r",
+      "Distal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Ulna.l",
+      "Distal phalanx of second finger of hand.l",
+      "Distal phalanx of third finger of hand.l",
+      "Distal phalanx of fourth finger of hand.l",
+      "Distal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%8C%87%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0061",
+    "name": "長母指屈筋",
+    "regions": [
+      "前腕の屈筋群(深層)",
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "橈骨前面、前腕骨間膜",
+    "insertion": "母指末節骨底",
+    "innervation": "正中神経（前骨間神経, C7〜C8）",
+    "action": "母指のMP・IP関節を屈曲",
+    "bones": [
+      "橈骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "橈骨"
+    ],
+    "insertion_bones": [
+      "末節骨"
+    ],
+    "bones_right": [
+      "Radius.r",
+      "Distal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Radius.l",
+      "Distal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「腓骨下部後面」と神経の「脛骨神経」は足の長母趾屈筋の記載が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0062",
+    "name": "方形回内筋",
+    "regions": [
+      "前腕の屈筋群(深層)"
+    ],
+    "origin": "尺骨下部前面",
+    "insertion": "橈骨下部前面",
+    "innervation": "正中神経（前骨間神経, C8〜Th1）",
+    "action": "前腕の回内",
+    "bones": [
+      "尺骨",
+      "橈骨"
+    ],
+    "origin_bones": [
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "橈骨"
+    ],
+    "bones_right": [
+      "Ulna.r",
+      "Radius.r"
+    ],
+    "bones_left": [
+      "Ulna.l",
+      "Radius.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E5%BD%A2%E5%9B%9E%E5%86%85%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0063",
+    "name": "腕橈骨筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "上腕骨下部外側縁",
+    "insertion": "橈骨茎状突起",
+    "innervation": "橈骨神経",
+    "action": "肘関節の屈曲",
+    "bones": [
+      "上腕骨",
+      "橈骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "橈骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Radius.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Radius.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%85%95%E6%A9%88%E9%AA%A8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brachioradialis"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0064",
+    "name": "長橈側手根伸筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "第2中手骨底",
+    "innervation": "橈骨神経",
+    "action": "手関節の伸展（背屈）と外転（橈屈）",
+    "bones": [
+      "上腕骨",
+      "第2中手骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "第2中手骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Second metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Second metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 筋名の誤記（長「頭」側 → 長「橈」側）"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0065",
+    "name": "短橈側手根伸筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "第3中手骨底",
+    "innervation": "橈骨神経",
+    "action": "手関節の背屈（伸展）、橈屈（外転）",
+    "bones": [
+      "上腕骨",
+      "第3中手骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "第3中手骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Third metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Third metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0066",
+    "name": "総指伸筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "第2〜5指の中節骨と末節骨",
+    "innervation": "橈骨神経",
+    "action": "手関節の伸展（背屈）と第2〜5指の伸展",
+    "bones": [
+      "上腕骨",
+      "中節骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "中節骨",
+      "末節骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Middle phalanx of second finger of hand.r",
+      "Middle phalanx of third finger of hand.r",
+      "Middle phalanx of fourth finger of hand.r",
+      "Middle phalanx of fifth finger of hand.r",
+      "Distal phalanx of second finger of hand.r",
+      "Distal phalanx of third finger of hand.r",
+      "Distal phalanx of fourth finger of hand.r",
+      "Distal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Middle phalanx of second finger of hand.l",
+      "Middle phalanx of third finger of hand.l",
+      "Middle phalanx of fourth finger of hand.l",
+      "Middle phalanx of fifth finger of hand.l",
+      "Distal phalanx of second finger of hand.l",
+      "Distal phalanx of third finger of hand.l",
+      "Distal phalanx of fourth finger of hand.l",
+      "Distal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B7%8F%E6%8C%87%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0067",
+    "name": "小指伸筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "第5指（小指）の指背腱膜、末節骨底",
+    "innervation": "橈骨神経",
+    "action": "第5指の伸展",
+    "bones": [
+      "上腕骨",
+      "中節骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "上腕骨"
+    ],
+    "insertion_bones": [
+      "中節骨",
+      "末節骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Middle phalanx of fifth finger of hand.r",
+      "Distal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Middle phalanx of fifth finger of hand.l",
+      "Distal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0068",
+    "name": "尺側手根伸筋",
+    "regions": [
+      "前腕の伸筋群(浅層)"
+    ],
+    "origin": "外側上顆、尺骨後面",
+    "insertion": "第5中手骨底",
+    "innervation": "橈骨神経",
+    "action": "手関節の伸展と内転（尺屈）",
+    "bones": [
+      "上腕骨",
+      "尺骨",
+      "第5中手骨"
+    ],
+    "origin_bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "第5中手骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r",
+      "Fifth metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l",
+      "Fifth metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0069",
+    "name": "回外筋",
+    "regions": [
+      "前腕の伸筋群(深層)"
+    ],
+    "origin": "外側上顆、尺骨の回外筋稜",
+    "insertion": "橈骨上部外側面",
+    "innervation": "橈骨神経",
+    "action": "前腕の回外",
+    "bones": [
+      "上腕骨",
+      "尺骨",
+      "橈骨"
+    ],
+    "origin_bones": [
+      "上腕骨",
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "橈骨"
+    ],
+    "bones_right": [
+      "Humerus.r",
+      "Ulna.r",
+      "Radius.r"
+    ],
+    "bones_left": [
+      "Humerus.l",
+      "Ulna.l",
+      "Radius.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E5%A4%96%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supinator_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0070",
+    "name": "長母指外転筋",
+    "regions": [
+      "前腕の伸筋群(深層)"
+    ],
+    "origin": "橈骨および尺骨の中央部後面、前腕骨間膜",
+    "insertion": "第1中手骨底",
+    "innervation": "橈骨神経深枝（後骨間神経, C7〜C8）",
+    "action": "母指の外転",
+    "bones": [
+      "尺骨",
+      "橈骨",
+      "第1中手骨"
+    ],
+    "origin_bones": [
+      "尺骨",
+      "橈骨"
+    ],
+    "insertion_bones": [
+      "第1中手骨"
+    ],
+    "bones_right": [
+      "Ulna.r",
+      "Radius.r",
+      "First metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Ulna.l",
+      "Radius.l",
+      "First metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0071",
+    "name": "短母指伸筋",
+    "regions": [
+      "前腕の伸筋群(深層)",
+      "足背筋"
+    ],
+    "origin": "橈骨後面、前腕骨間膜",
+    "insertion": "母指基節骨底",
+    "innervation": "橈骨神経深枝（後骨間神経, C7〜C8）",
+    "action": "母指のMP関節の伸展、母指の伸展",
+    "bones": [
+      "橈骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "橈骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Radius.r",
+      "Proximal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Radius.l",
+      "Proximal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「踵骨上面」と神経の「深腓骨神経」は足の短母趾伸筋の記載が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0072",
+    "name": "長母指伸筋",
+    "regions": [
+      "前腕の伸筋群(深層)",
+      "下腿前面の筋 (伸筋群)"
+    ],
+    "origin": "尺骨後面、前腕骨間膜",
+    "insertion": "母指末節骨底",
+    "innervation": "橈骨神経深枝（後骨間神経, C7〜C8）",
+    "action": "母指のIP関節の伸展、母指の伸展",
+    "bones": [
+      "尺骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "末節骨"
+    ],
+    "bones_right": [
+      "Ulna.r",
+      "Distal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Ulna.l",
+      "Distal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「脛骨内側面、下腿骨間膜」と停止の「足背の母指末節骨底」は足の長母趾伸筋の記載が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0073",
+    "name": "示指伸筋",
+    "regions": [
+      "前腕の伸筋群(深層)"
+    ],
+    "origin": "尺骨下部孔面、前腕骨間膜",
+    "insertion": "第2指の背側腱膜",
+    "innervation": "橈骨神経深枝（後骨間神経, C7〜C8）",
+    "action": "示指の伸展",
+    "bones": [
+      "尺骨",
+      "中節骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "尺骨"
+    ],
+    "insertion_bones": [
+      "中節骨",
+      "末節骨"
+    ],
+    "bones_right": [
+      "Ulna.r",
+      "Middle phalanx of second finger of hand.r",
+      "Distal phalanx of second finger of hand.r"
+    ],
+    "bones_left": [
+      "Ulna.l",
+      "Middle phalanx of second finger of hand.l",
+      "Distal phalanx of second finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%A4%BA%E6%8C%87%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0074",
+    "name": "短母指外転筋",
+    "regions": [
+      "母指球筋"
+    ],
+    "origin": "舟状骨、屈筋支帯",
+    "insertion": "母指基節骨底",
+    "innervation": "正中神経",
+    "action": "母指の外転",
+    "bones": [
+      "舟状骨",
+      "大菱形骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "舟状骨",
+      "大菱形骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Scaphoid bone.r",
+      "Trapezium bone.r",
+      "Proximal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Scaphoid bone.l",
+      "Trapezium bone.l",
+      "Proximal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0075",
+    "name": "母指対立筋",
+    "regions": [
+      "母指球筋"
+    ],
+    "origin": "大菱形骨、屈筋支帯",
+    "insertion": "第1中手骨体の橈側縁",
+    "innervation": "正中神経（母指球筋反回枝, C8〜Th1）",
+    "action": "母指の対立運動",
+    "bones": [
+      "大菱形骨",
+      "第1中手骨"
+    ],
+    "origin_bones": [
+      "大菱形骨"
+    ],
+    "insertion_bones": [
+      "第1中手骨"
+    ],
+    "bones_right": [
+      "Trapezium bone.r",
+      "First metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Trapezium bone.l",
+      "First metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0076",
+    "name": "短母指屈筋",
+    "regions": [
+      "母指球筋"
+    ],
+    "origin": "浅頭：屈筋支帯、大菱形骨、深頭：小菱形骨、有頭骨",
+    "insertion": "母指基節骨底",
+    "innervation": "浅頭は正中神経、深頭は尺骨神経深枝",
+    "action": "母指のMP関節の屈曲",
+    "bones": [
+      "大菱形骨",
+      "小菱形骨",
+      "有頭骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "大菱形骨",
+      "小菱形骨",
+      "有頭骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Trapezium bone.r",
+      "Trapezoid bone.r",
+      "Capitate bone.r",
+      "Proximal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Trapezium bone.l",
+      "Trapezoid bone.l",
+      "Capitate bone.l",
+      "Proximal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「外側楔状骨、立方骨」は足の短母趾屈筋の記載が混入。停止の重複表記も整理"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0077",
+    "name": "母指内転筋",
+    "regions": [
+      "母指球筋"
+    ],
+    "origin": "横頭：第3中手骨掌面、斜頭：第2、第3中手骨底、有頭骨、小菱形骨",
+    "insertion": "母指基節骨底",
+    "innervation": "尺骨神経深枝（C8〜Th1）",
+    "action": "母指の内転（第2指に近づける）",
+    "bones": [
+      "有頭骨",
+      "小菱形骨",
+      "第2中手骨",
+      "第3中手骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "有頭骨",
+      "小菱形骨",
+      "第2中手骨",
+      "第3中手骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Second metacarpal bone.r",
+      "Third metacarpal bone.r",
+      "Capitate bone.r",
+      "Trapezoid bone.r",
+      "Proximal phalanx of first finger of hand.r"
+    ],
+    "bones_left": [
+      "Second metacarpal bone.l",
+      "Third metacarpal bone.l",
+      "Capitate bone.l",
+      "Trapezoid bone.l",
+      "Proximal phalanx of first finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「中足骨」と神経の「外側足底神経」は足の母趾内転筋の記載が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%86%85%E8%BB%A2%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0078",
+    "name": "短掌筋",
+    "regions": [
+      "小指球筋"
+    ],
+    "origin": "手掌腱膜の尺側縁",
+    "insertion": "小指球の皮膚",
+    "innervation": "尺骨神経浅枝（C8〜Th1）",
+    "action": "小指球の尺側縁の皮膚の緊張",
+    "bones": [
+      "第5中手骨"
+    ],
+    "origin_bones": [],
+    "insertion_bones": [
+      "第5中手骨"
+    ],
+    "bones_right": [
+      "Fifth metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Fifth metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 神経の記載が他の筋のものだった。尺骨神経浅枝が正しい"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%8E%8C%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palmaris_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0079",
+    "name": "小指外転筋",
+    "regions": [
+      "小指球筋"
+    ],
+    "origin": "豆状骨、屈筋支帯",
+    "insertion": "小指基節骨底（尺側）",
+    "innervation": "尺骨神経深枝（C8〜Th1）",
+    "action": "小指の外転、小指の外転・屈曲",
+    "bones": [
+      "豆状骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "豆状骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Pisiform bone.r",
+      "Proximal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Pisiform bone.l",
+      "Proximal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「踵骨隆起」と神経の「外側足底神経」は足の小趾外転筋の記載が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0080",
+    "name": "短小指屈筋",
+    "regions": [
+      "小指球筋"
+    ],
+    "origin": "有鈎骨鉤、屈筋支帯",
+    "insertion": "小指基節骨底",
+    "innervation": "尺骨神経深枝（C7〜Th1）",
+    "action": "小指のMP関節の屈曲",
+    "bones": [
+      "有鈎骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "有鈎骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Hamate bone.r",
+      "Proximal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Hamate bone.l",
+      "Proximal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の「第5中足骨底、長腓骨筋の腱鞘」は足の短小趾屈筋の記載が混入。神経も訂正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E5%B0%8F%E6%8C%87%E5%B1%88%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_hand"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0081",
+    "name": "小指対立筋",
+    "regions": [
+      "小指球筋"
+    ],
+    "origin": "有鈎骨、屈筋支帯",
+    "insertion": "第5中手骨の尺側縁",
+    "innervation": "尺骨神経",
+    "action": "小指が母指と向かい合うのを助ける",
+    "bones": [
+      "有鈎骨",
+      "第5中手骨"
+    ],
+    "origin_bones": [
+      "有鈎骨"
+    ],
+    "insertion_bones": [
+      "第5中手骨"
+    ],
+    "bones_right": [
+      "Hamate bone.r",
+      "Fifth metacarpal bone.r"
+    ],
+    "bones_left": [
+      "Hamate bone.l",
+      "Fifth metacarpal bone.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0082",
+    "name": "虫様筋",
+    "regions": [
+      "中手筋",
+      "中足筋"
+    ],
+    "origin": "深指屈筋腱（第1・2は橈側縁、第3・4は相対する側）",
+    "insertion": "第2〜5指の指背腱膜（基節骨底の橈側から加わる）",
+    "innervation": "第1・2虫様筋は正中神経、第3・4虫様筋は尺骨神経深枝（C8〜Th1）",
+    "action": "第2〜5指のMP関節を屈曲させ、IP関節の伸展を助ける",
+    "bones": [
+      "第2中手骨",
+      "第3中手骨",
+      "第4中手骨",
+      "第5中手骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "第2中手骨",
+      "第3中手骨",
+      "第4中手骨",
+      "第5中手骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Second metacarpal bone.r",
+      "Third metacarpal bone.r",
+      "Fourth metacarpal bone.r",
+      "Fifth metacarpal bone.r",
+      "Proximal phalanx of second finger of hand.r",
+      "Proximal phalanx of third finger of hand.r",
+      "Proximal phalanx of fourth finger of hand.r",
+      "Proximal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Second metacarpal bone.l",
+      "Third metacarpal bone.l",
+      "Fourth metacarpal bone.l",
+      "Fifth metacarpal bone.l",
+      "Proximal phalanx of second finger of hand.l",
+      "Proximal phalanx of third finger of hand.l",
+      "Proximal phalanx of fourth finger of hand.l",
+      "Proximal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 足の虫様筋の記載が混入していたため、手の筋のみに整理。神経は第1・2が正中神経、第3・4が尺骨神経深枝"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%99%AB%E6%A7%98%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0083",
+    "name": "掌側骨間筋",
+    "regions": [
+      "中手筋"
+    ],
+    "origin": "3個あり、第2中手骨の尺側と第4、5中手骨の橈側",
+    "insertion": "第2・4・5指の基節骨底および指背腱膜",
+    "innervation": "尺骨神経",
+    "action": "第3指に全ての指を近づける（指の内転）",
+    "bones": [
+      "第2中手骨",
+      "第4中手骨",
+      "第5中手骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "第2中手骨",
+      "第4中手骨",
+      "第5中手骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Second metacarpal bone.r",
+      "Fourth metacarpal bone.r",
+      "Fifth metacarpal bone.r",
+      "Proximal phalanx of second finger of hand.r",
+      "Proximal phalanx of fourth finger of hand.r",
+      "Proximal phalanx of fifth finger of hand.r"
+    ],
+    "bones_left": [
+      "Second metacarpal bone.l",
+      "Fourth metacarpal bone.l",
+      "Fifth metacarpal bone.l",
+      "Proximal phalanx of second finger of hand.l",
+      "Proximal phalanx of fourth finger of hand.l",
+      "Proximal phalanx of fifth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%8E%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0084",
+    "name": "背側骨間筋",
+    "regions": [
+      "中手筋",
+      "中足筋"
+    ],
+    "origin": "4個あり、2頭をもって第1〜5中手骨の相対する面から起こる",
+    "insertion": "第2〜4指基節骨底および指背腱膜（第2指橈側、第3指両側、第4指尺側）",
+    "innervation": "尺骨神経深枝 (C8〜Th1)",
+    "action": "第3指を中心に指を開く（指の外転）",
+    "bones": [
+      "中手骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "中手骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "First metacarpal bone.r",
+      "Second metacarpal bone.r",
+      "Third metacarpal bone.r",
+      "Fourth metacarpal bone.r",
+      "Fifth metacarpal bone.r",
+      "Proximal phalanx of second finger of hand.r",
+      "Proximal phalanx of third finger of hand.r",
+      "Proximal phalanx of fourth finger of hand.r"
+    ],
+    "bones_left": [
+      "First metacarpal bone.l",
+      "Second metacarpal bone.l",
+      "Third metacarpal bone.l",
+      "Fourth metacarpal bone.l",
+      "Fifth metacarpal bone.l",
+      "Proximal phalanx of second finger of hand.l",
+      "Proximal phalanx of third finger of hand.l",
+      "Proximal phalanx of fourth finger of hand.l"
+    ],
+    "four_region": "上肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始に足の背側骨間筋の記載（中足骨）が混入。手の筋のみに修正"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0085",
+    "name": "腸骨筋(腸腰筋)",
+    "regions": [
+      "内寛骨筋"
+    ],
+    "origin": "腸骨窩",
+    "insertion": "小転子",
+    "innervation": "大腿神経",
+    "action": "股関節の屈曲、下肢を固定すると上半身は前に曲がる",
+    "bones": [
+      "腸骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iliacus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0086",
+    "name": "大腰筋(腸腰筋)",
+    "regions": [
+      "内寛骨筋"
+    ],
+    "origin": "全腰椎の肋骨突起、第12胸椎〜第4腰椎の椎体と椎間円板",
+    "insertion": "大腿骨の小転子",
+    "innervation": "腰神経叢",
+    "action": "股関節の屈曲、外旋。骨盤の前傾、腰椎の前弯保持",
+    "bones": [
+      "胸椎",
+      "腰椎",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "胸椎",
+      "腰椎"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Vertebra T12",
+      "Vertebra L1",
+      "Vertebra L2",
+      "Vertebra L3",
+      "Vertebra L4",
+      "Vertebra L5",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Psoas_major_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0087",
+    "name": "大殿筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "腸骨外面（後殿筋線より後ろ）、仙骨後面、仙結節靭帯",
+    "insertion": "殿筋粗面、腸脛靭帯",
+    "innervation": "下殿神経",
+    "action": "股関節の伸展、腸脛靭帯を緊張させ膝関節を伸展させ直立姿勢を保つ、股関節の外転と外旋",
+    "bones": [
+      "腸骨",
+      "仙骨",
+      "大腿骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "腸骨",
+      "仙骨"
+    ],
+    "insertion_bones": [
+      "大腿骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Sacrum",
+      "Femur.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Sacrum",
+      "Femur.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gluteus_maximus"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0088",
+    "name": "中殿筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "腸骨外面（前殿筋線と後殿筋線の間）",
+    "insertion": "大転子",
+    "innervation": "上殿神経",
+    "action": "股関節の外転、前部の筋は内旋",
+    "bones": [
+      "腸骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gluteus_medius"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0089",
+    "name": "小殿筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "腸骨外面（前殿筋線と下殿筋線の間）",
+    "insertion": "大腿骨の大転子（前縁）",
+    "innervation": "上殿神経 (L4〜S1)",
+    "action": "股関節の外転、内旋",
+    "bones": [
+      "腸骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gluteus_minimus"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0090",
+    "name": "大腿筋膜張筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "上前腸骨棘",
+    "insertion": "腸脛靭帯",
+    "innervation": "上殿神経 (L4〜S1)",
+    "action": "股関節の屈曲・外転・内旋、膝関節の伸展・外旋",
+    "bones": [
+      "腸骨",
+      "大腿骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "大腿骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0091",
+    "name": "梨状筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "仙骨前面外側",
+    "insertion": "大転子",
+    "innervation": "仙骨神経叢",
+    "action": "股関節の外旋、股関節が屈曲している時は股関節の外転",
+    "bones": [
+      "仙骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "仙骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Sacrum",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Sacrum",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piriformis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0092",
+    "name": "内閉鎖筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "閉鎖膜の内面",
+    "insertion": "転子窩",
+    "innervation": "仙骨神経叢（内閉鎖筋神経, L5〜S2）",
+    "action": "股関節の外旋、外転（股関節屈曲時）",
+    "bones": [
+      "坐骨",
+      "恥骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "坐骨",
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_obturator_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0093",
+    "name": "上双子筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "坐骨棘",
+    "insertion": "大腿骨の転子窩（内閉鎖筋腱と合流）",
+    "innervation": "仙骨神経叢（内閉鎖筋神経, L5〜S2）",
+    "action": "股関節の外旋、外転（股関節屈曲時）",
+    "bones": [
+      "坐骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gemelli_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0094",
+    "name": "下双子筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "大腿骨の転子窩（内閉鎖筋腱と合流）",
+    "innervation": "仙骨神経叢（大腿方形筋神経, L4〜S1）",
+    "action": "股関節の外旋、外転（股関節屈曲時）",
+    "bones": [
+      "坐骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gemelli_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0095",
+    "name": "大腿方形筋",
+    "regions": [
+      "外寛骨筋"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "転子間稜",
+    "innervation": "仙骨神経叢（大腿方形筋神経, L4〜S1）",
+    "action": "股関節の外旋",
+    "bones": [
+      "坐骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0096",
+    "name": "縫工筋",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "上前腸骨棘",
+    "insertion": "脛骨粗面の内側（鵞足）",
+    "innervation": "大腿神経",
+    "action": "股関節の屈曲・外転・外旋、膝関節の屈曲・内旋",
+    "bones": [
+      "腸骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sartorius_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0097",
+    "name": "大腿直筋\n(大腿四頭筋)",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "下前腸骨棘",
+    "insertion": "４つの筋は合して膝蓋骨につき、膝蓋靱帯を経て脛骨粗面に終わる",
+    "innervation": "大腿神経",
+    "action": "膝関節の伸展、股関節の屈曲",
+    "bones": [
+      "腸骨",
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "腸骨"
+    ],
+    "insertion_bones": [
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Patella.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Patella.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_femoris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0098",
+    "name": "外側広筋\n(大腿四頭筋)",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "粗線外側唇",
+    "insertion": "４つの筋は合して膝蓋骨につき、膝蓋靱帯を経て脛骨粗面に終わる",
+    "innervation": "大腿神経",
+    "action": "膝関節の伸展",
+    "bones": [
+      "大腿骨",
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Patella.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Patella.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0099",
+    "name": "中間広筋\n(大腿四頭筋)",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "大腿骨前面",
+    "insertion": "４つの筋は合して膝蓋骨につき、膝蓋靱帯を経て脛骨粗面に終わる",
+    "innervation": "大腿神経",
+    "action": "膝関節の伸展",
+    "bones": [
+      "大腿骨",
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Patella.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Patella.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0100",
+    "name": "内側広筋\n(大腿四頭筋)",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "粗線内側唇",
+    "insertion": "４つの筋は合して膝蓋骨につき、膝蓋靱帯を経て脛骨粗面に終わる",
+    "innervation": "大腿神経",
+    "action": "膝関節の伸展",
+    "bones": [
+      "大腿骨",
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "膝蓋骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Patella.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Patella.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vastus_medialis"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0101",
+    "name": "膝関節筋",
+    "regions": [
+      "大腿前面の筋 (伸筋群)"
+    ],
+    "origin": "大腿骨下部前面",
+    "insertion": "膝関節包",
+    "innervation": "大腿神経",
+    "action": "膝関節の関節包を上方に引く",
+    "bones": [
+      "大腿骨",
+      "膝蓋骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "膝蓋骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Patella.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Patella.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Articularis_genus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "unavailable",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0102",
+    "name": "恥骨筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "恥骨櫛",
+    "insertion": "大腿骨の恥骨筋線",
+    "innervation": "大腿神経（一部は閉鎖神経）",
+    "action": "股関節の内転・屈曲",
+    "bones": [
+      "恥骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 神経は大腿神経が基本で、一部は閉鎖神経（二重支配のことがある）"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pectineus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0103",
+    "name": "長内転筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "恥骨体",
+    "insertion": "粗線内側唇",
+    "innervation": "閉鎖神経",
+    "action": "股関節の内転・屈曲",
+    "bones": [
+      "恥骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adductor_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0104",
+    "name": "短内転筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "恥骨下枝",
+    "insertion": "粗線内側唇",
+    "innervation": "閉鎖神経（前枝, L2〜L4）",
+    "action": "股関節の内転、屈曲、外旋補助",
+    "bones": [
+      "恥骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adductor_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0105",
+    "name": "大内転筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "恥骨下枝、坐骨枝、坐骨結節",
+    "insertion": "粗線内側唇、大腿骨の内転筋結節",
+    "innervation": "閉鎖神経（後枝, L2〜L4）および 坐骨神経（脛骨神経部, L4〜S1）の二重神経支配",
+    "action": "股関節の内転、筋の上方は股関節の屈曲、下方は伸展",
+    "bones": [
+      "恥骨",
+      "坐骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "恥骨",
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adductor_magnus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0106",
+    "name": "薄筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "恥骨下枝",
+    "insertion": "脛骨粗面の内側（鵞足）",
+    "innervation": "閉鎖神経（前枝, L2〜L3）",
+    "action": "股関節の内転、膝関節の屈曲・内旋",
+    "bones": [
+      "恥骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "恥骨"
+    ],
+    "insertion_bones": [
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gracilis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0107",
+    "name": "外閉鎖筋",
+    "regions": [
+      "大腿内面の筋（内転筋群）"
+    ],
+    "origin": "閉鎖膜の外面",
+    "insertion": "転子窩",
+    "innervation": "閉鎖神経（後枝, L3〜L4）",
+    "action": "股関節の外旋、内転",
+    "bones": [
+      "恥骨",
+      "坐骨",
+      "大腿骨"
+    ],
+    "origin_bones": [
+      "恥骨",
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "大腿骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Femur.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Femur.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/External_obturator_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0108",
+    "name": "長頭(大腿二頭筋)",
+    "regions": [
+      "大腿後面の筋（屈筋群）"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "腓骨頭",
+    "innervation": "坐骨神経（脛骨神経）",
+    "action": "股関節の伸展、膝関節の屈曲・外旋",
+    "bones": [
+      "坐骨",
+      "腓骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "腓骨",
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Fibula.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Fibula.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "draft",
+    "review_notes": [
+      "修正: 筋名にふりがなが混入していた",
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0109",
+    "name": "短頭(大腿二頭筋)",
+    "regions": [
+      "大腿後面の筋（屈筋群）"
+    ],
+    "origin": "粗線外側唇",
+    "insertion": "腓骨頭",
+    "innervation": "坐骨神経（総腓骨神経）",
+    "action": "膝関節の屈曲・外旋",
+    "bones": [
+      "大腿骨",
+      "腓骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "腓骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Fibula.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Fibula.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0110",
+    "name": "半腱様筋",
+    "regions": [
+      "大腿後面の筋（屈筋群）"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "脛骨粗面の内側（鵞足）",
+    "innervation": "坐骨神経（脛骨神経）",
+    "action": "股関節の伸展、膝関節の屈曲・内旋",
+    "bones": [
+      "坐骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Semitendinosus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0111",
+    "name": "半膜様筋",
+    "regions": [
+      "大腿後面の筋（屈筋群）"
+    ],
+    "origin": "坐骨結節",
+    "insertion": "脛骨内側顆の後部",
+    "innervation": "坐骨神経（脛骨神経）",
+    "action": "股関節の伸展、膝関節の屈曲・内旋",
+    "bones": [
+      "坐骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "坐骨"
+    ],
+    "insertion_bones": [
+      "脛骨"
+    ],
+    "bones_right": [
+      "Hip bone.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Hip bone.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Semimembranosus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0112",
+    "name": "前脛骨筋",
+    "regions": [
+      "下腿前面の筋 (伸筋群)"
+    ],
+    "origin": "脛骨外側面、下腿骨間膜",
+    "insertion": "内側楔状骨、第1中足骨底",
+    "innervation": "深腓骨神経",
+    "action": "足の背屈・内反",
+    "bones": [
+      "脛骨",
+      "第1中足骨",
+      "楔状骨"
+    ],
+    "origin_bones": [
+      "脛骨"
+    ],
+    "insertion_bones": [
+      "第1中足骨",
+      "楔状骨"
+    ],
+    "bones_right": [
+      "Tibia.r",
+      "First metatarsal bone.r",
+      "Medial cuneiform bone.r"
+    ],
+    "bones_left": [
+      "Tibia.l",
+      "First metatarsal bone.l",
+      "Medial cuneiform bone.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0113",
+    "name": "長母趾伸筋",
+    "regions": [
+      "下腿前面の筋 (伸筋群)"
+    ],
+    "origin": "腓骨内側面の中央部、下腿骨間膜",
+    "insertion": "母趾（第1趾）の末節骨底",
+    "innervation": "深腓骨神経 (L4〜S1)",
+    "action": "母趾の伸展（背屈）、足関節の背屈・内反補助",
+    "bones": [
+      "腓骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "末節骨"
+    ],
+    "bones_right": [
+      "Fibula.r",
+      "Distal phalanx of first finger of foot.r"
+    ],
+    "bones_left": [
+      "Fibula.l",
+      "Distal phalanx of first finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0114",
+    "name": "長趾伸筋",
+    "regions": [
+      "下腿前面の筋 (伸筋群)"
+    ],
+    "origin": "腓骨前縁・内側面、脛骨外側顆、下腿骨間膜",
+    "insertion": "第2〜5趾の趾背腱膜（中節骨・末節骨）",
+    "innervation": "深腓骨神経 (L4〜S1)",
+    "action": "第2〜5趾の伸展、足関節の背屈・外返し",
+    "bones": [
+      "脛骨",
+      "腓骨",
+      "中節骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "脛骨",
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "中節骨",
+      "末節骨"
+    ],
+    "bones_right": [
+      "Tibia.r",
+      "Fibula.r",
+      "Middle phalanx of second finger of foot.r",
+      "Middle phalanx of third finger of foot.r",
+      "Middle phalanx of fourth finger of foot.r",
+      "Middle phalanx of fifth finger of foot.r",
+      "Distal phalanx of second finger of foot.r",
+      "Distal phalanx of third finger of foot.r",
+      "Distal phalanx of fourth finger of foot.r",
+      "Distal phalanx of fifth finger of foot.r"
+    ],
+    "bones_left": [
+      "Tibia.l",
+      "Fibula.l",
+      "Middle phalanx of second finger of foot.l",
+      "Middle phalanx of third finger of foot.l",
+      "Middle phalanx of fourth finger of foot.l",
+      "Middle phalanx of fifth finger of foot.l",
+      "Distal phalanx of second finger of foot.l",
+      "Distal phalanx of third finger of foot.l",
+      "Distal phalanx of fourth finger of foot.l",
+      "Distal phalanx of fifth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 解剖学用語は「長趾伸筋」。起始・停止の記載も整理"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0115",
+    "name": "第三腓骨筋",
+    "regions": [
+      "下腿前面の筋 (伸筋群)"
+    ],
+    "origin": "腓骨内側面、下腿骨間膜",
+    "insertion": "第5中足骨底（背面）",
+    "innervation": "深腓骨神経 (L5〜S1)",
+    "action": "足の背屈・外反",
+    "bones": [
+      "腓骨",
+      "第5中足骨"
+    ],
+    "origin_bones": [
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "第5中足骨"
+    ],
+    "bones_right": [
+      "Fibula.r",
+      "Fifth metatarsal bone.r"
+    ],
+    "bones_left": [
+      "Fibula.l",
+      "Fifth metatarsal bone.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fibularis_tertius"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0116",
+    "name": "長腓骨筋",
+    "regions": [
+      "下腿外側面の筋（腓骨筋群）"
+    ],
+    "origin": "腓骨頭、腓骨上部外側面",
+    "insertion": "内側楔状骨、第1中足骨底",
+    "innervation": "浅腓骨神経",
+    "action": "足の底屈・外反",
+    "bones": [
+      "腓骨",
+      "第1中足骨",
+      "楔状骨"
+    ],
+    "origin_bones": [
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "第1中足骨",
+      "楔状骨"
+    ],
+    "bones_right": [
+      "Fibula.r",
+      "First metatarsal bone.r",
+      "Medial cuneiform bone.r"
+    ],
+    "bones_left": [
+      "Fibula.l",
+      "First metatarsal bone.l",
+      "Medial cuneiform bone.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fibularis_longus"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0117",
+    "name": "短腓骨筋",
+    "regions": [
+      "下腿外側面の筋（腓骨筋群）"
+    ],
+    "origin": "腓骨下部外側面",
+    "insertion": "第5中足骨粗面",
+    "innervation": "浅腓骨神経 (L5〜S1)",
+    "action": "足関節の外反（外側挙上）、底屈補助",
+    "bones": [
+      "腓骨",
+      "第5中足骨"
+    ],
+    "origin_bones": [
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "第5中足骨"
+    ],
+    "bones_right": [
+      "Fibula.r",
+      "Fifth metatarsal bone.r"
+    ],
+    "bones_left": [
+      "Fibula.l",
+      "Fifth metatarsal bone.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fibularis_brevis"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0118",
+    "name": "腓腹筋内側頭\n(下腿三頭筋)",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "内側上顆",
+    "insertion": "両頭は合して踵骨腱をつくり踵骨隆起に終わる",
+    "innervation": "脛骨神経",
+    "action": "膝関節の屈曲、足関節の底屈",
+    "bones": [
+      "大腿骨",
+      "踵骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "踵骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Calcaneus.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Calcaneus.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0119",
+    "name": "腓腹筋外側頭\n(下腿三頭筋)",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "両頭は合して踵骨腱をつくり踵骨隆起に終わる",
+    "innervation": "脛骨神経",
+    "action": "膝関節の屈曲、足関節の底屈",
+    "bones": [
+      "大腿骨",
+      "踵骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "踵骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Calcaneus.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Calcaneus.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "draft",
+    "review_notes": [
+      "公開資料から取得できなかった。教科書で確認"
+    ],
+    "source_refs": [],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0120",
+    "name": "ヒラメ筋\n(下腿三頭筋)",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "腓骨頭、脛骨のヒラメ筋線",
+    "insertion": "両頭は合して踵骨腱をつくり踵骨隆起に終わる",
+    "innervation": "脛骨神経",
+    "action": "足関節の底屈",
+    "bones": [
+      "腓骨",
+      "脛骨",
+      "踵骨"
+    ],
+    "origin_bones": [
+      "腓骨",
+      "脛骨"
+    ],
+    "insertion_bones": [
+      "踵骨"
+    ],
+    "bones_right": [
+      "Fibula.r",
+      "Tibia.r",
+      "Calcaneus.r"
+    ],
+    "bones_left": [
+      "Fibula.l",
+      "Tibia.l",
+      "Calcaneus.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 筋名にふりがなが混入していた"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Soleus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0121",
+    "name": "足底筋",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "踵骨腱の内側縁に癒合",
+    "innervation": "脛骨神経",
+    "action": "下腿三頭筋の働きを助ける",
+    "bones": [
+      "大腿骨",
+      "踵骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "踵骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Calcaneus.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Calcaneus.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plantaris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0122",
+    "name": "膝窩筋",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "外側上顆",
+    "insertion": "脛骨上部後面（ヒラメ筋線の上）",
+    "innervation": "脛骨神経",
+    "action": "膝関節の屈曲・内旋",
+    "bones": [
+      "大腿骨",
+      "脛骨"
+    ],
+    "origin_bones": [
+      "大腿骨"
+    ],
+    "insertion_bones": [
+      "脛骨"
+    ],
+    "bones_right": [
+      "Femur.r",
+      "Tibia.r"
+    ],
+    "bones_left": [
+      "Femur.l",
+      "Tibia.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popliteus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0123",
+    "name": "後脛骨筋",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "下腿骨間膜の後面",
+    "insertion": "舟状骨、全楔状骨、立方骨、第2〜4中足骨底",
+    "innervation": "脛骨神経",
+    "action": "足関節の底屈・内反",
+    "bones": [
+      "脛骨",
+      "腓骨",
+      "舟状骨(足)",
+      "楔状骨",
+      "立方骨",
+      "第2中足骨",
+      "第3中足骨",
+      "第4中足骨"
+    ],
+    "origin_bones": [
+      "脛骨",
+      "腓骨"
+    ],
+    "insertion_bones": [
+      "舟状骨(足)",
+      "楔状骨",
+      "立方骨",
+      "第2中足骨",
+      "第3中足骨",
+      "第4中足骨"
+    ],
+    "bones_right": [
+      "Tibia.r",
+      "Fibula.r",
+      "Medial cuneiform bone.r",
+      "Intermediate cuneiform bone.r",
+      "Lateral cuneiform bone.r",
+      "Second metatarsal bone.r",
+      "Third metatarsal bone.r",
+      "Fourth metatarsal bone.r",
+      "Navicular bone.r",
+      "Cuboid bone.r"
+    ],
+    "bones_left": [
+      "Tibia.l",
+      "Fibula.l",
+      "Medial cuneiform bone.l",
+      "Intermediate cuneiform bone.l",
+      "Lateral cuneiform bone.l",
+      "Second metatarsal bone.l",
+      "Third metatarsal bone.l",
+      "Fourth metatarsal bone.l",
+      "Navicular bone.l",
+      "Cuboid bone.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0124",
+    "name": "長趾屈筋",
+    "regions": [
+      "下腿後面の筋 (屈筋群)"
+    ],
+    "origin": "脛骨後面",
+    "insertion": "第2〜5趾の末節骨底",
+    "innervation": "脛骨神経",
+    "action": "第2〜5趾の屈曲、足関節の底屈・内返し",
+    "bones": [
+      "脛骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "脛骨"
+    ],
+    "insertion_bones": [
+      "末節骨"
+    ],
+    "bones_right": [
+      "Tibia.r",
+      "Distal phalanx of second finger of foot.r",
+      "Distal phalanx of third finger of foot.r",
+      "Distal phalanx of fourth finger of foot.r",
+      "Distal phalanx of fifth finger of foot.r"
+    ],
+    "bones_left": [
+      "Tibia.l",
+      "Distal phalanx of second finger of foot.l",
+      "Distal phalanx of third finger of foot.l",
+      "Distal phalanx of fourth finger of foot.l",
+      "Distal phalanx of fifth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 解剖学用語は「長趾屈筋」。作用の「母指の屈曲」は誤りで、第2〜5趾の屈曲"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0125",
+    "name": "短趾伸筋",
+    "regions": [
+      "足背筋"
+    ],
+    "origin": "踵骨前部の上面・外側面",
+    "insertion": "第2〜4趾の趾背腱膜（中節骨・末節骨）",
+    "innervation": "深腓骨神経 (S1〜S2)",
+    "action": "第2〜4趾の伸展",
+    "bones": [
+      "踵骨",
+      "中節骨",
+      "末節骨"
+    ],
+    "origin_bones": [
+      "踵骨"
+    ],
+    "insertion_bones": [
+      "中節骨",
+      "末節骨"
+    ],
+    "bones_right": [
+      "Calcaneus.r",
+      "Middle phalanx of second finger of foot.r",
+      "Middle phalanx of third finger of foot.r",
+      "Middle phalanx of fourth finger of foot.r",
+      "Distal phalanx of second finger of foot.r",
+      "Distal phalanx of third finger of foot.r",
+      "Distal phalanx of fourth finger of foot.r"
+    ],
+    "bones_left": [
+      "Calcaneus.l",
+      "Middle phalanx of second finger of foot.l",
+      "Middle phalanx of third finger of foot.l",
+      "Middle phalanx of fourth finger of foot.l",
+      "Distal phalanx of second finger of foot.l",
+      "Distal phalanx of third finger of foot.l",
+      "Distal phalanx of fourth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 解剖学用語は「短趾伸筋」"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E8%B6%BE%E4%BC%B8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0126",
+    "name": "母趾外転筋",
+    "regions": [
+      "母指球筋"
+    ],
+    "origin": "踵骨隆起（内側突起）、屈筋支帯、足底腱膜",
+    "insertion": "母趾基節骨底（内側）",
+    "innervation": "内側足底神経（L5〜S1）",
+    "action": "母趾の外転・屈曲",
+    "bones": [
+      "踵骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "踵骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Calcaneus.r",
+      "Proximal phalanx of first finger of foot.r"
+    ],
+    "bones_left": [
+      "Calcaneus.l",
+      "Proximal phalanx of first finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 足の筋なので解剖学用語は「母趾外転筋」。神経は内側足底神経のみ（外側足底神経の記載は他の筋のもの）"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E8%B6%BE%E5%A4%96%E8%BB%A2%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0127",
+    "name": "短趾屈筋",
+    "regions": [
+      "中足筋"
+    ],
+    "origin": "踵骨隆起（内側突起）、足底腱膜",
+    "insertion": "第2〜5趾の中節骨底",
+    "innervation": "内側足底神経",
+    "action": "第2〜5趾の屈曲（中足趾節関節・近位趾節間関節）",
+    "bones": [
+      "踵骨",
+      "中節骨"
+    ],
+    "origin_bones": [
+      "踵骨"
+    ],
+    "insertion_bones": [
+      "中節骨"
+    ],
+    "bones_right": [
+      "Calcaneus.r",
+      "Middle phalanx of second finger of foot.r",
+      "Middle phalanx of third finger of foot.r",
+      "Middle phalanx of fourth finger of foot.r",
+      "Middle phalanx of fifth finger of foot.r"
+    ],
+    "bones_left": [
+      "Calcaneus.l",
+      "Middle phalanx of second finger of foot.l",
+      "Middle phalanx of third finger of foot.l",
+      "Middle phalanx of fourth finger of foot.l",
+      "Middle phalanx of fifth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 解剖学用語は「短趾屈筋」"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0128",
+    "name": "足底方形筋",
+    "regions": [
+      "中足筋"
+    ],
+    "origin": "踵骨隆起",
+    "insertion": "長趾屈筋腱",
+    "innervation": "外側足底神経",
+    "action": "長趾屈筋の斜め方向に向かう力を矯正して、趾の屈曲を助ける",
+    "bones": [
+      "踵骨",
+      "中足骨",
+      "趾骨"
+    ],
+    "origin_bones": [
+      "踵骨"
+    ],
+    "insertion_bones": [
+      "中足骨",
+      "趾骨"
+    ],
+    "bones_right": [
+      "Calcaneus.r",
+      "First metatarsal bone.r",
+      "Second metatarsal bone.r",
+      "Third metatarsal bone.r",
+      "Fourth metatarsal bone.r",
+      "Fifth metatarsal bone.r",
+      "Proximal phalanx of second finger of foot.r",
+      "Proximal phalanx of third finger of foot.r",
+      "Proximal phalanx of fourth finger of foot.r",
+      "Proximal phalanx of fifth finger of foot.r"
+    ],
+    "bones_left": [
+      "Calcaneus.l",
+      "First metatarsal bone.l",
+      "Second metatarsal bone.l",
+      "Third metatarsal bone.l",
+      "Fourth metatarsal bone.l",
+      "Fifth metatarsal bone.l",
+      "Proximal phalanx of second finger of foot.l",
+      "Proximal phalanx of third finger of foot.l",
+      "Proximal phalanx of fourth finger of foot.l",
+      "Proximal phalanx of fifth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0129",
+    "name": "底側骨間筋",
+    "regions": [
+      "中足筋"
+    ],
+    "origin": "3個あり、第3〜5中足骨の内側",
+    "insertion": "第3〜5趾の基節骨底（内側）",
+    "innervation": "外側足底神経",
+    "action": "足趾の内転、第3〜5趾の中足趾節関節の屈曲",
+    "bones": [
+      "第3中足骨",
+      "第4中足骨",
+      "第5中足骨",
+      "基節骨"
+    ],
+    "origin_bones": [
+      "第3中足骨",
+      "第4中足骨",
+      "第5中足骨"
+    ],
+    "insertion_bones": [
+      "基節骨"
+    ],
+    "bones_right": [
+      "Third metatarsal bone.r",
+      "Fourth metatarsal bone.r",
+      "Fifth metatarsal bone.r",
+      "Proximal phalanx of third finger of foot.r",
+      "Proximal phalanx of fourth finger of foot.r",
+      "Proximal phalanx of fifth finger of foot.r"
+    ],
+    "bones_left": [
+      "Third metatarsal bone.l",
+      "Fourth metatarsal bone.l",
+      "Fifth metatarsal bone.l",
+      "Proximal phalanx of third finger of foot.l",
+      "Proximal phalanx of fourth finger of foot.l",
+      "Proximal phalanx of fifth finger of foot.l"
+    ],
+    "four_region": "下肢",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%BA%95%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0130",
+    "name": "前頭筋\n(後頭前頭筋)",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "眉と眉間の皮膚",
+    "insertion": "帽状腱膜",
+    "innervation": "顔面神経（側頭枝）",
+    "action": "眉を上げて額の皮膚に横のシワを作る、帽状腱膜を皮膚とともに前方に引く",
+    "bones": [],
+    "origin_bones": [],
+    "insertion_bones": [],
+    "bones_right": [],
+    "bones_left": [],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Frontalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0131",
+    "name": "後頭筋\n(後頭前頭筋)",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "後頭骨の外後頭隆起の上項線",
+    "insertion": "帽状腱膜",
+    "innervation": "顔面神経（後頭枝）",
+    "action": "帽状腱膜を皮膚とともに後方に引く",
+    "bones": [
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "後頭骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Occipitalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0132",
+    "name": "眼輪筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "内側眼瞼靭帯（眼瞼部）",
+    "insertion": "外側眼瞼靱帯（眼瞼部）",
+    "innervation": "顔面神経（側頭枝と頬骨枝）",
+    "action": "眼裂を閉じる",
+    "bones": [
+      "前頭骨",
+      "上顎骨"
+    ],
+    "origin_bones": [
+      "前頭骨",
+      "上顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Frontal bone",
+      "Maxilla.r"
+    ],
+    "bones_left": [
+      "Frontal bone",
+      "Maxilla.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0133",
+    "name": "鼻筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "鼻の両側",
+    "insertion": "鼻背（横部）、鼻翼の外縁と下縁（翼部）",
+    "innervation": "顔面神経（頬骨枝）",
+    "action": "横部は鼻孔を圧迫し狭くする。翼部は鼻翼を外下方に引き鼻孔を広げる",
+    "bones": [
+      "上顎骨"
+    ],
+    "origin_bones": [
+      "上顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Maxilla.r"
+    ],
+    "bones_left": [
+      "Maxilla.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nasalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0134",
+    "name": "口輪筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "上顎骨と下顎骨の正中面",
+    "insertion": "口唇の粘膜",
+    "innervation": "顔面神経（頬筋枝と下顎縁枝）",
+    "action": "口を閉じる。強く収縮すると口を丸める",
+    "bones": [
+      "上顎骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "上顎骨",
+      "下顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Maxilla.r",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Maxilla.l",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%BC%AA%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0135",
+    "name": "上唇挙筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "眼窩下縁の下方",
+    "insertion": "上唇の皮膚",
+    "innervation": "顔面神経（頬骨枝）",
+    "action": "上唇、鼻翼を引き上げる。鼻唇構を作る。",
+    "bones": [
+      "上顎骨"
+    ],
+    "origin_bones": [
+      "上顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Maxilla.r"
+    ],
+    "bones_left": [
+      "Maxilla.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Levator_labii_superioris"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0136",
+    "name": "大頬骨筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "頬骨",
+    "insertion": "口角",
+    "innervation": "顔面神経（頬骨枝・頬筋枝, 第VII脳神経）",
+    "action": "口角を外上方に引き上げる。",
+    "bones": [
+      "頬骨"
+    ],
+    "origin_bones": [
+      "頬骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Zygomatic bone.r"
+    ],
+    "bones_left": [
+      "Zygomatic bone.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%AC%E9%AA%A8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0137",
+    "name": "小頬骨筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "頬骨",
+    "insertion": "上唇",
+    "innervation": "顔面神経（頬骨枝, 第VII脳神経）",
+    "action": "上唇、鼻翼を引き上げる。鼻唇構を作る",
+    "bones": [
+      "頬骨"
+    ],
+    "origin_bones": [
+      "頬骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Zygomatic bone.r"
+    ],
+    "bones_left": [
+      "Zygomatic bone.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0138",
+    "name": "笑筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "頬の皮膚",
+    "insertion": "口角",
+    "innervation": "顔面神経（頬筋枝, 第VII脳神経）",
+    "action": "口角を外方に引く。頬に小さいくぼみ（えくぼ）を作る",
+    "bones": [],
+    "origin_bones": [],
+    "insertion_bones": [],
+    "bones_right": [],
+    "bones_left": [],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Risorius"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0139",
+    "name": "口角下制筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "下顎体の下縁、広頚筋",
+    "insertion": "口角",
+    "innervation": "顔面神経（下顎縁枝・頬筋枝, 第VII脳神経）",
+    "action": "口角を引き下げる",
+    "bones": [
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "下顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Mandible"
+    ],
+    "bones_left": [
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%A7%92%E4%B8%8B%E5%88%B6%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0140",
+    "name": "頬筋",
+    "regions": [
+      "表情筋"
+    ],
+    "origin": "上顎骨と下顎骨の後部側面および翼突下顎縫線",
+    "insertion": "口角で口輪筋の深層に加わる",
+    "innervation": "顔面神経（頬筋枝, 第VII脳神経）",
+    "action": "頬壁を支え、これを歯列に押し付ける",
+    "bones": [
+      "上顎骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "上顎骨",
+      "下顎骨"
+    ],
+    "insertion_bones": [],
+    "bones_right": [
+      "Maxilla.r",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Maxilla.l",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A0%AC%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bucinator_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0141",
+    "name": "咬筋",
+    "regions": [
+      "咀嚼筋"
+    ],
+    "origin": "頬骨弓",
+    "insertion": "下顎枝の外面",
+    "innervation": "下顎神経",
+    "action": "下顎骨の挙上",
+    "bones": [
+      "頬骨",
+      "側頭骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "頬骨",
+      "側頭骨"
+    ],
+    "insertion_bones": [
+      "下顎骨"
+    ],
+    "bones_right": [
+      "Zygomatic bone.r",
+      "Temporal bone.r",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Zygomatic bone.l",
+      "Temporal bone.l",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masseter_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0142",
+    "name": "側頭筋",
+    "regions": [
+      "咀嚼筋"
+    ],
+    "origin": "側頭窩（前頭骨・頭頂骨・側頭骨・蝶形骨大翼）、側頭筋膜",
+    "insertion": "筋突起",
+    "innervation": "三叉神経第3枝（下顎神経の深側頭神経, V3）",
+    "action": "下顎骨の挙上・後方移動",
+    "bones": [
+      "側頭骨",
+      "頭頂骨",
+      "前頭骨",
+      "蝶形骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "側頭骨",
+      "頭頂骨",
+      "前頭骨",
+      "蝶形骨"
+    ],
+    "insertion_bones": [
+      "下顎骨"
+    ],
+    "bones_right": [
+      "Temporal bone.r",
+      "Parietal bone.r",
+      "Frontal bone",
+      "Sphenoid bone",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Temporal bone.l",
+      "Parietal bone.l",
+      "Frontal bone",
+      "Sphenoid bone",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始に前頭骨が抜けていた（側頭窩は前頭骨・頭頂骨・側頭骨・蝶形骨大翼）"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Temporalis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0143",
+    "name": "外側翼突筋",
+    "regions": [
+      "咀嚼筋"
+    ],
+    "origin": "蝶形骨翼状突起",
+    "insertion": "下顎頚、関節円板",
+    "innervation": "三叉神経第3枝（下顎神経の外側翼突筋神経, V3）",
+    "action": "下顎骨の前方移動",
+    "bones": [
+      "蝶形骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "蝶形骨"
+    ],
+    "insertion_bones": [
+      "下顎骨"
+    ],
+    "bones_right": [
+      "Sphenoid bone",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Sphenoid bone",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0144",
+    "name": "内側翼突筋",
+    "regions": [
+      "咀嚼筋"
+    ],
+    "origin": "翼突窩",
+    "insertion": "下顎枝の内面",
+    "innervation": "三叉神経第3枝（下顎神経の内側翼突筋神経, V3）",
+    "action": "下顎骨の挙上・左右移動",
+    "bones": [
+      "蝶形骨",
+      "上顎骨",
+      "口蓋骨",
+      "下顎骨"
+    ],
+    "origin_bones": [
+      "蝶形骨",
+      "上顎骨",
+      "口蓋骨"
+    ],
+    "insertion_bones": [
+      "下顎骨"
+    ],
+    "bones_right": [
+      "Sphenoid bone",
+      "Maxilla.r",
+      "Palatine bone.r",
+      "Mandible"
+    ],
+    "bones_left": [
+      "Sphenoid bone",
+      "Maxilla.l",
+      "Palatine bone.l",
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0145",
+    "name": "広頚筋",
+    "regions": [
+      "浅頚筋および外側頚筋"
+    ],
+    "origin": "胸部上部の皮下組織（大胸筋・三角筋の筋膜）",
+    "insertion": "下顎骨の下縁、口角周囲の皮膚",
+    "innervation": "顔面神経（頚枝）",
+    "action": "頚部および鎖骨下方の皮膚を上に引き、筋膜を緊張させる",
+    "bones": [
+      "下顎骨"
+    ],
+    "origin_bones": [],
+    "insertion_bones": [
+      "下顎骨"
+    ],
+    "bones_right": [
+      "Mandible"
+    ],
+    "bones_left": [
+      "Mandible"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始と停止が逆だった（起始＝胸部上部の皮下組織、停止＝下顎骨下縁・口角周囲の皮膚）"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Platysma_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0146",
+    "name": "胸鎖乳突筋",
+    "regions": [
+      "浅頚筋および外側頚筋"
+    ],
+    "origin": "胸骨頭：胸骨柄の前面、鎖骨頭：鎖骨の内側1/3",
+    "insertion": "乳様突起、後頭骨上項線外側部",
+    "innervation": "副神経",
+    "action": "両側が同時に働くとオトガイをあげ後頭部を前下方に引く。",
+    "bones": [
+      "胸骨",
+      "鎖骨",
+      "側頭骨",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "胸骨",
+      "鎖骨"
+    ],
+    "insertion_bones": [
+      "側頭骨",
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Manubrium of sternum",
+      "Clavicle.r",
+      "Temporal bone.r",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Manubrium of sternum",
+      "Clavicle.l",
+      "Temporal bone.l",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始に胸骨頭（胸骨柄）が抜けていた"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0147",
+    "name": "顎二腹筋",
+    "regions": [
+      "舌骨上筋"
+    ],
+    "origin": "前腹：下顎骨の二腹筋窩、後腹：側頭骨の乳突切痕",
+    "insertion": "中間腱を介して舌骨体の外側面",
+    "innervation": "前腹：下顎神経（顎舌骨筋神経）、後腹：顔面神経",
+    "action": "下顎骨を固定すれば舌骨を引き上げる。舌骨を固定すれば下顎骨を引き下げる（開口筋）",
+    "bones": [
+      "側頭骨",
+      "下顎骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "側頭骨",
+      "下顎骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Temporal bone.r",
+      "Mandible",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Temporal bone.l",
+      "Mandible",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始・神経が前腹のみの記載だった。後腹（側頭骨乳突切痕・顔面神経）を追加"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E4%BA%8C%E8%85%B9%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Digastric_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0148",
+    "name": "顎舌骨筋",
+    "regions": [
+      "舌骨上筋"
+    ],
+    "origin": "下顎体の内面",
+    "insertion": "舌骨",
+    "innervation": "下顎神経（顎舌骨筋神経, V3）",
+    "action": "下顎骨を固定すれば舌骨を引き上げる。舌骨を固定すれば下顎骨を引き下げる（開口筋）",
+    "bones": [
+      "下顎骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "下顎骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Mandible",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Mandible",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E8%88%8C%E9%AA%A8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mylohyoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0149",
+    "name": "茎突舌骨筋",
+    "regions": [
+      "舌骨上筋"
+    ],
+    "origin": "茎状突起",
+    "insertion": "舌骨小角",
+    "innervation": "顔面神経（後耳介神経顔面神経の後耳介神経枝）",
+    "action": "舌骨を後上方に引く",
+    "bones": [
+      "側頭骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "側頭骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Temporal bone.r",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Temporal bone.l",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "日本語版Wikipedia",
+        "url": "https://ja.wikipedia.org/wiki/%E8%8C%8E%E7%AA%81%E8%88%8C%E9%AA%A8%E7%AD%8B"
+      },
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stylohyoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0150",
+    "name": "胸骨舌骨筋",
+    "regions": [
+      "舌骨下筋"
+    ],
+    "origin": "胸骨柄",
+    "insertion": "舌骨体",
+    "innervation": "頚神経ワナ（C1〜C4）",
+    "action": "舌骨を引き下げる",
+    "bones": [
+      "胸骨",
+      "鎖骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "胸骨",
+      "鎖骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Manubrium of sternum",
+      "Clavicle.r",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Manubrium of sternum",
+      "Clavicle.l",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sternohyoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0151",
+    "name": "肩甲舌骨筋",
+    "regions": [
+      "舌骨下筋"
+    ],
+    "origin": "下腹：肩甲骨の上縁（肩甲切痕の近く）",
+    "insertion": "上腹：舌骨体の下縁外側部（中間腱で二腹をなす）",
+    "innervation": "頚神経ワナ（C1〜C5）",
+    "action": "舌骨を後下方に引く。中間腱が付着している気管前葉を介して頚筋膜を張り、頚動脈鞘を広げる（内頚静脈が広げられ、静脈還流が増える）",
+    "bones": [
+      "肩甲骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "肩甲骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Scapula.r",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Scapula.l",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "修正: 起始の記載が文章の説明になっていたため、起始・停止に整理"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Omohyoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0152",
+    "name": "胸骨甲状筋",
+    "regions": [
+      "舌骨下筋"
+    ],
+    "origin": "胸骨柄後面",
+    "insertion": "甲状軟骨",
+    "innervation": "頚神経ワナ（C1〜C4）",
+    "action": "甲状軟骨を引き下げる",
+    "bones": [
+      "胸骨",
+      "甲状軟骨"
+    ],
+    "origin_bones": [
+      "胸骨"
+    ],
+    "insertion_bones": [
+      "甲状軟骨"
+    ],
+    "bones_right": [
+      "Manubrium of sternum",
+      "Thyroid cartilage"
+    ],
+    "bones_left": [
+      "Manubrium of sternum",
+      "Thyroid cartilage"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sternothyroid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0153",
+    "name": "甲状舌骨筋",
+    "regions": [
+      "舌骨下筋"
+    ],
+    "origin": "甲状軟骨",
+    "insertion": "舌骨体",
+    "innervation": "第1頚神経前枝",
+    "action": "甲状軟骨を固定すれば舌骨を下げる。舌骨を固定すれば甲状軟骨を上げる。",
+    "bones": [
+      "甲状軟骨",
+      "舌骨"
+    ],
+    "origin_bones": [
+      "甲状軟骨"
+    ],
+    "insertion_bones": [
+      "舌骨"
+    ],
+    "bones_right": [
+      "Thyroid cartilage",
+      "Hyoid bone"
+    ],
+    "bones_left": [
+      "Thyroid cartilage",
+      "Hyoid bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0154",
+    "name": "前斜角筋",
+    "regions": [
+      "斜角筋"
+    ],
+    "origin": "第3〜6頚椎の横突起（前結節）",
+    "insertion": "第1肋骨の前斜角筋結節",
+    "innervation": "頚神経前枝 (C4〜C6)",
+    "action": "第1肋骨の挙上",
+    "bones": [
+      "頚椎",
+      "第1肋骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "第1肋骨"
+    ],
+    "bones_right": [
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "First rib.r"
+    ],
+    "bones_left": [
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "First rib.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0155",
+    "name": "中斜角筋",
+    "regions": [
+      "斜角筋"
+    ],
+    "origin": "第2〜7頚椎の横突起（後結節）",
+    "insertion": "第1肋骨",
+    "innervation": "頚神経前枝 (C3〜C8)",
+    "action": "両側が働くと頸椎を前屈、第1肋骨を引き上げて吸気を補助。一側が働くと頸椎を同側に側屈",
+    "bones": [
+      "頚椎",
+      "第1肋骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "第1肋骨"
+    ],
+    "bones_right": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "First rib.r"
+    ],
+    "bones_left": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "First rib.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0156",
+    "name": "後斜角筋",
+    "regions": [
+      "斜角筋"
+    ],
+    "origin": "第4〜6頚椎の横突起（後結節）",
+    "insertion": "第2肋骨",
+    "innervation": "頚神経前枝 (C6〜C8)",
+    "action": "第2肋骨の挙上",
+    "bones": [
+      "頚椎",
+      "第2肋骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "第2肋骨"
+    ],
+    "bones_right": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Second rib.r"
+    ],
+    "bones_left": [
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Second rib.l"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0157",
+    "name": "頚長筋",
+    "regions": [
+      "椎前筋"
+    ],
+    "origin": "下位5頚椎と上位3胸椎間の椎体あるいは横突起",
+    "insertion": "第1〜6頚椎の椎体あるいは横突起",
+    "innervation": "頚神経前枝 (C2〜6)",
+    "action": "片側が働けば同側に頚椎を傾け、回転させる。両側が働けば頚椎を屈曲させる。",
+    "bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "origin_bones": [
+      "頚椎",
+      "胸椎"
+    ],
+    "insertion_bones": [
+      "頚椎"
+    ],
+    "bones_right": [
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Atlas (C1)",
+      "Axis (C2)"
+    ],
+    "bones_left": [
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Vertebra T1",
+      "Vertebra T2",
+      "Vertebra T3",
+      "Atlas (C1)",
+      "Axis (C2)"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [
+      "資料との差は略記・併記による表記ゆれ(目視で確認)"
+    ],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0158",
+    "name": "頭長筋",
+    "regions": [
+      "椎前筋"
+    ],
+    "origin": "第2〜7頚椎の横突起",
+    "insertion": "後頭骨底部の下面（大後頭孔の前）",
+    "innervation": "頚神経前枝 (C1〜3)",
+    "action": "片側が働けば同側に頭部を傾け、わずかに回転させる。両側が働けば頭部を固定する。",
+    "bones": [
+      "頚椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "頚椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Axis (C2)",
+      "Vertebra C3",
+      "Vertebra C4",
+      "Vertebra C5",
+      "Vertebra C6",
+      "Vertebra C7",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Longus_capitis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0159",
+    "name": "前頭直筋",
+    "regions": [
+      "椎前筋"
+    ],
+    "origin": "第1頚椎（環椎）の横突起",
+    "insertion": "後頭骨の底部下面",
+    "innervation": "頚神経前枝 (C1〜C2)",
+    "action": "片側が働けば環椎後頭関節を外屈させる。両側が働けば環椎後頭関節を屈曲させる。",
+    "bones": [
+      "環椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "環椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  },
+  {
+    "id": "muscle_0160",
+    "name": "外側頭直筋",
+    "regions": [
+      "椎前筋"
+    ],
+    "origin": "第1頚椎（環椎）の横突起",
+    "insertion": "後頭骨下面",
+    "innervation": "第1頚神経前枝 (C1)",
+    "action": "片側が働けば環椎後頭関節を外屈させる。両側が働けば環椎後頭関節を屈曲させる。",
+    "bones": [
+      "環椎",
+      "後頭骨"
+    ],
+    "origin_bones": [
+      "環椎"
+    ],
+    "insertion_bones": [
+      "後頭骨"
+    ],
+    "bones_right": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "bones_left": [
+      "Atlas (C1)",
+      "Occipital bone"
+    ],
+    "four_region": "頭頸部",
+    "review_status": "source_checked",
+    "review_notes": [],
+    "source_refs": [
+      {
+        "label": "English Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rectus_capitis_lateralis_muscle"
+      }
+    ],
+    "schema_version": "1.1.0",
+    "mesh_status": "ok",
+    "mesh_note": ""
+  }
+]

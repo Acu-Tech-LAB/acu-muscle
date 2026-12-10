@@ -1,0 +1,1253 @@
+{
+ "muscle_0001": {
+  "name": "大胸筋",
+  "title": "大胸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%83%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0002": {
+  "name": "小胸筋",
+  "title": "小胸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%83%B8%E7%AD%8B",
+  "origin": "肋骨（第2～第5前面）",
+  "insertion": "肩甲骨烏口突起",
+  "nerve": "胸筋神経、鎖骨上神経",
+  "action": "肩甲骨を引き下げ肋骨（第3～第5）を引き上げる",
+  "english": "pectoralis minor",
+  "latin": "musculus pectoralis minor",
+  "is_disambig": false
+ },
+ "muscle_0003": {
+  "name": "鎖骨下筋",
+  "title": "鎖骨下筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%8E%96%E9%AA%A8%E4%B8%8B%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0004": {
+  "name": "前鋸筋",
+  "title": "前鋸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%8B%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0005": {
+  "name": "外肋間筋",
+  "title": "外肋間筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E8%82%8B%E9%96%93%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0006": {
+  "name": "内肋間筋",
+  "title": "内肋間筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E8%82%8B%E9%96%93%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0008": {
+  "name": "肋下筋",
+  "title": "肋下筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%8B%E4%B8%8B%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0009": {
+  "name": "胸横筋",
+  "title": "胸横筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%B8%E6%A8%AA%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0010": {
+  "name": "肋骨挙筋",
+  "title": "肋骨挙筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%8B%E9%AA%A8%E6%8C%99%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0011": {
+  "name": "横隔膜",
+  "title": "横隔膜",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A8%AA%E9%9A%94%E8%86%9C",
+  "is_disambig": false
+ },
+ "muscle_0012": {
+  "name": "腹直筋",
+  "title": "腹直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B9%E7%9B%B4%E7%AD%8B",
+  "origin": "恥骨",
+  "insertion": "第5〜第7肋軟骨, 胸骨の剣状突起",
+  "nerve": "肋間神経",
+  "action": "| Blood = 下腹壁動脈",
+  "english": "Rectus abdominis muscle",
+  "latin": "musculus rectus abdominis",
+  "is_disambig": false
+ },
+ "muscle_0013": {
+  "name": "錐体筋",
+  "title": "錐体筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%8C%90%E4%BD%93%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0014": {
+  "name": "外腹斜筋",
+  "title": "外腹斜筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E8%85%B9%E6%96%9C%E7%AD%8B",
+  "origin": "第5～第12肋骨外側面",
+  "insertion": "腸骨稜、鼠径靱帯、白線（:en:Linea alba (abdomen)",
+  "nerve": "肋間神経、腸骨下腹神経、腸骨鼠径神経",
+  "action": "胴体の回転",
+  "english": "Abdominal external oblique muscle",
+  "latin": "musculus obliquus externus abdominis",
+  "is_disambig": false
+ },
+ "muscle_0015": {
+  "name": "内腹斜筋",
+  "title": "内腹斜筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E8%85%B9%E6%96%9C%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0016": {
+  "name": "腹横筋",
+  "title": "腹横筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B9%E6%A8%AA%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0017": {
+  "name": "腰方形筋",
+  "title": "腰方形筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B0%E6%96%B9%E5%BD%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0018": {
+  "name": "恥骨尾骨筋",
+  "title": "恥骨尾骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%81%A5%E9%AA%A8%E5%B0%BE%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0019": {
+  "name": "腸骨尾骨筋",
+  "title": "腸骨尾骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B8%E9%AA%A8%E5%B0%BE%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0020": {
+  "name": "尾骨筋",
+  "title": "尾骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%BE%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0023": {
+  "name": "深会陰横筋",
+  "title": "深会陰横筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E4%BC%9A%E9%99%B0%E6%A8%AA%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0026": {
+  "name": "僧帽筋",
+  "title": "僧帽筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%83%A7%E5%B8%BD%E7%AD%8B",
+  "origin": "後頭骨の上項線、外後頭隆起、項靭帯 胸椎棘突起及び棘上靭帯",
+  "insertion": "鎖骨外側1/3方、肩甲棘、肩峰",
+  "nerve": "副神経外枝 (運動)、 頚神経叢筋枝 (運動と感覚)",
+  "action": "| Antagonist = 前鋸筋, 広背筋",
+  "english": "Trapezius",
+  "latin": "musculus trapezius",
+  "is_disambig": false
+ },
+ "muscle_0027": {
+  "name": "広背筋",
+  "title": "広背筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E8%83%8C%E7%AD%8B",
+  "origin": "第５胸椎（Th5）～第５腰椎（L５）の棘突起、仙骨、腸骨稜、第９～１２肋骨",
+  "insertion": "上腕骨上部小結節稜",
+  "nerve": "胸背神経（C6 - C8）",
+  "action": "上腕の内転・内旋 体幹の伸展・回旋 肩関節の伸展・内転・内旋 肩甲骨の下制（上腕骨を介して） 骨盤の挙上",
+  "english": "Latissimus dorsi muscle",
+  "latin": "musculus latissimus dorsi",
+  "is_disambig": false
+ },
+ "muscle_0028": {
+  "name": "肩甲挙筋",
+  "title": "肩甲挙筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%A9%E7%94%B2%E6%8C%99%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0029": {
+  "name": "小菱形筋",
+  "title": "小菱形筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%8F%B1%E5%BD%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0030": {
+  "name": "大菱形筋",
+  "title": "大菱形筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%8F%B1%E5%BD%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0031": {
+  "name": "上後鋸筋",
+  "title": "上後鋸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%BE%8C%E9%8B%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0032": {
+  "name": "下後鋸筋",
+  "title": "下後鋸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%BE%8C%E9%8B%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0033": {
+  "name": "板状筋",
+  "title": "板状筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9D%BF%E7%8A%B6%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0034": {
+  "name": "腸肋筋",
+  "title": "腸肋筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B8%E8%82%8B%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0035": {
+  "name": "最長筋",
+  "title": "最長筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%9C%80%E9%95%B7%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0036": {
+  "name": "棘筋",
+  "title": "棘筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0037": {
+  "name": "半棘筋",
+  "title": "半棘筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E6%A3%98%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0038": {
+  "name": "多裂筋",
+  "title": "多裂筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%A3%82%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0039": {
+  "name": "回旋筋",
+  "title": "回旋筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E6%97%8B%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0040": {
+  "name": "小後頭直筋",
+  "title": "小後頭直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%BE%8C%E9%A0%AD%E7%9B%B4%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0041": {
+  "name": "大後頭直筋",
+  "title": "大後頭直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%BE%8C%E9%A0%AD%E7%9B%B4%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0042": {
+  "name": "上頭斜筋",
+  "title": "上頭斜筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%A0%AD%E6%96%9C%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0043": {
+  "name": "下頭斜筋",
+  "title": "下頭斜筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E9%A0%AD%E6%96%9C%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0044": {
+  "name": "棘上筋",
+  "title": "棘上筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8A%E7%AD%8B",
+  "origin": "棘上窩、棘上筋膜内面",
+  "insertion": "上腕骨大結節上部",
+  "nerve": "肩甲上神経（C5・C6）",
+  "action": "肩関節の外転",
+  "english": "Supraspinatus muscle",
+  "latin": "musculus supraspinatus",
+  "is_disambig": false
+ },
+ "muscle_0045": {
+  "name": "棘下筋",
+  "title": "棘下筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8B%E7%AD%8B",
+  "origin": "棘下窩・棘下筋膜内面",
+  "insertion": "上腕骨大結節中部",
+  "nerve": "肩甲上神経（C5、C6）",
+  "action": "肩の外旋",
+  "english": "Infraspinatus muscle",
+  "latin": "Musculus infraspinatus",
+  "is_disambig": false
+ },
+ "muscle_0046": {
+  "name": "小円筋",
+  "title": "小円筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%86%86%E7%AD%8B",
+  "origin": "肩甲骨後面外側縁上部の1/2",
+  "insertion": "上腕骨大結節の下部",
+  "nerve": "腋窩神経（C5、C6）",
+  "action": "肩関節の外旋・内転",
+  "english": "Teres minor muscle",
+  "latin": "Musculus teres minor",
+  "is_disambig": false
+ },
+ "muscle_0047": {
+  "name": "三角筋",
+  "title": "三角筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%AD%8B",
+  "origin": "鎖骨の外側1/3の前縁・上面、肩甲骨の肩峰、肩甲骨の肩甲棘",
+  "insertion": "上腕骨の三角筋粗面",
+  "nerve": "腋窩神経",
+  "action": "肩の外転・屈曲・伸展",
+  "english": "deltoid muscle",
+  "latin": "musculus deltoideus",
+  "is_disambig": false
+ },
+ "muscle_0048": {
+  "name": "肩甲下筋",
+  "title": "肩甲下筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%A9%E7%94%B2%E4%B8%8B%E7%AD%8B",
+  "origin": "肩甲下窩・肩甲骨肋骨面",
+  "insertion": "上腕骨小結節・小結節稜",
+  "nerve": "肩甲下神経（C5、C6）",
+  "action": "肩の内旋",
+  "english": "Subscapularis muscle",
+  "latin": "musculus subscapularis",
+  "is_disambig": false
+ },
+ "muscle_0049": {
+  "name": "大円筋",
+  "title": "大円筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%86%E7%AD%8B",
+  "origin": "肩甲骨下角部",
+  "insertion": "上腕骨小結節稜",
+  "nerve": "肩甲下神経（C5、C6）",
+  "action": "肩の内旋",
+  "english": "Teres major muscle",
+  "latin": "Musculus teres major",
+  "is_disambig": false
+ },
+ "muscle_0050": {
+  "name": "烏口腕筋",
+  "title": "烏口腕筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%83%8F%E5%8F%A3%E8%85%95%E7%AD%8B",
+  "origin": "肩甲骨烏口突起",
+  "insertion": "小結節の延長線上の上腕骨中央内側前面",
+  "nerve": "筋皮神経",
+  "action": "上腕の内転",
+  "english": "Coracobrachialis muscle",
+  "latin": "musculus coracobrachialis",
+  "is_disambig": false
+ },
+ "muscle_0051": {
+  "name": "上腕二頭筋",
+  "title": "上腕二頭筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%BA%8C%E9%A0%AD%E7%AD%8B",
+  "origin": "長頭：肩甲骨関節上結節、短頭：烏口突起",
+  "insertion": "橈骨粗面、前腕筋膜",
+  "nerve": "筋皮神経",
+  "action": "肘関節の屈曲と前腕の回外",
+  "english": "biceps brachii muscle",
+  "latin": "musculus biceps brachii",
+  "is_disambig": false
+ },
+ "muscle_0052": {
+  "name": "上腕筋",
+  "title": "上腕筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E7%AD%8B",
+  "origin": "上腕骨前面（三角筋粗面下方）内側･外側筋間中隔",
+  "insertion": "尺骨粗面、肘関節包（尺骨鈎状突起）",
+  "nerve": "筋皮神経、橈骨神経二重神経支配",
+  "action": "肘関節の屈曲",
+  "english": "Brachialis muscle",
+  "latin": "musculus brachialis",
+  "is_disambig": false
+ },
+ "muscle_0053": {
+  "name": "上腕三頭筋",
+  "title": "上腕三頭筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%B8%89%E9%A0%AD%E7%AD%8B",
+  "origin": "長頭: 肩甲骨関節下結節 、外側頭: 上腕骨橈骨神経溝上外側、内側頭: 上腕骨橈骨神経溝上内側",
+  "insertion": "尺骨肘頭",
+  "nerve": "橈骨神経及び腋窩神経（長頭）",
+  "action": "前腕の伸展, 長頭:上腕の内転",
+  "english": "Triceps brachii muscle",
+  "latin": "Musculus triceps brachii",
+  "is_disambig": false
+ },
+ "muscle_0054": {
+  "name": "肘筋",
+  "title": "肘筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%98%E7%AD%8B",
+  "origin": "上腕骨外側上顆後面上方",
+  "insertion": "尺骨後面（肘頭後面）と後縁の上方1/4",
+  "nerve": "橈骨神経（C7、C8、T1）",
+  "action": "上腕三頭筋との協調による前腕の伸展、回内・回外時の肘の安定化、伸展時の関節包の衝突回避",
+  "english": "Anconeus muscle",
+  "latin": "Musculus anconeus",
+  "is_disambig": false
+ },
+ "muscle_0055": {
+  "name": "円回内筋",
+  "title": "円回内筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%9B%9E%E5%86%85%E7%AD%8B",
+  "origin": "上腕頭: 上腕骨内側上顆 、 尺骨頭: 尺骨鉤状突起",
+  "insertion": "橈骨",
+  "nerve": "正中神経",
+  "action": "前腕の回内運動、肘の関節の屈曲",
+  "english": "Pronator teres muscle",
+  "latin": "musculus pronator teres",
+  "is_disambig": false
+ },
+ "muscle_0056": {
+  "name": "橈側手根屈筋",
+  "title": "橈側手根屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B",
+  "origin": "上腕骨内側上顆",
+  "insertion": "第2、第3中手骨底",
+  "nerve": "正中神経（C6、C7）",
+  "action": "手首の屈曲",
+  "english": "Flexor carpi radialis muscle",
+  "latin": "Musculus flexor carpi radialis",
+  "is_disambig": false
+ },
+ "muscle_0057": {
+  "name": "長掌筋",
+  "title": "長掌筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%8E%8C%E7%AD%8B",
+  "origin": "上腕骨内側上顆",
+  "insertion": "手掌腱膜",
+  "nerve": "正中神経（C7、C8）",
+  "action": "手首の屈曲",
+  "english": "Palmaris longus muscle",
+  "latin": "Musculus palmaris longus",
+  "is_disambig": false
+ },
+ "muscle_0058": {
+  "name": "浅指屈筋",
+  "title": "浅指屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E6%8C%87%E5%B1%88%E7%AD%8B",
+  "origin": "上腕尺骨頭:上腕骨内側上顆、尺骨粗面、橈側頭:橈骨前面",
+  "insertion": "第2〜5中節骨底",
+  "nerve": "正中神経（C7、C8）",
+  "action": "人差し指〜小指のPIP関節の屈曲 肘関節の屈曲",
+  "english": "Flexor digitorum superficialis muscle",
+  "latin": "Musculus flexor digitorum superficialis",
+  "is_disambig": false
+ },
+ "muscle_0059": {
+  "name": "尺側手根屈筋",
+  "title": "尺側手根屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B",
+  "origin": "上腕骨頭:上腕骨内側上顆、尺骨頭:前腕筋膜",
+  "insertion": "豆状骨",
+  "nerve": "尺骨神経筋枝（C8、Th1）",
+  "action": "手首の掌屈、尺屈",
+  "english": "Flexor carpi ulnaris muscle",
+  "latin": "Musculus flexor carpi ulnaris",
+  "is_disambig": false
+ },
+ "muscle_0060": {
+  "name": "深指屈筋",
+  "title": "深指屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%8C%87%E5%B1%88%E7%AD%8B",
+  "origin": "尺骨前面、前腕骨間膜",
+  "insertion": "第2〜5指末節骨底",
+  "nerve": "正中神経前骨間神経、尺骨神経筋枝（C7-Th1）",
+  "action": "人差し指〜小指のDIP関節と手の屈曲",
+  "english": "Flexor digitorum profundus muscle",
+  "latin": "Musculus flexor digitorum profundus",
+  "is_disambig": false
+ },
+ "muscle_0061": {
+  "name": "長母指屈筋",
+  "title": "長母指屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B",
+  "origin": "橈骨前面、前腕骨間膜",
+  "insertion": "第1末節骨底",
+  "nerve": "正中神経前骨間神経（C7、C8）",
+  "action": "親指の屈曲",
+  "english": "Flexor pollicis longus muscle",
+  "latin": "Musculus flexor pollicis longus",
+  "is_disambig": false
+ },
+ "muscle_0062": {
+  "name": "方形回内筋",
+  "title": "方形回内筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E5%BD%A2%E5%9B%9E%E5%86%85%E7%AD%8B",
+  "origin": "尺骨前面",
+  "insertion": "橈骨前面",
+  "nerve": "正中神経前骨間神経（C6-C8）",
+  "action": "前腕の回内",
+  "english": "Pronator quadratus muscle",
+  "latin": "Musculus pronator quadratus",
+  "is_disambig": false
+ },
+ "muscle_0063": {
+  "name": "腕橈骨筋",
+  "title": "腕橈骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%95%E6%A9%88%E9%AA%A8%E7%AD%8B",
+  "origin": "上腕骨外側上顆、上腕骨外側下部",
+  "insertion": "橈骨茎状突起",
+  "nerve": "橈骨神経",
+  "action": "肘関節の屈曲、前腕を回内回外位から半回内位に回旋",
+  "english": "Brachioradialis muscle",
+  "latin": "Musculus brachioradialis",
+  "is_disambig": false
+ },
+ "muscle_0064": {
+  "name": "長橈側手根伸筋",
+  "title": "長橈側手根伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B",
+  "origin": "上腕骨外側上顆",
+  "insertion": "第2中手骨底背側",
+  "nerve": "橈骨神経",
+  "action": "手関節の背屈、橈屈",
+  "english": "extensor carpi radialis longus muscle",
+  "latin": "Musculus extensor carpi radialis longus",
+  "is_disambig": false
+ },
+ "muscle_0065": {
+  "name": "短橈側手根伸筋",
+  "title": "短橈側手根伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B",
+  "origin": "上腕骨外側上顆",
+  "insertion": "第3中手骨底背側",
+  "nerve": "橈骨神経",
+  "action": "手関節の伸展及び外転",
+  "english": "Extensor carpi radialis brevis muscle",
+  "latin": "Musculus extensor carpi radialis brevis",
+  "is_disambig": false
+ },
+ "muscle_0066": {
+  "name": "総指伸筋",
+  "title": "総指伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%B7%8F%E6%8C%87%E4%BC%B8%E7%AD%8B",
+  "origin": "上腕骨外側上顆",
+  "insertion": "第2、3、4、5指の末節骨及び中節骨",
+  "nerve": "後骨間神経、橈骨神経より分枝",
+  "action": "手首、掌、指の伸展",
+  "english": "Extensor digitorum muscle",
+  "latin": "Musculus extensor digitorum",
+  "is_disambig": false
+ },
+ "muscle_0067": {
+  "name": "小指伸筋",
+  "title": "小指伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E4%BC%B8%E7%AD%8B",
+  "origin": "上腕骨外側上顆（総指伸筋腱）",
+  "insertion": "第5指指背腱膜",
+  "nerve": "後骨間神経（C7、8）",
+  "action": "小指の各関節の伸展",
+  "english": "Extensor digiti minimi muscle",
+  "latin": "Musculus extensor digiti minimi",
+  "is_disambig": false
+ },
+ "muscle_0068": {
+  "name": "尺側手根伸筋",
+  "title": "尺側手根伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B",
+  "origin": "総指伸筋腱（上腕骨外側上顆）、尺骨尺側上部後面",
+  "insertion": "第5中手骨底",
+  "nerve": "後骨間神経、橈骨神経より分枝",
+  "action": "手関節の伸展及び内転",
+  "english": "Extensor carpi ulnaris muscle",
+  "latin": "Musculus extensor carpi ulnaris",
+  "is_disambig": false
+ },
+ "muscle_0069": {
+  "name": "回外筋",
+  "title": "回外筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E5%A4%96%E7%AD%8B",
+  "origin": "上腕骨外側上顆・尺骨回外筋稜・外側側副靱帯・輪状靱帯",
+  "insertion": "橈骨下端前面",
+  "nerve": "橈骨神経深枝",
+  "action": "前腕の回外",
+  "english": "Supinator muscle",
+  "latin": "Musculus supinator",
+  "is_disambig": false
+ },
+ "muscle_0070": {
+  "name": "長母指外転筋",
+  "title": "長母指外転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B",
+  "origin": "尺骨、橈骨、前腕骨間膜",
+  "insertion": "第1中手骨",
+  "nerve": "後骨間神経、橈骨神経より",
+  "action": "親指の外転と伸展",
+  "english": "Abductor pollicis longus muscle",
+  "latin": "Musculus abductor pollicis longus",
+  "is_disambig": false
+ },
+ "muscle_0071": {
+  "name": "短母指伸筋",
+  "title": "短母指伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B",
+  "origin": "橈骨",
+  "insertion": "第1基節骨",
+  "nerve": "後骨間神経、橈骨神経より",
+  "action": "親指の中手指節関節の伸展",
+  "english": "Extensor pollicis brevis muscle",
+  "latin": "Musculus extensor pollicis brevis",
+  "is_disambig": false
+ },
+ "muscle_0072": {
+  "name": "長母指伸筋",
+  "title": "長母指伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B",
+  "origin": "尺骨",
+  "insertion": "第1末節骨",
+  "nerve": "後骨間神経、橈骨神経より",
+  "action": "親指の中手指節関節と指節間関節の伸展",
+  "english": "Extensor pollicis longus muscle",
+  "latin": "Musculus extensor pollicis longus",
+  "is_disambig": false
+ },
+ "muscle_0073": {
+  "name": "示指伸筋",
+  "title": "示指伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%A4%BA%E6%8C%87%E4%BC%B8%E7%AD%8B",
+  "origin": "尺骨後下部、前腕骨間膜",
+  "insertion": "第2指指背腱膜",
+  "nerve": "橈骨神経、後骨間神経",
+  "action": "人差し指及び手首の伸展",
+  "english": "Extensor indicis muscle",
+  "latin": "Musculus extensor indicis",
+  "is_disambig": false
+ },
+ "muscle_0074": {
+  "name": "短母指外転筋",
+  "title": "短母指外転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B",
+  "origin": "屈筋支帯、舟状骨、大菱形骨",
+  "insertion": "第1基節骨底橈側",
+  "nerve": "正中神経反回枝（C7-Th1）",
+  "action": "親指のCM関節とMP関節の外転、親指の対立と伸展の補助",
+  "english": "Abductor pollicis brevis muscle",
+  "latin": "Musculus abductor pollicis brevis",
+  "is_disambig": false
+ },
+ "muscle_0075": {
+  "name": "母指対立筋",
+  "title": "母指対立筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B",
+  "origin": "大菱形骨、屈筋支帯",
+  "insertion": "第1中手骨橈側",
+  "nerve": "正中神経反回枝（C6-C8）",
+  "action": "親指の対立、CM関節の屈曲",
+  "english": "Opponens pollicis muscle",
+  "latin": "Musculus opponens pollicis",
+  "is_disambig": false
+ },
+ "muscle_0076": {
+  "name": "短母指屈筋",
+  "title": "短母指屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B",
+  "origin": "屈筋支帯、小菱形骨",
+  "insertion": "第1基節骨",
+  "nerve": "正中神経反回枝、尺骨神経深枝（C7、C8）",
+  "action": "親指のMP関節の屈曲",
+  "english": "Flexor pollicis brevis muscle",
+  "latin": "Musculus flexor pollicis brevis",
+  "is_disambig": false
+ },
+ "muscle_0077": {
+  "name": "母指内転筋",
+  "title": "母指内転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%86%85%E8%BB%A2%E7%AD%8B",
+  "origin": "横頭:第3中手骨体掌面、斜頭:第2、第3中手骨底、小菱形骨、有頭骨",
+  "insertion": "第1基節骨底",
+  "nerve": "尺骨神経深枝（C8、Th1）",
+  "action": "親指のCM関節での内転",
+  "english": "Adductor pollicis muscle",
+  "latin": "Musculus adductor pollicis",
+  "is_disambig": false
+ },
+ "muscle_0078": {
+  "name": "短掌筋",
+  "title": "短掌筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%8E%8C%E7%AD%8B",
+  "origin": "屈筋支帯、手掌腱膜",
+  "insertion": "掌",
+  "nerve": "尺骨神経浅枝（C8、Th1）",
+  "action": "小指球の隆起",
+  "english": "Palmaris brevis muscle",
+  "latin": "Musculus palmaris brevis",
+  "is_disambig": false
+ },
+ "muscle_0079": {
+  "name": "小指外転筋",
+  "title": "小指外転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B",
+  "origin": "豆状骨",
+  "insertion": "第5基節骨底尺側または内側",
+  "nerve": "尺骨神経深枝（C8、Th1）",
+  "action": "小指の外転",
+  "english": "Abductor digiti minimi muscle of hand",
+  "latin": "Musculus abductor digiti minimi manus",
+  "is_disambig": false
+ },
+ "muscle_0080": {
+  "name": "短小指屈筋",
+  "title": "短小指屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E5%B0%8F%E6%8C%87%E5%B1%88%E7%AD%8B",
+  "origin": "有鈎骨",
+  "insertion": "第5基節骨底尺側",
+  "nerve": "尺骨神経深枝（C7-Th1）",
+  "action": "小指の屈曲",
+  "english": "Flexor digiti minimi brevis of hand",
+  "latin": "Musculus flexor digiti minimi brevis manus",
+  "is_disambig": false
+ },
+ "muscle_0081": {
+  "name": "小指対立筋",
+  "title": "小指対立筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B",
+  "origin": "有鈎骨、屈筋支帯",
+  "insertion": "第5中手骨内側",
+  "nerve": "尺骨神経深枝（C7-Th1）",
+  "action": "小指の対立",
+  "english": "Opponens digiti minimi muscle",
+  "latin": "Musculus opponens digiti minimi",
+  "is_disambig": false
+ },
+ "muscle_0082": {
+  "name": "虫様筋",
+  "title": "虫様筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%99%AB%E6%A7%98%E7%AD%8B",
+  "origin": "深指屈筋腱",
+  "insertion": "指背腱膜",
+  "nerve": "第1、2:正中神経、第3、4:尺骨神経深枝（C8、Th1）",
+  "action": "MP関節の屈曲、IP関節の伸展",
+  "english": "Lumbricales muscle",
+  "latin": "Musculi lumbricales",
+  "is_disambig": false
+ },
+ "muscle_0083": {
+  "name": "掌側骨間筋",
+  "title": "掌側骨間筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%8E%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B",
+  "origin": "中手骨",
+  "insertion": "基節骨",
+  "nerve": "尺骨神経深枝",
+  "action": "内転",
+  "english": "Palmar interossei muscles",
+  "latin": "Musculi interossei palmares",
+  "is_disambig": false
+ },
+ "muscle_0084": {
+  "name": "背側骨間筋",
+  "title": "背側骨間筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B",
+  "origin": "中手骨",
+  "insertion": "基節骨",
+  "nerve": "尺骨神経深枝（C8、Th1）",
+  "action": "指の外転",
+  "english": "Interossei dorsales muscle",
+  "latin": "Musculi interossei dorsales",
+  "is_disambig": false
+ },
+ "muscle_0085": {
+  "name": "腸骨筋",
+  "title": "腸骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%85%B8%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0086": {
+  "name": "大腰筋",
+  "title": "大腰筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%85%B0%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0087": {
+  "name": "大殿筋",
+  "title": "大臀筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%87%80%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0088": {
+  "name": "中殿筋",
+  "title": "中臀筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%87%80%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0089": {
+  "name": "小殿筋",
+  "title": "小臀筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%87%80%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0090": {
+  "name": "大腿筋膜張筋",
+  "title": "大腿筋膜張筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%85%BF%E7%AD%8B%E8%86%9C%E5%BC%B5%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0091": {
+  "name": "梨状筋",
+  "title": "梨状筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%A2%A8%E7%8A%B6%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0092": {
+  "name": "内閉鎖筋",
+  "title": "内閉鎖筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E9%96%89%E9%8E%96%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0093": {
+  "name": "上双子筋",
+  "title": "上双子筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%8F%8C%E5%AD%90%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0094": {
+  "name": "下双子筋",
+  "title": "下双子筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E5%8F%8C%E5%AD%90%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0095": {
+  "name": "大腿方形筋",
+  "title": "大腿方形筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%85%BF%E6%96%B9%E5%BD%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0096": {
+  "name": "縫工筋",
+  "title": "縫工筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%B8%AB%E5%B7%A5%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0097": {
+  "name": "大腿直筋",
+  "title": "大腿直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%85%BF%E7%9B%B4%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0098": {
+  "name": "外側広筋",
+  "title": "外側広筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E5%81%B4%E5%BA%83%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0099": {
+  "name": "中間広筋",
+  "title": "中間広筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E9%96%93%E5%BA%83%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0100": {
+  "name": "内側広筋",
+  "title": "内側広筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%81%B4%E5%BA%83%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0101": {
+  "name": "膝関節筋",
+  "title": "膝関節筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%86%9D%E9%96%A2%E7%AF%80%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0102": {
+  "name": "恥骨筋",
+  "title": "恥骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%81%A5%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0103": {
+  "name": "長内転筋",
+  "title": "長内転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E5%86%85%E8%BB%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0104": {
+  "name": "短内転筋",
+  "title": "短内転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E5%86%85%E8%BB%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0105": {
+  "name": "大内転筋",
+  "title": "大内転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%85%E8%BB%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0106": {
+  "name": "薄筋",
+  "title": "薄筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%96%84%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0107": {
+  "name": "外閉鎖筋",
+  "title": "外閉鎖筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E9%96%89%E9%8E%96%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0110": {
+  "name": "半腱様筋",
+  "title": "半腱様筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E8%85%B1%E6%A7%98%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0111": {
+  "name": "半膜様筋",
+  "title": "半膜様筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E8%86%9C%E6%A7%98%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0112": {
+  "name": "前脛骨筋",
+  "title": "前脛骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E8%84%9B%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0113": {
+  "name": "長母趾伸筋",
+  "title": "長母趾伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E8%B6%BE%E4%BC%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0114": {
+  "name": "長趾伸筋",
+  "title": "長趾伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B6%BE%E4%BC%B8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0115": {
+  "name": "第三腓骨筋",
+  "title": "第三腓骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%AC%AC%E4%B8%89%E8%85%93%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0116": {
+  "name": "長腓骨筋",
+  "title": "長腓骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%85%93%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0117": {
+  "name": "短腓骨筋",
+  "title": "短腓骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E8%85%93%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0120": {
+  "name": "ヒラメ筋",
+  "title": "ヒラメ筋",
+  "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%A9%E3%83%A1%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0121": {
+  "name": "足底筋",
+  "title": "足底筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%BA%95%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0122": {
+  "name": "膝窩筋",
+  "title": "膝窩筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%86%9D%E7%AA%A9%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0123": {
+  "name": "後脛骨筋",
+  "title": "後脛骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E8%84%9B%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0124": {
+  "name": "長趾屈筋",
+  "title": "長趾屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E8%B6%BE%E5%B1%88%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0125": {
+  "name": "短趾伸筋",
+  "title": "短趾伸筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E8%B6%BE%E4%BC%B8%E7%AD%8B",
+  "origin": "踵骨、下伸筋支帯",
+  "insertion": "第2～4趾の指背腱膜",
+  "nerve": "深腓骨神経",
+  "action": "第2～4趾の伸展",
+  "english": "Extensor digitorum brevis muscle",
+  "latin": "Musculus extensor digitorum brevis",
+  "is_disambig": false
+ },
+ "muscle_0126": {
+  "name": "母趾外転筋",
+  "title": "母趾外転筋",
+  "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E8%B6%BE%E5%A4%96%E8%BB%A2%E7%AD%8B",
+  "origin": "| Insertion =",
+  "insertion": "| Blood =",
+  "nerve": "| Action =",
+  "action": "| Antagonist = 母趾内転筋",
+  "english": "Abductor hallucis muscle",
+  "latin": "Musculus abductor hallucis",
+  "is_disambig": false
+ },
+ "muscle_0127": {
+  "name": "短趾屈筋",
+  "title": "短趾屈筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E8%B6%BE%E5%B1%88%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0128": {
+  "name": "足底方形筋",
+  "title": "足底方形筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%BA%95%E6%96%B9%E5%BD%A2%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0129": {
+  "name": "底側骨間筋",
+  "title": "底側骨間筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%95%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B",
+  "origin": "中足骨",
+  "insertion": "基節骨",
+  "nerve": "外側足底神経",
+  "action": "爪先の内転",
+  "english": "Interossei plantares muscle",
+  "latin": "Musculi interossei plantares",
+  "is_disambig": false
+ },
+ "muscle_0130": {
+  "name": "前頭筋",
+  "title": "前頭筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%A0%AD%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0131": {
+  "name": "後頭筋",
+  "title": "後頭筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E9%A0%AD%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0132": {
+  "name": "眼輪筋",
+  "title": "眼輪筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%9C%BC%E8%BC%AA%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0133": {
+  "name": "鼻筋",
+  "title": "鼻筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%BC%BB%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0134": {
+  "name": "口輪筋",
+  "title": "口輪筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%BC%AA%E7%AD%8B",
+  "origin": "上顎骨、下顎骨",
+  "insertion": "口唇周囲の皮膚",
+  "nerve": "顔面神経頬筋枝及び下顎縁枝等",
+  "action": "唇をすぼめる",
+  "latin": "musculus orbicularis oris",
+  "is_disambig": false
+ },
+ "muscle_0135": {
+  "name": "上唇挙筋",
+  "title": "上唇挙筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%94%87%E6%8C%99%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0136": {
+  "name": "大頬骨筋",
+  "title": "大頬骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%AC%E9%AA%A8%E7%AD%8B",
+  "origin": "頬骨前面",
+  "insertion": "モダイオラス",
+  "nerve": "顔面神経頬筋枝",
+  "action": "口角を上方および側方に引く",
+  "english": "Zygomatic major",
+  "latin": "musculus zygomaticus major",
+  "is_disambig": false
+ },
+ "muscle_0137": {
+  "name": "小頬骨筋",
+  "title": "小頬骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%A0%AC%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0138": {
+  "name": "笑筋",
+  "title": "笑筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%AD%8B",
+  "origin": "耳下腺筋膜",
+  "insertion": "モダイオラス",
+  "nerve": "顔面神経頬筋枝",
+  "action": "口角を引く",
+  "english": "Risorius",
+  "latin": "musculus risorius",
+  "is_disambig": false
+ },
+ "muscle_0139": {
+  "name": "口角下制筋",
+  "title": "口角下制筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%A7%92%E4%B8%8B%E5%88%B6%E7%AD%8B",
+  "origin": "下顎骨下縁、広頸筋",
+  "insertion": "モダイオラス、口輪筋",
+  "nerve": "顔面神経頬筋枝",
+  "action": "口角を下に引く",
+  "english": "Depressor anguli oris. triangularis muscle",
+  "latin": "musculus depressor anguli oris",
+  "is_disambig": false
+ },
+ "muscle_0140": {
+  "name": "頬筋",
+  "title": "頬筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%AC%E7%AD%8B",
+  "origin": "上顎骨と下顎骨の歯槽骨、顎関節",
+  "insertion": "口輪筋の線維",
+  "nerve": "顔面神経頬筋枝",
+  "action": "口角を外側にひき、頬を歯列に押し付ける",
+  "english": "Buccinator muscle",
+  "latin": "musculus buccinator",
+  "is_disambig": false
+ },
+ "muscle_0141": {
+  "name": "咬筋",
+  "title": "咬筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%92%AC%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0142": {
+  "name": "側頭筋",
+  "title": "側頭筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%81%B4%E9%A0%AD%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0143": {
+  "name": "外側翼突筋",
+  "title": "外側翼突筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E5%81%B4%E7%BF%BC%E7%AA%81%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0144": {
+  "name": "内側翼突筋",
+  "title": "内側翼突筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E5%81%B4%E7%BF%BC%E7%AA%81%E7%AD%8B",
+  "insertion": "下顎角内側",
+  "nerve": "下顎神経の枝である内側翼突筋神経",
+  "action": "下顎骨を持ち上げ、顎を閉じる。顎の側方移動で外側翼突筋を助ける。",
+  "english": "Medial pterygoid muscle",
+  "latin": "musculus pterygoideus medialis, musculus pterygoideus internus",
+  "is_disambig": false
+ },
+ "muscle_0145": {
+  "name": "広頚筋",
+  "title": "広頚筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E9%A0%9A%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0146": {
+  "name": "胸鎖乳突筋",
+  "title": "胸鎖乳突筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%B8%E9%8E%96%E4%B9%B3%E7%AA%81%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0147": {
+  "name": "顎二腹筋",
+  "title": "顎二腹筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E4%BA%8C%E8%85%B9%E7%AD%8B",
+  "origin": "前腹:下顎骨二腹筋窩、後腹:側頭骨乳突切痕",
+  "insertion": "舌骨中間腱",
+  "nerve": "前腹:顎舌骨筋神経、後腹:顔面神経顎二腹筋枝",
+  "action": "舌骨の挙上、下顎骨の引き下げ",
+  "english": "Digastric muscle",
+  "latin": "musculus digastricus",
+  "is_disambig": false
+ },
+ "muscle_0148": {
+  "name": "顎舌骨筋",
+  "title": "顎舌骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E8%88%8C%E9%AA%A8%E7%AD%8B",
+  "origin": "下顎骨顎舌骨筋線",
+  "insertion": "舌骨体、顎舌骨筋縫線",
+  "nerve": "顎舌骨筋神経",
+  "action": "舌骨の挙上、下顎骨の後方移動",
+  "latin": "musculus mylohyoideus",
+  "is_disambig": false
+ },
+ "muscle_0149": {
+  "name": "茎突舌骨筋",
+  "title": "茎突舌骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%8C%8E%E7%AA%81%E8%88%8C%E9%AA%A8%E7%AD%8B",
+  "origin": "側頭骨茎状突起",
+  "insertion": "正中部を除く舌骨体底",
+  "nerve": "顔面神経 (CN VII)",
+  "action": "嚥下時における舌骨の挙上",
+  "english": "Stylohyoid",
+  "latin": "musculus stylohyoideus",
+  "is_disambig": false
+ },
+ "muscle_0150": {
+  "name": "胸骨舌骨筋",
+  "title": "胸骨舌骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%B8%E9%AA%A8%E8%88%8C%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0151": {
+  "name": "肩甲舌骨筋",
+  "title": "肩甲舌骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%82%A9%E7%94%B2%E8%88%8C%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0152": {
+  "name": "胸骨甲状筋",
+  "title": "胸骨甲状筋",
+  "url": "https://ja.wikipedia.org/wiki/%E8%83%B8%E9%AA%A8%E7%94%B2%E7%8A%B6%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0153": {
+  "name": "甲状舌骨筋",
+  "title": "甲状舌骨筋",
+  "url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E7%8A%B6%E8%88%8C%E9%AA%A8%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0154": {
+  "name": "前斜角筋",
+  "title": "前斜角筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E6%96%9C%E8%A7%92%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0155": {
+  "name": "中斜角筋",
+  "title": "中斜角筋",
+  "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E6%96%9C%E8%A7%92%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0156": {
+  "name": "後斜角筋",
+  "title": "後斜角筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%BE%8C%E6%96%9C%E8%A7%92%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0157": {
+  "name": "頚長筋",
+  "title": "頸長筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%B8%E9%95%B7%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0158": {
+  "name": "頭長筋",
+  "title": "頭長筋",
+  "url": "https://ja.wikipedia.org/wiki/%E9%A0%AD%E9%95%B7%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0159": {
+  "name": "前頭直筋",
+  "title": "前頭直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%89%8D%E9%A0%AD%E7%9B%B4%E7%AD%8B",
+  "is_disambig": false
+ },
+ "muscle_0160": {
+  "name": "外側頭直筋",
+  "title": "外側頭直筋",
+  "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E5%81%B4%E9%A0%AD%E7%9B%B4%E7%AD%8B",
+  "is_disambig": false
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "schema_version": "2.0.0",
+ "source": {
+  "name": "Acu361 v1.0.1 (Z-Anatomy)",
+  "url": "https://github.com/Elwyn921/Acu361",
+  "revision": "9a5ccc1dd5b9458bf624e7be539d5cc87d81f33b",
+  "license": "CC BY-SA 4.0"
+ },
+ "method": "全身モデル(models/)の神経をそのまま抜き出した。位置合わせ・変形なし。",
+ "nerves_bin_sha256": "ead4baa6353197c9dade0096c1cd3650d6538bca8cd0daa9f92ddf8fc16647d9",
+ "limitations": [
+  "走行・太さ・位置は医学的な監修前"
+ ]
+}

@@ -1,0 +1,106 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:transparent"><script type="module">
+import * as THREE from './three.module.js';
+const q=new URLSearchParams(location.search), yaw=+(q.get('yaw')??180)*Math.PI/180, hide=q.get('hide')?new RegExp(q.get('hide'),'i'):null, idPass=q.has('id'), W=innerWidth, H=innerHeight;
+const j=u=>fetch(u).then(r=>r.json());
+const [atlas,names,idx,lines]=await Promise.all([j('models/atlas.json'),j('structure_names_ja.json'),j('muscle_mesh_index.json'),j('attachment_lines.json')]);
+const bufs=await Promise.all(atlas.chunks.map(c=>fetch('models/'+c.url.split('/').pop()).then(r=>r.arrayBuffer())));
+// 名前の規則で色を決める(解剖学図譜ふうの塗り分け)
+const RULES=[[/trapezius/i,0x58b747],[/deltoid/i,0xe0503a],[/latissimus/i,0xf0c63c],[/infraspinatus/i,0xe46c9c],[/teres major/i,0xb766c4],[/teres minor/i,0x6f8fd8],
+[/triceps|anconeus/i,0xc45ab8],[/biceps brachii/i,0x8cc653],[/brachialis|coracobrach/i,0x4fae8e],[/brachioradialis/i,0xe8873a],[/supraspinatus/i,0x42a9c9],[/rhomboid/i,0x5aa9a0],
+[/levator scapulae|splenius|semispinalis capitis/i,0x9ccf5a],[/sternocleido/i,0x3fa0a8],[/pectoralis/i,0x9b6bd0],[/serratus/i,0x4a8fd6],[/external abdominal oblique|external oblique/i,0xb9c548],[/internal.*oblique/i,0xe3a13d],
+[/gluteus maximus/i,0xd9534f],[/gluteus medius/i,0xe98a45],[/tensor fasciae/i,0x8f79c9],[/biceps femoris/i,0xdc6a8f],[/semitendinosus/i,0x58a8c8],[/semimembranosus/i,0x8d73c4],[/adductor|gracilis/i,0x6dbb6a],
+[/vastus lateralis|rectus femoris|vastus/i,0xe7a640],[/sartorius/i,0x57b3a0],[/gastrocnemius/i,0xd65a4a],[/soleus/i,0xc98bc0],[/fibularis/i,0x7fae4c],
+[/extensor/i,0x5b9bd5],[/flexor|palmaris|pronator/i,0xd98c5f],[/erector|iliocostalis|longissimus|spinalis|multifidus/i,0xd0785a]];
+// 頭と顔は頭蓋骨(と歯)だけにする: 表情筋・咀嚼筋・眼の筋・頭の腱膜は出さない
+const HEAD=/frontalis|occipitalis|epicranial|temporoparietalis|temporalis|temporal fascia|masseter|bucc?inator|orbicularis|zygomaticus|depressor (anguli|labii|septi)|levator (labii|anguli|nasolabialis|palpebrae)|risorius|nasalis|mentalis|procerus|corrugator|platysma|pterygoid|^(superior|inferior|medial|lateral) rectus|^(superior|inferior) oblique|tendinous ring|tarsus|temporomandibular/i;
+const BASE=0xc4574c, TENDON=0xece3cf;
+const info=p=>names[p.name.toLowerCase()]||{};
+function classify(p){
+  const k=info(p).kind;
+  if(/calcaneal tendon|tendon of|linea alba/i.test(p.name)) return 'tendon';
+  if(p.system==='skeletal') return k==='muscle'?'muscle':k==='tendon'?'tendon':'bone';
+  if(/thoracolumbar fascia|iliotibial|aponeurosis|retinaculum/i.test(p.name)) return /anterior layer|middle layer|plantar|palmar|flexor retin/i.test(p.name)?null:'tendon';
+  if(/fascia|septum|bursa|sheath/i.test(p.name)&&!/tensor fasciae/i.test(p.name)) return null;
+  if(k==='muscle') return 'muscle';
+  if(p.system==='muscular') return 'tendon';
+  return null;
+}
+const renderer=new THREE.WebGLRenderer({antialias:!idPass,alpha:true,preserveDrawingBuffer:true});
+renderer.setSize(W,H);renderer.setClearColor(0,0);document.body.appendChild(renderer.domElement);
+renderer.outputColorSpace=THREE.LinearSRGBColorSpace; THREE.ColorManagement.enabled=false;
+const scene=new THREE.Scene();
+const vs=`attribute vec2 fib; varying vec2 vF; varying vec3 vN; varying vec3 vV;
+void main(){vF=fib; vN=normalize(normalMatrix*normal); vec4 mv=modelViewMatrix*vec4(position,1.); vV=-mv.xyz; gl_Position=projectionMatrix*mv;}`;
+const fs=`uniform vec3 col; uniform float fiber; uniform float tendon; uniform bool idp; varying vec2 vF; varying vec3 vN; varying vec3 vV;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+void main(){ if(idp){gl_FragColor=vec4(col,1.);return;}
+ // 筋線維: 横方向(s)に細かく、走行(t)に長い筋
+ float s=vF.x*1000., t=vF.y;
+ float a=n(vec2(s/2.3,t*7.))-.5, b=n(vec2(s/6.5+31.,t*3.))-.5, c=n(vec2(s/1.1+9.,t*16.))-.5;
+ float streak=(a*.55+b*.35+c*.25)*fiber;
+ vec3 base=col*(1.+streak*.85); base+=vec3(max(streak,0.)*.28);
+ // 付着部は腱の白へ
+ float end=smoothstep(.80,.99,t)+smoothstep(.07,0.,t)*.7; base=mix(base,vec3(.93,.89,.80)*(1.+streak*.35),clamp(end,0.,1.)*tendon);
+ vec3 N=normalize(vN); if(!gl_FrontFacing) N=-N; vec3 V=normalize(vV);
+ // 線維の凹凸
+ vec3 dp=dFdx(-vV), dq=dFdy(-vV); float hx=dFdx(streak), hy=dFdy(streak);
+ vec3 r1=cross(dq,N), r2=cross(N,dp); float det=dot(dp,r1);
+ N=normalize(abs(det)*N-sign(det)*(hx*r1+hy*r2)*.0022);
+ float key=max(dot(N,normalize(vec3(-.45,.55,.7))),0.), fill=max(dot(N,normalize(vec3(.8,.1,.35))),0.);
+ vec3 c3=base*(.46+.62*key+.20*fill); c3+=vec3(pow(max(dot(N,normalize(normalize(vec3(-.45,.55,.7))+V)),0.),28.)*.13);
+ c3*=mix(.66,1.,smoothstep(0.,.55,abs(dot(N,V))));
+ gl_FragColor=vec4(c3,1.);}`;
+// 160筋の起始・停止の走行から、部品ごとの起始点と停止点を引く
+const ends=new Map();
+for(const m of idx.muscles){const rec=lines.muscles[m.id]; if(!rec)continue;
+  for(const [side,key] of [['right','parts_right'],['left','parts_left']]){const l=rec[side]?.lines; if(!l?.length)continue;
+    const avg=k=>l.reduce((a,x)=>a.add(new THREE.Vector3(...x[k===0?0:x.length-1])),new THREE.Vector3()).divideScalar(l.length);
+    for(const n of m[key]||[]) ends.set(n.toLowerCase(),[avg(0),avg(1)]);}}
+function fibers(pos,part){
+  const n=pos.length/3,c=new THREE.Vector3(),p=new THREE.Vector3();
+  for(let i=0;i<n;i++)c.add(p.fromArray(pos,i*3)); c.divideScalar(n);
+  const C=[0,0,0,0,0,0];
+  for(let i=0;i<n;i++){p.fromArray(pos,i*3).sub(c);C[0]+=p.x*p.x;C[1]+=p.x*p.y;C[2]+=p.x*p.z;C[3]+=p.y*p.y;C[4]+=p.y*p.z;C[5]+=p.z*p.z;}
+  const mul=v=>new THREE.Vector3(C[0]*v.x+C[1]*v.y+C[2]*v.z,C[1]*v.x+C[3]*v.y+C[4]*v.z,C[2]*v.x+C[4]*v.y+C[5]*v.z);
+  let u=new THREE.Vector3(.3,1,.2).normalize(); for(let k=0;k<30;k++)u=mul(u).normalize();
+  const e=ends.get(part.name.toLowerCase()); let apex=null;
+  if(e){const d=e[1].clone().sub(c); if(d.length()>.02){apex=e[1].clone(); const ax=e[1].clone().sub(e[0]); if(ax.length()>.02)u=ax.normalize();}}
+  // 見る向きに垂直な幅の方向
+  const look=new THREE.Vector3(-Math.sin(yaw),0,-Math.cos(yaw));
+  let w=new THREE.Vector3().crossVectors(look,u); if(w.length()<.2)w.crossVectors(new THREE.Vector3(1,0,0),u); w.normalize();
+  const out=new Float32Array(n*2); let lo=1e9,hi=-1e9; const ts=new Float32Array(n);
+  for(let i=0;i<n;i++){p.fromArray(pos,i*3); const t=p.clone().sub(c).dot(u); ts[i]=t; lo=Math.min(lo,t);hi=Math.max(hi,t);}
+  let R=0, dir=null;
+  if(apex){dir=apex.clone().sub(c); R=dir.length(); dir.normalize(); w.crossVectors(look,dir); if(w.length()<.2)w.crossVectors(new THREE.Vector3(1,0,0),dir); w.normalize();}
+  for(let i=0;i<n;i++){p.fromArray(pos,i*3);
+    if(apex){const d=p.clone().sub(apex); const along=-d.dot(dir), across=d.dot(w);
+      out[i*2]=Math.atan2(across,Math.max(along,0)+R*.55)*(R*1.55);}   // 停止へ集まる扇状
+    else out[i*2]=p.clone().sub(c).dot(w);
+    out[i*2+1]=(ts[i]-lo)/(hi-lo||1);}
+  return out;
+}
+const box=new THREE.Box3(); let id=0; const ids={};
+for(const part of atlas.parts){
+  const kind=classify(part); if(!kind||/gingiva|intervertebral/i.test(part.name)||HEAD.test(part.name)||(hide&&hide.test(part.name)))continue;
+  const buf=bufs[part.chunk], g=new THREE.BufferGeometry();
+  const pos=new Float32Array(buf,part.positions,part.vertexCount*3);
+  g.setAttribute('position',new THREE.BufferAttribute(pos,3));
+  g.setAttribute('normal',new THREE.BufferAttribute(new Int16Array(buf,part.normals,part.vertexCount*3),3,true));
+  g.setAttribute('fib',new THREE.BufferAttribute(fibers(pos,part),2));
+  g.setIndex(new THREE.BufferAttribute(new Uint32Array(buf,part.indices,part.indexCount),1));
+  const rule=RULES.find(r=>r[0].test(part.name));
+  let col=kind==='bone'?0xe3d9c4:kind==='tendon'?TENDON:(rule?rule[1]:BASE);
+  if(idPass){const key=part.name; id++; ids[key]=id; col=((id*53)%256)<<16|((id*97)%256)<<8|(kind==='bone'?10:(id*29)%256);}
+  const mat=new THREE.ShaderMaterial({vertexShader:vs,fragmentShader:fs,side:THREE.DoubleSide,
+    uniforms:{col:{value:new THREE.Color().setHex(col,THREE.LinearSRGBColorSpace)},fiber:{value:kind==='muscle'?1:kind==='tendon'?.35:0},tendon:{value:kind==='muscle'?1:0},idp:{value:idPass}}});
+  const m=new THREE.Mesh(g,mat); scene.add(m); box.expandByObject(m);
+}
+const size=box.getSize(new THREE.Vector3()),c=box.getCenter(new THREE.Vector3());
+// cy: 画面中央の高さ(足元0〜頭頂1)、span: 画面に収める高さ(身長比)
+const hh=size.y*(+q.get('span')||.62)/2, mid=new THREE.Vector3(c.x,box.min.y+size.y*(+q.get('cy')||.70),c.z);
+const cam=new THREE.OrthographicCamera(-hh*W/H,hh*W/H,hh,-hh,.01,20);
+cam.position.set(mid.x+4*Math.sin(yaw),mid.y,mid.z+4*Math.cos(yaw)); cam.lookAt(mid);
+renderer.render(scene,cam);
+document.title='done '+scene.children.length;
+</script>

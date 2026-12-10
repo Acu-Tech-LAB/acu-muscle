@@ -1,0 +1,13 @@
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+__pycache__/
+*.xcarchive
+*.ipa
+.asc/
+build/
+build_test/
+node_modules/
+dist/

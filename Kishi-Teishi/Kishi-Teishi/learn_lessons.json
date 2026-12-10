@@ -1,0 +1,635 @@
+{
+ "version": 1,
+ "note": "ガイド学習。導入文・要点は人が書いた文で、監修前は draft(リリース版には出さない)。筋の起始・停止・作用は muscle_book.json から表示する。tools/build_learn_content.py で生成",
+ "lessons": [
+  {
+   "id": "rotator_cuff",
+   "title": "回旋筋腱板",
+   "region": "上肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0044",
+    "muscle_0045",
+    "muscle_0046",
+    "muscle_0048"
+   ],
+   "views": {
+    "muscle_0048": "front"
+   },
+   "intro": "肩甲骨から起こり、上腕骨頭を包むように停止する4つの筋です。まず4筋の位置関係を見てから、1つずつ確認します。",
+   "points": [
+    {
+     "text": "肩甲下筋だけが肩甲骨の前面(肋骨側)にあり、ほかの3筋は肩甲骨の後面にあります。前から見ると、肩甲下筋だけが見えます。",
+     "focus": [
+      "muscle_0048"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "4筋の腱は上腕骨頭を前・上・後ろから包み、肩関節を安定させます。停止を比べると、肩甲下筋だけが小結節、ほかの3筋は大結節です。",
+     "focus": [
+      "muscle_0044",
+      "muscle_0045",
+      "muscle_0046",
+      "muscle_0048"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scapular",
+   "title": "肩甲骨を動かす筋",
+   "region": "上肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0026",
+    "muscle_0028",
+    "muscle_0030",
+    "muscle_0029",
+    "muscle_0004",
+    "muscle_0002"
+   ],
+   "views": {
+    "muscle_0004": "side",
+    "muscle_0002": "front"
+   },
+   "intro": "体幹から起こり、肩甲骨(僧帽筋は鎖骨にも)に停止して、肩甲骨を動かす筋です。背中側の筋と胸側の筋に分けて見ます。",
+   "points": [
+    {
+     "text": "背中側: 僧帽筋がいちばん浅く、その深層に肩甲挙筋・菱形筋があります。",
+     "focus": [
+      "muscle_0026",
+      "muscle_0028",
+      "muscle_0030",
+      "muscle_0029"
+     ],
+     "view": "back"
+    },
+    {
+     "text": "胸側: 前鋸筋は肋骨の外側面から、小胸筋は肋骨の前面から起こり、どちらも肩甲骨に停止します。",
+     "focus": [
+      "muscle_0004",
+      "muscle_0002"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "elbow_flexors",
+   "title": "肘を曲げる筋",
+   "region": "上肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0051",
+    "muscle_0052",
+    "muscle_0063"
+   ],
+   "views": {
+    "muscle_0063": "side"
+   },
+   "intro": "肘関節を屈曲する主な3つの筋です。停止する骨の違いに注目します。",
+   "points": [
+    {
+     "text": "3筋とも肘を曲げますが、停止が違います。上腕二頭筋は橈骨、上腕筋は尺骨、腕橈骨筋は橈骨の手首側(遠位端)に停止します。",
+     "focus": [
+      "muscle_0051",
+      "muscle_0052",
+      "muscle_0063"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "gluteal",
+   "title": "殿部の筋",
+   "region": "下肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0087",
+    "muscle_0088",
+    "muscle_0089",
+    "muscle_0090"
+   ],
+   "views": {
+    "muscle_0090": "side",
+    "muscle_0089": "side"
+   },
+   "intro": "骨盤から起こり、大腿骨(または腸脛靱帯)に停止して股関節を動かす筋です。表層から深層への重なりを見ます。",
+   "points": [
+    {
+     "text": "大殿筋がいちばん浅く、その深層に中殿筋、さらに深層に小殿筋が重なります。",
+     "focus": [
+      "muscle_0087",
+      "muscle_0088",
+      "muscle_0089"
+     ],
+     "view": "back"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "quadriceps",
+   "title": "大腿四頭筋",
+   "region": "下肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0097",
+    "muscle_0098",
+    "muscle_0099",
+    "muscle_0100"
+   ],
+   "intro": "大腿の前面にある4つの筋です。膝関節を伸ばす主な筋群です。",
+   "points": [
+    {
+     "text": "4つの筋は合わさって膝蓋骨につき、膝蓋靱帯を経て脛骨粗面に停止します。",
+     "focus": [
+      "muscle_0097",
+      "muscle_0098",
+      "muscle_0099",
+      "muscle_0100"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "大腿直筋だけが骨盤(下前腸骨棘)から起こり、股関節もまたぎます。3つの広筋は大腿骨から起こります。",
+     "focus": [
+      "muscle_0097"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "hamstrings",
+   "title": "ハムストリングス",
+   "region": "下肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0108",
+    "muscle_0109",
+    "muscle_0110",
+    "muscle_0111"
+   ],
+   "intro": "大腿の後面にある筋群です。膝関節を曲げ、股関節を伸ばします。",
+   "points": [
+    {
+     "text": "大腿二頭筋短頭以外の3つは坐骨結節から起こり、股関節と膝関節の両方をまたぎます。短頭だけは大腿骨から起こります。",
+     "focus": [
+      "muscle_0109"
+     ],
+     "view": "back"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "triceps_surae",
+   "title": "下腿三頭筋",
+   "region": "下肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0118",
+    "muscle_0119",
+    "muscle_0120"
+   ],
+   "intro": "ふくらはぎをつくる筋です。腓腹筋(内側頭・外側頭)とヒラメ筋の3つの頭からなります。",
+   "points": [
+    {
+     "text": "3つの頭は踵骨腱(アキレス腱)となって、踵骨隆起に停止します。",
+     "focus": [
+      "muscle_0118",
+      "muscle_0119",
+      "muscle_0120"
+     ],
+     "view": "back"
+    },
+    {
+     "text": "腓腹筋は大腿骨から起こり膝関節もまたぎますが、ヒラメ筋は下腿の骨から起こります。",
+     "focus": [
+      "muscle_0120"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "forearm_flexors_superficial",
+   "title": "手首を曲げる浅層の筋",
+   "region": "上肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0055",
+    "muscle_0056",
+    "muscle_0057",
+    "muscle_0059"
+   ],
+   "intro": "上腕骨の内側上顆から起こる、前腕前面の浅い層の筋です。",
+   "points": [
+    {
+     "text": "4筋はいずれも内側上顆に起始をもちます。停止の違いで見分けます。",
+     "focus": [
+      "muscle_0055",
+      "muscle_0056",
+      "muscle_0057",
+      "muscle_0059"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "尺側手根屈筋だけが尺骨神経の支配で、ほかの3筋は正中神経の支配です。",
+     "focus": [
+      "muscle_0059"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "wrist_extensors",
+   "title": "手首を伸ばす筋",
+   "region": "上肢",
+   "view": "back",
+   "muscles": [
+    "muscle_0064",
+    "muscle_0065",
+    "muscle_0068"
+   ],
+   "intro": "上腕骨の外側上顆の側から起こり、中手骨の底に停止して手首を伸ばす3筋です。",
+   "points": [
+    {
+     "text": "停止は順に、長橈側手根伸筋が第2中手骨、短橈側手根伸筋が第3中手骨、尺側手根伸筋が第5中手骨の底です。",
+     "focus": [
+      "muscle_0064",
+      "muscle_0065",
+      "muscle_0068"
+     ],
+     "view": "back"
+    },
+    {
+     "text": "橈側の2筋は手首を橈側に、尺側手根伸筋は尺側に曲げる働きにも関わります。",
+     "focus": [
+      "muscle_0068"
+     ],
+     "view": "back"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "thenar",
+   "title": "母指を動かす手の筋",
+   "region": "上肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0074",
+    "muscle_0075",
+    "muscle_0076",
+    "muscle_0077"
+   ],
+   "intro": "手のひらで母指を動かす4つの筋です。母指の付け根のふくらみ(母指球)をつくる筋と、母指内転筋を見ます。",
+   "points": [
+    {
+     "text": "母指対立筋は第1中手骨に停止し、ほかの3筋は母指の基節骨に停止します。",
+     "focus": [
+      "muscle_0075"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "母指内転筋は尺骨神経深枝の支配です。短母指外転筋と母指対立筋は正中神経の支配です。",
+     "focus": [
+      "muscle_0077"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "iliopsoas",
+   "title": "腸腰筋",
+   "region": "下肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0085",
+    "muscle_0086"
+   ],
+   "intro": "大腰筋と腸骨筋は合わさって大腿骨の小転子に停止し、股関節を曲げます。",
+   "points": [
+    {
+     "text": "大腰筋は腰椎から、腸骨筋は腸骨の内面から起こります。停止はどちらも小転子です。",
+     "focus": [
+      "muscle_0085",
+      "muscle_0086"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "adductors",
+   "title": "大腿の内転筋群",
+   "region": "下肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0102",
+    "muscle_0103",
+    "muscle_0104",
+    "muscle_0105",
+    "muscle_0106"
+   ],
+   "intro": "恥骨や坐骨から起こり、大腿を内側に寄せる筋群です。",
+   "points": [
+    {
+     "text": "薄筋だけが脛骨まで届き、膝関節もまたぎます。ほかの4筋は大腿骨に停止します。",
+     "focus": [
+      "muscle_0106"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "多くは閉鎖神経の支配です。恥骨筋はおもに大腿神経、大内転筋の一部は坐骨神経の支配も受けます。",
+     "focus": [
+      "muscle_0102",
+      "muscle_0105"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "leg_anterior_lateral",
+   "title": "下腿の前面と外側の筋",
+   "region": "下肢",
+   "view": "front",
+   "muscles": [
+    "muscle_0112",
+    "muscle_0113",
+    "muscle_0114",
+    "muscle_0116",
+    "muscle_0117"
+   ],
+   "views": {
+    "muscle_0116": "side",
+    "muscle_0117": "side"
+   },
+   "intro": "下腿の前面の筋は足首と足趾を反らし、外側の腓骨筋は足を外がえしします。",
+   "points": [
+    {
+     "text": "前面の3筋(前脛骨筋・長母趾伸筋・長趾伸筋)は深腓骨神経の支配です。",
+     "focus": [
+      "muscle_0112",
+      "muscle_0113",
+      "muscle_0114"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "外側の長腓骨筋・短腓骨筋は浅腓骨神経の支配です。短腓骨筋は第5中足骨粗面に停止します。",
+     "focus": [
+      "muscle_0116",
+      "muscle_0117"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "abdominal_wall",
+   "title": "腹壁の筋",
+   "region": "体幹",
+   "view": "front",
+   "muscles": [
+    "muscle_0012",
+    "muscle_0014",
+    "muscle_0015",
+    "muscle_0016"
+   ],
+   "views": {
+    "muscle_0014": "side",
+    "muscle_0015": "side",
+    "muscle_0016": "side"
+   },
+   "intro": "腹の壁をつくる4つの筋です。前の腹直筋と、側面で重なる3層の筋に分けて見ます。",
+   "points": [
+    {
+     "text": "側腹部は浅い方から、外腹斜筋・内腹斜筋・腹横筋の順に重なります。",
+     "focus": [
+      "muscle_0014",
+      "muscle_0015",
+      "muscle_0016"
+     ],
+     "view": "side"
+    },
+    {
+     "text": "腹直筋は恥骨から起こり、第5〜7肋軟骨と剣状突起に停止します。",
+     "focus": [
+      "muscle_0012"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "erector_spinae",
+   "title": "脊柱起立筋",
+   "region": "体幹",
+   "view": "back",
+   "muscles": [
+    "muscle_0034",
+    "muscle_0035",
+    "muscle_0036"
+   ],
+   "intro": "背骨の両側を縦に走り、背すじを伸ばす筋群です。",
+   "points": [
+    {
+     "text": "外側から内側へ、腸肋筋・最長筋・棘筋の順に並びます。",
+     "focus": [
+      "muscle_0034",
+      "muscle_0035",
+      "muscle_0036"
+     ],
+     "view": "back"
+    },
+    {
+     "text": "いずれも脊髄神経の後枝の支配です。",
+     "focus": [
+      "muscle_0034",
+      "muscle_0035",
+      "muscle_0036"
+     ],
+     "view": "back"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "breathing",
+   "title": "呼吸の筋",
+   "region": "体幹",
+   "view": "front",
+   "muscles": [
+    "muscle_0011",
+    "muscle_0005",
+    "muscle_0006"
+   ],
+   "views": {
+    "muscle_0005": "side",
+    "muscle_0006": "side"
+   },
+   "intro": "胸の容積を変えて呼吸を行う筋です。",
+   "points": [
+    {
+     "text": "横隔膜はおもな吸息筋で、収縮するとドームが下がります。支配は横隔神経です。",
+     "focus": [
+      "muscle_0011"
+     ],
+     "view": "front"
+    },
+    {
+     "text": "外肋間筋はおもに吸息、内肋間筋はおもに呼息のときにはたらきます。",
+     "focus": [
+      "muscle_0005",
+      "muscle_0006"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "suboccipital",
+   "title": "後頭下の筋",
+   "region": "頭頸部",
+   "view": "back",
+   "muscles": [
+    "muscle_0040",
+    "muscle_0041",
+    "muscle_0042",
+    "muscle_0043"
+   ],
+   "intro": "後頭骨の下で、環椎・軸椎の周りにある4つの小さな筋です。いずれも後頭下神経の支配です。",
+   "points": [
+    {
+     "text": "下頭斜筋だけは頭の骨に付かず、軸椎の棘突起から環椎の横突起へ走ります。",
+     "focus": [
+      "muscle_0043"
+     ],
+     "view": "back"
+    },
+    {
+     "text": "大後頭直筋・上頭斜筋・下頭斜筋が囲む三角を後頭下三角といいます。",
+     "focus": [
+      "muscle_0041",
+      "muscle_0042",
+      "muscle_0043"
+     ],
+     "view": "back"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "mastication",
+   "title": "咀嚼筋",
+   "region": "頭頸部",
+   "view": "side",
+   "muscles": [
+    "muscle_0141",
+    "muscle_0142",
+    "muscle_0143",
+    "muscle_0144"
+   ],
+   "intro": "下顎骨を動かしてかむ4つの筋です。いずれも下顎神経の支配です。",
+   "points": [
+    {
+     "text": "咬筋と側頭筋は外から触れることができます。側頭筋は下顎骨の筋突起に停止します。",
+     "focus": [
+      "muscle_0141",
+      "muscle_0142"
+     ],
+     "view": "side"
+    },
+    {
+     "text": "内側翼突筋と外側翼突筋は下顎の内側にあります。外側翼突筋は口を開くときにはたらきます。",
+     "focus": [
+      "muscle_0143",
+      "muscle_0144"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "infrahyoid",
+   "title": "舌骨下筋群",
+   "region": "頭頸部",
+   "view": "front",
+   "muscles": [
+    "muscle_0150",
+    "muscle_0151",
+    "muscle_0152",
+    "muscle_0153"
+   ],
+   "intro": "舌骨の下にある4つの筋です。舌骨や喉頭を引き下げます。",
+   "points": [
+    {
+     "text": "胸骨舌骨筋と肩甲舌骨筋が浅く、胸骨甲状筋と甲状舌骨筋はその深層にあります。",
+     "focus": [
+      "muscle_0152",
+      "muscle_0153"
+     ],
+     "view": "front"
+    }
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "scalenes",
+   "title": "斜角筋",
+   "region": "頭頸部",
+   "view": "side",
+   "muscles": [
+    "muscle_0154",
+    "muscle_0155",
+    "muscle_0156"
+   ],
+   "intro": "頚椎の横突起から起こり、肋骨に停止する3つの筋です。",
+   "points": [
+    {
+     "text": "前斜角筋と中斜角筋は第1肋骨に、後斜角筋は第2肋骨に停止します。",
+     "focus": [
+      "muscle_0154",
+      "muscle_0155",
+      "muscle_0156"
+     ],
+     "view": "side"
+    },
+    {
+     "text": "前斜角筋と中斜角筋のすき間を、腕神経叢と鎖骨下動脈が通ります。",
+     "focus": [
+      "muscle_0154",
+      "muscle_0155"
+     ],
+     "view": "side"
+    }
+   ],
+   "review_status": "draft"
+  }
+ ]
+}

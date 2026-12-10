@@ -1,0 +1,1179 @@
+{
+ "muscle_0001": {
+  "title": "Pectoralis major",
+  "url": "https://en.wikipedia.org/wiki/Pectoralis_major",
+  "origin": "Clavicular head: anterior surface of the medial half of the clavicle.、 Sternocostal head: anterior surface of the sternum, the superior six costal cartilages, and the aponeurosis of the external oblique muscle",
+  "insertion": "Lateral lip of the bicipital groove of the humerus、(anteromedial proximal humerus)",
+  "nerve": "Lateral pectoral nerve and medial pectoral nerve、Clavicular head: C5 and C6、Sternocostal head: C7, C8 and T1",
+  "action": "Clavicular head: flexes the humerus Sternocostal head: horizontal and vertical adduction, extension, and internal rotation of the humerus、 Depression and abduction of the scapula."
+ },
+ "muscle_0002": {
+  "title": "Pectoralis minor",
+  "url": "https://en.wikipedia.org/wiki/Pectoralis_minor",
+  "origin": "Third to fifth ribs, near the costochondral junction",
+  "insertion": "Medial border and superior surface of the coracoid process of the scapula",
+  "nerve": "Medial pectoral nerve (C8)",
+  "action": "Stabilizes the scapula by drawing it inferiorly and anteriorly against the thoracic wall, raises ribs in inhalation"
+ },
+ "muscle_0003": {
+  "title": "Subclavius muscle",
+  "url": "https://en.wikipedia.org/wiki/Subclavius_muscle",
+  "origin": "First rib and cartilage",
+  "insertion": "Subclavian groove of clavicle (inferior surface of middle one third of the clavicle)",
+  "nerve": "Subclavian nerve",
+  "action": "Depression of clavicle、elevation of first rib"
+ },
+ "muscle_0004": {
+  "title": "Serratus anterior muscle",
+  "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle",
+  "origin": "Fleshy slips from the outer surface of upper from 1st to 9 ribs",
+  "insertion": "Costal aspect of medial margin of the scapula",
+  "nerve": "Long thoracic nerve (from roots of brachial plexus C5-C7)",
+  "action": "Protracts and stabilizes scapula, assists in upward rotation, assists in inspiration (when shoulder girdle is fixed)"
+ },
+ "muscle_0005": {
+  "title": "External intercostal muscles",
+  "url": "https://en.wikipedia.org/wiki/External_intercostal_muscles",
+  "origin": "Lower border of ribs",
+  "insertion": "Upper border of rib below",
+  "nerve": "Intercostal nerves",
+  "action": "Inhalation"
+ },
+ "muscle_0006": {
+  "title": "Internal intercostal muscles",
+  "url": "https://en.wikipedia.org/wiki/Internal_intercostal_muscles",
+  "origin": "Rib - superior border",
+  "insertion": "Rib - inferior border",
+  "nerve": "Intercostal nerves",
+  "action": "Hold ribs steady"
+ },
+ "muscle_0008": {
+  "title": "Subcostalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Subcostalis_muscle",
+  "origin": "Inner surface of one rib",
+  "insertion": "Inner surface of the second or third rib below, near its angle",
+  "nerve": "Intercostal nerves",
+  "action": "Depress ribs"
+ },
+ "muscle_0009": {
+  "title": "Transversus thoracis muscle",
+  "url": "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle",
+  "origin": "Costal cartilages of last 3-4 true ribs, body of sternum and xiphoid process",
+  "insertion": "Ribs/costal cartilages 2-6",
+  "nerve": "Intercostal nerves",
+  "action": "Depresses ribs"
+ },
+ "muscle_0010": {
+  "title": "Levatores costarum muscles",
+  "url": "https://en.wikipedia.org/wiki/Levatores_costarum_muscles",
+  "origin": "Transverse processes of C7 to T11 vertebrae",
+  "insertion": "Superior surfaces of the ribs immediately inferior to the preceding vertebrae",
+  "nerve": "Dorsal rami C8-T11 (Intercostal nerves)",
+  "action": "Assists in elevation of the thoracic rib cage"
+ },
+ "muscle_0011": {
+  "title": "Thoracic diaphragm",
+  "url": "https://en.wikipedia.org/wiki/Thoracic_diaphragm",
+  "origin": "L1–L3, the xiphoid process, 6–12th rib and their costal cartilages",
+  "nerve": "Phrenic and lower intercostal nerves",
+  "action": "assists inspiration, depresses costal cartilages"
+ },
+ "muscle_0012": {
+  "title": "Rectus abdominis muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle",
+  "origin": "Crest of pubic",
+  "insertion": "Costal cartilages of ribs 5-7 xiphoid process of sternum",
+  "nerve": "Segmentally by thoraco-abdominal nerves (T7 to T11) and subcostal (T12)",
+  "action": "Flexion of the lumbar spine"
+ },
+ "muscle_0013": {
+  "title": "Pyramidalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Pyramidalis_muscle",
+  "origin": "Pubic symphysis and pubic crest",
+  "insertion": "Linea alba",
+  "nerve": "Subcostal nerve (T12)",
+  "action": "Tensing the linea alba"
+ },
+ "muscle_0014": {
+  "title": "Abdominal external oblique muscle",
+  "url": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle",
+  "origin": "Ribs 5-12,",
+  "insertion": "Xiphoid process,outer lip of the iliac crest, pubic crest, pubic tubercle, linea alba, inguinal ligament, anterior superior iliac spine (ASIS)",
+  "nerve": "Thoraco-abdominal nerves (T7-11) and subcostal nerve (T12)",
+  "action": "Flexion of the torso and contralateral rotation of torso"
+ },
+ "muscle_0015": {
+  "title": "Abdominal internal oblique muscle",
+  "url": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle",
+  "origin": "Inguinal ligament, iliac crest and the lumbodorsal fascia",
+  "insertion": "Linea alba, pectineal line of pubis (via conjoint tendon) and ribs 10-12.",
+  "nerve": "Thoracoabdominal nn. (T7-T11), subcostal n. (T12), iliohypogastric n. (L1) and ilioinguinal n. (L1)",
+  "action": "Bilateral: Compresses abdomen Unilateral: Ipsilateral trunk rotation"
+ },
+ "muscle_0016": {
+  "title": "Transverse abdominal muscle",
+  "url": "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle",
+  "origin": "Iliac crest, inguinal ligament, thoracolumbar fascia, and costal cartilages 7-12",
+  "insertion": "Xiphoid process, linea alba, pubic crest and pecten pubis via conjoint tendon",
+  "nerve": "Thoracoabdominal nn. (T6-T11), Subcostal n. (T12), iliohypogastric nerve (L1), and ilioinguinal nerve (L1)",
+  "action": "Compresses abdominal contents (bilateral), rotates trunk ipsilaterally (unilateral)"
+ },
+ "muscle_0017": {
+  "title": "Quadratus lumborum muscle",
+  "url": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle",
+  "origin": "Posterior border of iliac crest",
+  "insertion": "Inferior border of 12th rib and L1-L4",
+  "nerve": "The twelfth thoracic and first through fourth ventral rami of lumbar nerves (T12, L1-L4)",
+  "action": "Alone (unilateral), lateral flexion of vertebral column; Together (bilateral), depression of thoracic rib cage"
+ },
+ "muscle_0020": {
+  "title": "Coccygeus muscle",
+  "url": "https://en.wikipedia.org/wiki/Coccygeus_muscle",
+  "origin": "Sacrospinous ligament and ischial spine",
+  "insertion": "Lateral margin of coccyx and related border of sacrum",
+  "nerve": "Pudendal nerve; sacral nerves: S4, S5 or S3-S4",
+  "action": "Pulls coccyx forward after defecation, closing in the back part of the outlet of the pelvis"
+ },
+ "muscle_0026": {
+  "title": "Trapezius",
+  "url": "https://en.wikipedia.org/wiki/Trapezius",
+  "origin": "Medial one-third of superior nuchal line, external occipital protuberance, spinous processes of vertebrae C7-T12, Nuchal ligament",
+  "insertion": "Posterior border of the lateral one-third of the clavicle, acromion process, and spine of scapula",
+  "nerve": "Accessory nerve (motor)、 cervical spinal nerves C3 and C4 (motor and sensation)",
+  "action": "Rotation, retraction, elevation, and depression of scapula"
+ },
+ "muscle_0027": {
+  "title": "Latissimus dorsi muscle",
+  "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle",
+  "origin": "Spinous processes of vertebrae T7-S5, thoracolumbar fascia, iliac crest, inferior 4 ribs and inferior angle of scapula",
+  "insertion": "Floor of intertubercular groove of the humerus",
+  "nerve": "Thoracodorsal nerve (C6, C7, C8)",
+  "action": "Adducts, extends and internally rotates the arm when the insertion is moved towards the origin. When observing the muscle action of the origin towards the insertion, the lats are a very powerful rotator of the trunk."
+ },
+ "muscle_0028": {
+  "title": "Levator scapulae muscle",
+  "url": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
+  "origin": "Posterior tubercles of transverse processes of C1 - C4 vertebrae",
+  "insertion": "Superior part of medial border of scapula",
+  "nerve": "Cervical nerve (C3, C4) and dorsal scapular nerve (C5)",
+  "action": "Elevates scapula and tilts its glenoid cavity inferiorly by downwardly rotating the scapula"
+ },
+ "muscle_0029": {
+  "title": "Rhomboid minor muscle",
+  "url": "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle",
+  "origin": "Nuchal ligaments and spinous processes of C7-T1",
+  "insertion": "Medial border of scapula, superior to the insertion of rhomboid major muscle",
+  "nerve": "Dorsal scapular nerve (C4–5)",
+  "action": "Retracts and rotates scapula, fixes scapula to thoracic wall"
+ },
+ "muscle_0030": {
+  "title": "Rhomboid major muscle",
+  "url": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle",
+  "origin": "Spinous processes of the T2 to T5 vertebrae",
+  "insertion": "Medial border of the scapula, inferior to the insertion of rhomboid minor muscle",
+  "nerve": "Dorsal scapular nerve (C5)",
+  "action": "Retracts the scapula and rotates it to depress the glenoid cavity. It also fixes the scapula to the thoracic wall."
+ },
+ "muscle_0031": {
+  "title": "Serratus posterior superior muscle",
+  "url": "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
+  "origin": "Nuchal ligament (or ligamentum nuchae) and the spinous processes of the vertebrae C7 through T3",
+  "insertion": "The upper borders of the 2nd through 5th ribs",
+  "nerve": "2nd through 5th intercostal nerves",
+  "action": "Elevates ribs 2-5"
+ },
+ "muscle_0032": {
+  "title": "Serratus posterior inferior muscle",
+  "url": "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle",
+  "origin": "Vertebrae: Spinous processes of T11 - L2",
+  "insertion": "The inferior borders of the 9th through 12th ribs",
+  "nerve": "Intercostal nerves T9 through T12",
+  "action": "Depress the lower ribs 9-12, aiding in expiration"
+ },
+ "muscle_0033": {
+  "title": "Splenius muscles",
+  "url": "https://en.wikipedia.org/wiki/Splenius_muscles",
+  "nerve": "| Lymph ="
+ },
+ "muscle_0034": {
+  "title": "Iliocostalis",
+  "url": "https://en.wikipedia.org/wiki/Iliocostalis",
+  "origin": "Sacrum, iliac crest, thoracolumbar fascia, spinous processes of vertebrae from T11 - L5",
+  "insertion": "Ribs",
+  "nerve": "Posterior branch of spinal nerve",
+  "action": "Unilaterally: laterally flex the vertebral column to the same side. Bilaterally: Extend the vertebral column."
+ },
+ "muscle_0035": {
+  "title": "Longissimus",
+  "url": "https://en.wikipedia.org/wiki/Longissimus",
+  "origin": "Transverse process",
+  "insertion": "Transverse process",
+  "nerve": "Posterior branch of spinal nerve",
+  "action": "Laterally: Flex the head and neck to the same side. Bilaterally: Extend the vertebral column."
+ },
+ "muscle_0036": {
+  "title": "Spinalis",
+  "url": "https://en.wikipedia.org/wiki/Spinalis",
+  "origin": "Thoracis: Spinous process of upper lumbar and lower thoracic vertebrae. 、Cervicis: nuchal ligament and spinous process of C7.",
+  "insertion": "Thoracis: Spinous process of upper thoracic vertebrae. 、Cervicis: Spinous process of cervical vertebrae except atlas.",
+  "nerve": "Posterior branch of spinal nerve",
+  "action": "Laterally: Flex the head and neck to the same side. Bilaterally: Extend the vertebral column."
+ },
+ "muscle_0037": {
+  "title": "Semispinalis muscles",
+  "url": "https://en.wikipedia.org/wiki/Semispinalis_muscles",
+  "nerve": "Greater occipital nerve"
+ },
+ "muscle_0038": {
+  "title": "Multifidus muscle",
+  "url": "https://en.wikipedia.org/wiki/Multifidus_muscle",
+  "origin": "Sacrum, erector spinae aponeurosis, PSIS, and iliac crest",
+  "insertion": "Spinous process",
+  "nerve": "Posterior branches",
+  "action": "Provides proprioceptive feedback and input due to high muscle spindle density; Bilateral backward extension, unilateral ipsilateral side-bending and contralateral rotation."
+ },
+ "muscle_0039": {
+  "title": "Rotatores muscles",
+  "url": "https://en.wikipedia.org/wiki/Rotatores_muscles",
+  "origin": "Transverse process",
+  "insertion": "Junction of transverse process and lamina, spinous process",
+  "nerve": "Posterior rami of spinal nerves",
+  "action": "| Blood ="
+ },
+ "muscle_0040": {
+  "title": "Rectus capitis posterior minor muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle",
+  "origin": "Tubercle on the posterior arch of the atlas",
+  "insertion": "Medial part of the inferior nuchal line of the occipital bone and the surface between it and the foramen magnum",
+  "nerve": "Branch of the dorsal primary division of the suboccipital nerve",
+  "action": "Extends the head at the neck, but is now considered to be more of a sensory organ than a muscle"
+ },
+ "muscle_0041": {
+  "title": "Rectus capitis posterior major muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle",
+  "origin": "Spinous process of the axis (C2)",
+  "insertion": "Inferior nuchal line of the occipital bone",
+  "nerve": "Dorsal ramus of C1 (suboccipital nerve), sub-occipital nerve",
+  "action": "Ipsilateral rotation of head and extension"
+ },
+ "muscle_0042": {
+  "title": "Obliquus capitis superior muscle",
+  "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle",
+  "origin": "Lateral mass of atlas",
+  "insertion": "Lateral half of the inferior nuchal line",
+  "nerve": "Suboccipital nerve",
+  "action": "Extends head and flex head to the ipsilateral side"
+ },
+ "muscle_0043": {
+  "title": "Obliquus capitis inferior muscle",
+  "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle",
+  "origin": "Spinous process of the axis",
+  "insertion": "Lateral mass of atlas",
+  "nerve": "Suboccipital nerve",
+  "action": "Rotation of head and neck"
+ },
+ "muscle_0044": {
+  "title": "Supraspinatus muscle",
+  "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle",
+  "origin": "Supraspinous fossa of scapula",
+  "insertion": "Superior facet of greater tubercle of humerus",
+  "nerve": "Suprascapular nerve",
+  "action": "Abduction of arm and stabilizes humerus"
+ },
+ "muscle_0045": {
+  "title": "Infraspinatus muscle",
+  "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle",
+  "origin": "Infraspinous fossa of the scapula",
+  "insertion": "Middle facet of greater tubercle of the humerus",
+  "nerve": "Suprascapular nerve",
+  "action": "External rotation of arm and stabilization of glenohumeral joint"
+ },
+ "muscle_0046": {
+  "title": "Teres minor muscle",
+  "url": "https://en.wikipedia.org/wiki/Teres_minor_muscle",
+  "origin": "Lateral border of the scapula",
+  "insertion": "Inferior facet of greater tubercle of the humerus",
+  "nerve": "Axillary nerve (C5-C6)",
+  "action": "Laterally rotates the arm, stabilizes humerus"
+ },
+ "muscle_0047": {
+  "title": "Deltoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Deltoid_muscle",
+  "origin": "The anterior border and upper surface of the lateral third of the clavicle, acromion, spine of the scapula",
+  "insertion": "Deltoid tuberosity of humerus",
+  "nerve": "Axillary nerve",
+  "action": "Shoulder abduction, flexion and extension"
+ },
+ "muscle_0048": {
+  "title": "Subscapularis muscle",
+  "url": "https://en.wikipedia.org/wiki/Subscapularis_muscle",
+  "origin": "Subscapular fossa",
+  "insertion": "Lesser tubercle of humerus",
+  "nerve": "Upper subscapular nerve, lower subscapular nerve (C5, C6)",
+  "action": "Internally rotates and adducts humerus; stabilizes shoulder"
+ },
+ "muscle_0049": {
+  "title": "Teres major muscle",
+  "url": "https://en.wikipedia.org/wiki/Teres_major_muscle",
+  "origin": "Posterior aspect of the inferior angle of the scapula",
+  "insertion": "Medial lip of the intertubercular sulcus of the humerus",
+  "nerve": "Lower subscapular nerve (segmental levels C5 and C6)",
+  "action": "Adduct the humerus, internal rotation (medial rotation) of the humerus, extend the humerus from flexed position"
+ },
+ "muscle_0050": {
+  "title": "Coracobrachialis muscle",
+  "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle",
+  "origin": "Coracoid process of scapula",
+  "insertion": "Anteromedial surface of humerus distal to crest of lesser tubercle",
+  "nerve": "Musculocutaneous nerve (C5, C6, and C7)",
+  "action": "Adducts humerus, flexes the arm at glenohumeral joint"
+ },
+ "muscle_0051": {
+  "title": "Biceps",
+  "url": "https://en.wikipedia.org/wiki/Biceps",
+  "origin": "Short head: coracoid process of the scapula.、Long head: supraglenoid tubercle",
+  "insertion": "Radial tuberosity and bicipital aponeurosis into deep fascia on medial part of forearm",
+  "nerve": "Musculocutaneous nerve (C5–C7)",
+  "action": "* Flexes elbow * flexes and abducts shoulder * supinates radioulnar joint in the forearm"
+ },
+ "muscle_0052": {
+  "title": "Brachialis muscle",
+  "url": "https://en.wikipedia.org/wiki/Brachialis_muscle",
+  "origin": "Anterior surface of the humerus, particularly the distal half of this bone",
+  "insertion": "Coronoid process and the tuberosity of the ulna",
+  "nerve": "Musculocutaneous nerve (C5-C7) and radial nerve (C5, C6)",
+  "action": "Flexion at elbow joint"
+ },
+ "muscle_0053": {
+  "title": "Triceps",
+  "url": "https://en.wikipedia.org/wiki/Triceps",
+  "origin": "Long head: infraglenoid tubercle of scapula 、Lateral head: above the radial groove、Medial head: below the radial groove",
+  "insertion": "Olecranon process of ulna",
+  "nerve": "Radial nerve",
+  "action": "Extends forearm, long head extends, adducts arm, extends shoulder"
+ },
+ "muscle_0054": {
+  "title": "Anconeus muscle",
+  "url": "https://en.wikipedia.org/wiki/Anconeus_muscle",
+  "origin": "Lateral epicondyle of the humerus proximally",
+  "insertion": "Lateral surface of the olecranon process of the ulna and the superior proximal part of the posterior ulna",
+  "nerve": "Radial nerve (C5, C6, C7, C8, and T1)",
+  "action": "It is partly blended in with the triceps, which it assists in extension of the elbow. It also stabilizes the elbow during pronation and supination and pulls slack out of the elbow joint capsule during extension to prevent impingement."
+ },
+ "muscle_0055": {
+  "title": "Pronator teres muscle",
+  "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle",
+  "origin": "Humeral head: medial supracondylar ridge of humerus slightly above the medial epicondyle of humerus (common flexor tendon) 、 Ulnar head: coronoid process of ulna",
+  "insertion": "Middle of the lateral surface of the body of the radius",
+  "nerve": "Median nerve",
+  "action": "Pronation of forearm, flexes elbow"
+ },
+ "muscle_0056": {
+  "title": "Flexor carpi radialis muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle",
+  "origin": "Medial epicondyle of humerus (common flexor tendon)",
+  "insertion": "Bases of second and third metacarpal bones",
+  "nerve": "Median nerve",
+  "action": "Flexion and abduction at wrist"
+ },
+ "muscle_0057": {
+  "title": "Palmaris longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Palmaris_longus_muscle",
+  "origin": "Medial epicondyle of humerus (common flexor tendon)",
+  "insertion": "Palmar aponeurosis and flexor retinaculum of the hand",
+  "nerve": "Median nerve",
+  "action": "Wrist flexor"
+ },
+ "muscle_0058": {
+  "title": "Flexor digitorum superficialis muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle",
+  "origin": "Medial epicondyle of the humerus (common flexor tendon) as well as parts of the radius and ulna",
+  "insertion": "Anterior margins on the base of the middle phalanges of the four fingers",
+  "nerve": "Median nerve",
+  "action": "Flexor of fingers (primarily at proximal interphalangeal joints)"
+ },
+ "muscle_0059": {
+  "title": "Flexor carpi ulnaris muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+  "origin": "Medial epicondyle (common flexor tendon) and medial margin on olecranon of ulna",
+  "insertion": "Pisiform, hook of the hamate, base of the fifth metacarpal bone (volar aspect)",
+  "nerve": "Muscular branches of ulnar nerve (from C8 and T1)",
+  "action": "Flexion and adduction of wrist"
+ },
+ "muscle_0060": {
+  "title": "Flexor digitorum profundus muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle",
+  "origin": "Upper 3/4 of the anterior and medial surfaces of the body of the ulna, interosseous membrane and deep fascia of the forearm",
+  "insertion": "Base of the distal phalanges of the fingers",
+  "nerve": "Lateral part of the muscle by median (anterior interosseous), medial (ulnar) part of the muscle by muscular branches of ulnar",
+  "action": "Flex hand and both interphalangeal joints"
+ },
+ "muscle_0061": {
+  "title": "Flexor pollicis longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle",
+  "origin": "The middle 1/2 of the anterior surface of the radius and adjacent to the interosseus membrane.",
+  "insertion": "The base of the distal phalanx of the thumb",
+  "nerve": "Anterior interosseous nerve (branch of median nerve) (C8, T1)",
+  "action": "Flexion of the thumb"
+ },
+ "muscle_0062": {
+  "title": "Pronator quadratus muscle",
+  "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle",
+  "origin": "Medial, anterior surface of the ulna",
+  "insertion": "Lateral, anterior surface of the radius",
+  "nerve": "Median nerve (anterior interosseous nerve)",
+  "action": "Pronates the forearm"
+ },
+ "muscle_0063": {
+  "title": "Brachioradialis",
+  "url": "https://en.wikipedia.org/wiki/Brachioradialis",
+  "origin": "Lateral supracondylar ridge of the humerus and the orbicular ligament of the radius",
+  "insertion": "Distal radius (radial styloid process)",
+  "nerve": "Radial nerve (C5–C8 & T1)",
+  "action": "Flexion of elbow, supination and pronation of the radioulnar joint to 90°"
+ },
+ "muscle_0064": {
+  "title": "Extensor carpi radialis longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle",
+  "origin": "Lateral supracondylar ridge",
+  "insertion": "2nd metacarpal",
+  "nerve": "Radial nerve",
+  "action": "Extensor at the wrist joint, abducts the hand at the wrist"
+ },
+ "muscle_0065": {
+  "title": "Extensor carpi radialis brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle",
+  "origin": "Humerus at the anterior of lateral epicondyle (common extensor tendon)",
+  "insertion": "Posterior base of the 3rd metacarpal",
+  "nerve": "Deep branch of the radial nerve",
+  "action": "Extensor and abductor of the hand at the wrist joint"
+ },
+ "muscle_0066": {
+  "title": "Extensor digitorum muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle",
+  "origin": "Lateral epicondyle (common extensor tendon)",
+  "insertion": "Extensor expansion of middle and distal phalanges of the 2nd, 3rd, 4th, and 5th fingers",
+  "nerve": "Posterior interosseous nerve",
+  "action": "Extension of hand, wrist and fingers"
+ },
+ "muscle_0067": {
+  "title": "Extensor digiti minimi muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle",
+  "origin": "The anterior portion of the lateral epicondyle of the humerus (common extensor tendon)",
+  "insertion": "At the extensor expansion, located at the base of the middle and distal phalanx of digit V on the dorsal side",
+  "nerve": "Posterior interosseous nerve (C7, 8)",
+  "action": "Extends the wrist and the little finger at all joints"
+ },
+ "muscle_0068": {
+  "title": "Extensor carpi ulnaris muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle",
+  "origin": "Humeral head: Lateral epicondyle of the humerus. (???-->)Ulnar head: Olecranon, posterior surface of ulna, antebrachial fascia",
+  "insertion": "5th metacarpal",
+  "nerve": "Posterior interosseous nerve",
+  "action": "Extends and adducts the wrist"
+ },
+ "muscle_0069": {
+  "title": "Supinator muscle",
+  "url": "https://en.wikipedia.org/wiki/Supinator_muscle",
+  "origin": "Lateral epicondyle of humerus, supinator crest of ulna, radial collateral ligament, annular ligament",
+  "insertion": "Lateral proximal radial shaft",
+  "nerve": "Deep branch of the radial nerve",
+  "action": "Supinates forearm"
+ },
+ "muscle_0070": {
+  "title": "Abductor pollicis longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle",
+  "origin": "Ulna, radius, Interosseous membrane",
+  "insertion": "Base of 1st metacarpal",
+  "nerve": "Radial nerve、C8, T1",
+  "action": "Abduction, extension of thumb"
+ },
+ "muscle_0071": {
+  "title": "Extensor pollicis brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle",
+  "origin": "Radius and the Interosseous membrane",
+  "insertion": "Thumb, proximal phalanx",
+  "nerve": "Posterior interosseous nerve",
+  "action": "Extension of thumb at metacarpophalangeal joint"
+ },
+ "muscle_0072": {
+  "title": "Extensor pollicis longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle",
+  "origin": "Middle third of posterior surface of ulna, interosseous membrane",
+  "insertion": "Thumb, distal phalanx",
+  "nerve": "Posterior interosseous nerve (branching from the radial nerve)",
+  "action": "Extension of the thumb (metacarpophalangeal and interphalangeal)"
+ },
+ "muscle_0073": {
+  "title": "Extensor indicis muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_indicis_muscle",
+  "origin": "Posterior distal third of ulna and interosseous membrane",
+  "insertion": "Index finger (extensor hood)",
+  "nerve": "Posterior interosseous nerve",
+  "action": "Extends index finger, wrist"
+ },
+ "muscle_0074": {
+  "title": "Abductor pollicis brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle",
+  "origin": "Transverse carpal ligament, the scaphoid and trapezium",
+  "insertion": "Base of the proximal phalanx of thumb",
+  "nerve": "Recurrent branch of the median nerve",
+  "action": "Abduction of the thumb by acting across the carpometacarpal joint and the metacarpophalangeal joint. It also assists in opposition and extension of the thumb."
+ },
+ "muscle_0075": {
+  "title": "Opponens pollicis muscle",
+  "url": "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle",
+  "origin": "Trapezium and transverse carpal ligament",
+  "insertion": "Metacarpal bone of the thumb on its radial side",
+  "nerve": "Recurrent branch of the median nerve",
+  "action": "Flexion of the thumb's metacarpal at the first carpometacarpal joint, which aids in opposition of the thumb"
+ },
+ "muscle_0076": {
+  "title": "Flexor pollicis brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle",
+  "origin": "Trapezium, flexor retinaculum",
+  "insertion": "Thumb, proximal phalanx",
+  "nerve": "Recurrent branch of the median nerve, deep branch of ulnar nerve (medial head)",
+  "action": "Flexes the thumb at the first metacarpophalangeal joint"
+ },
+ "muscle_0077": {
+  "title": "Adductor pollicis muscle",
+  "url": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle",
+  "origin": "Transverse head: anterior body of the third metacarpal、Oblique head: bases of the second and the third metacarpals and the adjacent trapezoid and capitate bones",
+  "insertion": "Medial side of the base of the proximal phalanx of the thumb and the ulnar sesamoid",
+  "nerve": "Deep branch of the ulnar nerve (T1)",
+  "action": "Adducts the thumb at the carpometacarpal joint"
+ },
+ "muscle_0078": {
+  "title": "Palmaris brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Palmaris_brevis_muscle",
+  "origin": "Flexor retinaculum (medial) and palmar aponeurosis",
+  "insertion": "Palm",
+  "nerve": "Superficial branch of ulnar nerve",
+  "action": "Pulls on skin over hypothenar eminence, deepening the cup of the palm and so improving grip"
+ },
+ "muscle_0079": {
+  "title": "Abductor digiti minimi muscle of the hand",
+  "url": "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand",
+  "origin": "Pisiform bone, the pisohamate ligament, and the flexor retinaculum",
+  "insertion": "Base of the proximal phalanx of the 5th digit on the ulnar or medial side",
+  "nerve": "Deep branch of ulnar nerve",
+  "action": "Abducts little finger"
+ },
+ "muscle_0080": {
+  "title": "Flexor digiti minimi brevis muscle of hand",
+  "url": "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_hand",
+  "origin": "Hamate bone",
+  "insertion": "Palmar side of the base of the proximal phalanx of fifth digit",
+  "nerve": "Deep branch of ulnar nerve",
+  "action": "Flexes little finger"
+ },
+ "muscle_0081": {
+  "title": "Opponens digiti minimi muscle of hand",
+  "url": "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand",
+  "origin": "Hook of hamate and flexor retinaculum",
+  "insertion": "Medial border of 5th metacarpal (in hand, 3rd digit is orientation of mid-line)",
+  "nerve": "Deep branch of ulnar nerve (C8 and T1)",
+  "action": "Draws 5th metacarpal anteriorly and rotates it, bringing little finger (5th digit) into opposition with thumb"
+ },
+ "muscle_0082": {
+  "title": "Lumbricals of the hand",
+  "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand",
+  "origin": "Flexor digitorum profundus",
+  "insertion": "Extensor expansion",
+  "nerve": "Third and fourth deep branch of ulnar nerve, first and second median nerve",
+  "action": "Flex metacarpophalangeal joints, extend interphalangeal joints"
+ },
+ "muscle_0083": {
+  "title": "Palmar interossei muscles",
+  "url": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles",
+  "origin": "Sides of metacarpals facing midline",
+  "insertion": "Bases of proximal phalanges, extensor expansions",
+  "nerve": "Deep branch of ulnar nerve",
+  "action": "Adduction, flexion and extension"
+ },
+ "muscle_0084": {
+  "title": "Dorsal interossei of the hand",
+  "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand",
+  "origin": "Metacarpals",
+  "insertion": "Proximal phalanges and extensor expansions",
+  "nerve": "Deep branch of ulnar nerve",
+  "action": "Abduct finger"
+ },
+ "muscle_0085": {
+  "title": "Iliacus muscle",
+  "url": "https://en.wikipedia.org/wiki/Iliacus_muscle",
+  "origin": "Upper two-thirds of the iliac fossa",
+  "insertion": "Base of the lesser trochanter of femur",
+  "nerve": "Femoral nerve",
+  "action": "Flexes and"
+ },
+ "muscle_0086": {
+  "title": "Psoas major muscle",
+  "url": "https://en.wikipedia.org/wiki/Psoas_major_muscle",
+  "origin": "Transverse processes of T12–L4 and the lateral aspects of the discs between them",
+  "insertion": "In the lesser trochanter of the femur",
+  "nerve": "Lumbar plexus via anterior branches of L1–L3 nerves",
+  "action": "Flexion in the hip joint"
+ },
+ "muscle_0087": {
+  "title": "Gluteus maximus",
+  "url": "https://en.wikipedia.org/wiki/Gluteus_maximus",
+  "origin": "Gluteal surface of ilium, lumbar fascia, sacrum, sacrotuberous ligament",
+  "insertion": "Gluteal tuberosity of the femur and iliotibial tract",
+  "nerve": "Inferior gluteal nerve (L5, S1 and S2 nerve roots)",
+  "action": "External rotation and extension of the hip joint, supports the extended knee through the iliotibial tract, chief antigravity muscle in sitting and abduction of the hip"
+ },
+ "muscle_0088": {
+  "title": "Gluteus medius",
+  "url": "https://en.wikipedia.org/wiki/Gluteus_medius",
+  "origin": "Gluteal surface of ilium, under gluteus maximus, Aponeurosis glutea",
+  "insertion": "Greater trochanter of the femur",
+  "nerve": "Superior gluteal nerve (L4, L5, S1 nerve roots)",
+  "action": "Abduction of the hip; preventing adduction of the hip. Medial/internal rotation and flexion of the hip (anterior fibers). Extension and lateral/external rotation of the hip (posterior fibers)"
+ },
+ "muscle_0089": {
+  "title": "Gluteus minimus",
+  "url": "https://en.wikipedia.org/wiki/Gluteus_minimus",
+  "origin": "From area in between the anterior gluteal line and inferior gluteal line of gluteal surface ilium, under gluteus medius.",
+  "insertion": "Greater trochanter of the femur",
+  "nerve": "Superior gluteal nerve (L4, L5, S1 nerve roots)",
+  "action": "Works in concert with gluteus medius: abduction of the hip; preventing adduction of the hip. Medial rotation of thigh."
+ },
+ "muscle_0090": {
+  "title": "Tensor fasciae latae muscle",
+  "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle",
+  "origin": "Iliac crest",
+  "insertion": "Iliotibial tract (via greater trochanter)",
+  "nerve": "Superior gluteal nerve (L4, L5, S1)",
+  "action": "Hip - flexion, medial rotation, abduction, knee - lateral rotation, torso - stabilization"
+ },
+ "muscle_0091": {
+  "title": "Piriformis muscle",
+  "url": "https://en.wikipedia.org/wiki/Piriformis_muscle",
+  "origin": "Sacrum",
+  "insertion": "Greater trochanter",
+  "nerve": "Nerve to the piriformis (L5, S1, and S2)",
+  "action": "External rotator of the thigh"
+ },
+ "muscle_0092": {
+  "title": "Internal obturator muscle",
+  "url": "https://en.wikipedia.org/wiki/Internal_obturator_muscle",
+  "origin": "Ischiopubic ramus and obturator membrane",
+  "insertion": "Medial aspect of the greater trochanter",
+  "nerve": "Nerve to obturator internus (L5, S1, S2)",
+  "action": "Abducts and laterally rotates the extended hip and abducts the flexed thigh at the hip, and stabilizes the hip during walking"
+ },
+ "muscle_0093": {
+  "title": "Gemelli muscles",
+  "url": "https://en.wikipedia.org/wiki/Gemelli_muscles",
+  "origin": "Ischiopubic ramus and obturator membrane",
+  "insertion": "| Blood =",
+  "nerve": "| Action =",
+  "action": "| Antagonist ="
+ },
+ "muscle_0094": {
+  "title": "Gemelli muscles",
+  "url": "https://en.wikipedia.org/wiki/Gemelli_muscles",
+  "origin": "Ischiopubic ramus and obturator membrane",
+  "insertion": "| Blood =",
+  "nerve": "| Action =",
+  "action": "| Antagonist ="
+ },
+ "muscle_0095": {
+  "title": "Quadratus femoris muscle",
+  "url": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle",
+  "origin": "Ischial tuberosity",
+  "insertion": "Intertrochanteric crest",
+  "nerve": "Nerve to quadratus femoris (L4-S1)",
+  "action": "Lateral rotation and adduction of thigh"
+ },
+ "muscle_0096": {
+  "title": "Sartorius muscle",
+  "url": "https://en.wikipedia.org/wiki/Sartorius_muscle",
+  "origin": "Anterior superior iliac spine of the pelvic bone",
+  "insertion": "Anteromedial surface of the proximal tibia in the pes anserinus",
+  "nerve": "Femoral nerve (sometimes from the intermediate cutaneous nerve of thigh)",
+  "action": "Flexion, abduction, and lateral rotation of the hip, flexion of the knee"
+ },
+ "muscle_0097": {
+  "title": "Rectus femoris muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_femoris_muscle",
+  "origin": "Anterior inferior iliac spine and the exterior surface of the bony ridge which forms the groove on the iliac portion of the acetabulum",
+  "insertion": "Inserts into the patellar tendon as one of the four quadriceps muscles",
+  "nerve": "Femoral nerve",
+  "action": "Knee extension; hip flexion"
+ },
+ "muscle_0098": {
+  "title": "Vastus lateralis muscle",
+  "url": "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle",
+  "origin": "Greater trochanter, intertrochanteric line, and linea aspera of the femur",
+  "insertion": "Patella by the quadriceps tendon and tibial tuberosity by the patellar ligament",
+  "nerve": "Femoral nerve",
+  "action": "Extends and stabilizes knee"
+ },
+ "muscle_0099": {
+  "title": "Vastus intermedius muscle",
+  "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle",
+  "origin": "Anterolateral femur",
+  "insertion": "Quadriceps tendon",
+  "nerve": "Femoral nerve",
+  "action": "Extension of knee joint"
+ },
+ "muscle_0100": {
+  "title": "Vastus medialis",
+  "url": "https://en.wikipedia.org/wiki/Vastus_medialis",
+  "origin": "Medial side of femur",
+  "insertion": "Quadriceps tendon",
+  "nerve": "Femoral nerve",
+  "action": "Extends knee"
+ },
+ "muscle_0101": {
+  "title": "Articularis genus muscle",
+  "url": "https://en.wikipedia.org/wiki/Articularis_genus_muscle",
+  "origin": "Femur",
+  "insertion": "Suprapatellar bursa",
+  "nerve": "Femoral nerve",
+  "action": "Pulling the suprapatellar bursa during extension of the knee"
+ },
+ "muscle_0102": {
+  "title": "Pectineus muscle",
+  "url": "https://en.wikipedia.org/wiki/Pectineus_muscle",
+  "origin": "Pectineal line of the pubic bone",
+  "insertion": "Pectineal line of the femur",
+  "nerve": "Femoral nerve, sometimes obturator nerve",
+  "action": "Thigh - flexion, adduction, external rotation"
+ },
+ "muscle_0103": {
+  "title": "Adductor longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Adductor_longus_muscle",
+  "origin": "Pubic body just below the pubic crest",
+  "insertion": "Middle third of linea aspera",
+  "nerve": "Anterior branch of obturator nerve",
+  "action": "Adduction of hip, flexion of hip joint"
+ },
+ "muscle_0104": {
+  "title": "Adductor brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Adductor_brevis_muscle",
+  "origin": "Anterior surface of the inferior ramus and body of the pubis",
+  "insertion": "The lesser trochanter and linea aspera of the femur",
+  "nerve": "Obturator nerve",
+  "action": "Adduction of hip"
+ },
+ "muscle_0105": {
+  "title": "Adductor magnus muscle",
+  "url": "https://en.wikipedia.org/wiki/Adductor_magnus_muscle",
+  "origin": "Pubis, tuberosity of the ischium",
+  "insertion": "Linea aspera and adductor tubercle of femur",
+  "nerve": "Posterior branch of obturator nerve (adductor) and sciatic nerve (hamstring)",
+  "action": "Adduction of hip (both portions) 、 flexion of hip (adductor portion) 、 extension of hip (hamstring portion)"
+ },
+ "muscle_0106": {
+  "title": "Gracilis muscle",
+  "url": "https://en.wikipedia.org/wiki/Gracilis_muscle",
+  "origin": "Ischiopubic ramus",
+  "insertion": "Tibia (pes anserinus)",
+  "nerve": "Anterior branch of obturator nerve",
+  "action": "Flexes, medially rotates, and adducts the hip"
+ },
+ "muscle_0107": {
+  "title": "External obturator muscle",
+  "url": "https://en.wikipedia.org/wiki/External_obturator_muscle",
+  "origin": "Obturator foramen and obturator membrane",
+  "insertion": "Trochanteric fossa of femur",
+  "nerve": "Posterior branch of obturator nerve (third and fourth lumbar nerves)",
+  "action": "Abduct thigh, laterally rotates thigh"
+ },
+ "muscle_0110": {
+  "title": "Semitendinosus muscle",
+  "url": "https://en.wikipedia.org/wiki/Semitendinosus_muscle",
+  "origin": "Lower quadrangular part of tuberosity of the ischium",
+  "insertion": "Pes anserinus (tibia)",
+  "nerve": "Sciatic (tibial, L5, S1, S2)",
+  "action": "Flexion of knee, extension of the hip joint"
+ },
+ "muscle_0111": {
+  "title": "Semimembranosus muscle",
+  "url": "https://en.wikipedia.org/wiki/Semimembranosus_muscle",
+  "origin": "Ischial tuberosity",
+  "insertion": "Medial condyle of tibia",
+  "nerve": "Tibial part of sciatic nerve 、(L5, S1 and S2)",
+  "action": "Extension of hip and flexion of knee"
+ },
+ "muscle_0112": {
+  "title": "Tibialis anterior muscle",
+  "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle",
+  "origin": "From the upper 1/2 or 2/3 of the lateral surface of the tibia and the adjacent interosseous membrane",
+  "insertion": "Medial cuneiform and the base of first metatarsal bone of the foot",
+  "nerve": "Deep fibular (peroneal) nerve (L5)",
+  "action": "Dorsiflexion and inversion of the foot"
+ },
+ "muscle_0113": {
+  "title": "Extensor hallucis longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle",
+  "origin": "Arises from the middle portion of the fibula on the anterior surface and the interosseous membrane",
+  "insertion": "Inserts on the dorsal side of the base of the distal phalanx of the big toe",
+  "nerve": "Deep fibular nerve, L5 (L4-S1)",
+  "action": "Extends (raises) the big toe and assists in dorsiflexion of the foot at the ankle. Also is a weak evertor/invertor"
+ },
+ "muscle_0114": {
+  "title": "Extensor digitorum longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle",
+  "origin": "Anterior lateral condyle of tibia, anterior shaft of fibula and superior of interosseous membrane",
+  "insertion": "Dorsal surface; middle and distal phalanges of lateral four digits",
+  "nerve": "Deep fibular nerve",
+  "action": "Extension of toes and dorsiflexion of ankle"
+ },
+ "muscle_0115": {
+  "title": "Fibularis tertius",
+  "url": "https://en.wikipedia.org/wiki/Fibularis_tertius",
+  "origin": "Distal anterior surface of the fibula also the interosseous membrane",
+  "insertion": "Dorsal surface of metatarsal 5",
+  "nerve": "Deep fibular nerve",
+  "action": "Dorsiflexion and eversion of the foot"
+ },
+ "muscle_0116": {
+  "title": "Fibularis longus",
+  "url": "https://en.wikipedia.org/wiki/Fibularis_longus",
+  "origin": "Proximal part of lateral surface of shaft of fibula{{Cite web",
+  "insertion": "First metatarsal, medial cuneiform",
+  "nerve": "Superficial fibular nerve",
+  "action": "Plantarflexion, eversion, support arches"
+ },
+ "muscle_0117": {
+  "title": "Fibularis brevis",
+  "url": "https://en.wikipedia.org/wiki/Fibularis_brevis",
+  "origin": "Lower two-thirds of lateral fibula",
+  "insertion": "Fifth metatarsal",
+  "nerve": "Superficial fibular nerve",
+  "action": "Plantarflexion, eversion"
+ },
+ "muscle_0120": {
+  "title": "Soleus muscle",
+  "url": "https://en.wikipedia.org/wiki/Soleus_muscle",
+  "origin": "Fibula, medial border of tibia (soleal line)",
+  "insertion": "Tendo calcaneus",
+  "nerve": "Tibial nerve, specifically, nerve roots L5–S2",
+  "action": "Plantar flexion"
+ },
+ "muscle_0121": {
+  "title": "Plantaris muscle",
+  "url": "https://en.wikipedia.org/wiki/Plantaris_muscle",
+  "origin": "Lateral supracondylar ridge of femur above lateral head of gastrocnemius",
+  "insertion": "Tendo calcaneus (medial side, deep to gastrocnemius tendon)",
+  "nerve": "Tibial nerve from anterior rami of S1-S2",
+  "action": "Plantar flexes foot and flexes knee"
+ },
+ "muscle_0122": {
+  "title": "Popliteus muscle",
+  "url": "https://en.wikipedia.org/wiki/Popliteus_muscle",
+  "origin": "Lateral femoral epicondyle",
+  "insertion": "Posterior surface of the tibia proximal to the soleus line",
+  "nerve": "Tibial nerve",
+  "action": "Medially rotates tibia on the femur if the femur is fixed (sitting down) or laterally rotates femur on the tibia if tibia is fixed (standing up), unlocks the knee to allow flexion (bending), helps to prevent the forward dislocation of the femur while crouching"
+ },
+ "muscle_0123": {
+  "title": "Tibialis posterior muscle",
+  "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle",
+  "origin": "Tibia and fibula",
+  "insertion": "Navicular and medial cuneiform bone",
+  "nerve": "Tibial nerve",
+  "action": "Inversion of the foot and plantar flexion of the foot at the ankle"
+ },
+ "muscle_0124": {
+  "title": "Flexor digitorum longus muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle",
+  "origin": "Posterior surface of the body of the tibia",
+  "insertion": "Plantar surface; base of the distal phalanges of the four lesser toes",
+  "nerve": "Tibial nerve",
+  "action": "Flexion of the four smaller digits"
+ },
+ "muscle_0125": {
+  "title": "Extensor digitorum brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle",
+  "origin": "Dorsal surface of calcaneus",
+  "insertion": "Proximal dorsal region of middle phalanges 2, 3 and 4",
+  "nerve": "Deep fibular nerve",
+  "action": "Extends digits 2 through 4"
+ },
+ "muscle_0126": {
+  "title": "Abductor hallucis muscle",
+  "url": "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle",
+  "origin": "Medial process of calcaneal tuberosity, Plantar aponeurosis, Flexor retinaculum",
+  "insertion": "Medial aspect of base of 1st phalanx of hallux",
+  "nerve": "Medial plantar nerve",
+  "action": "Abducts hallux"
+ },
+ "muscle_0127": {
+  "title": "Flexor digitorum brevis muscle",
+  "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle",
+  "origin": "Calcaneus",
+  "insertion": "Middle phalanges of toe 2-5",
+  "nerve": "Medial plantar nerve",
+  "action": "Flexion of the lateral four digits"
+ },
+ "muscle_0128": {
+  "title": "Quadratus plantae muscle",
+  "url": "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle",
+  "origin": "Calcaneus, long plantar ligament",
+  "insertion": "Tendons of flexor digitorum longus",
+  "nerve": "Lateral plantar nerve (S1, 2)",
+  "action": "Assists flexor digitorum longus in flexion of DIP joints"
+ },
+ "muscle_0129": {
+  "title": "Plantar interossei muscles",
+  "url": "https://en.wikipedia.org/wiki/Plantar_interossei_muscles",
+  "origin": "Metatarsals, long plantar ligament",
+  "insertion": "Medial side of proximal phalanges of 3rd to 5th toe",
+  "nerve": "Lateral plantar nerve",
+  "action": "Adduct toes"
+ },
+ "muscle_0130": {
+  "title": "Frontalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Frontalis_muscle",
+  "origin": "Galea aponeurotica (epicranial aponeurotis)",
+  "insertion": "Orbicularis oculi muscle",
+  "nerve": "Facial nerve、Temporal branch",
+  "action": "Raises eyebrows and wrinkles forehead"
+ },
+ "muscle_0131": {
+  "title": "Occipitalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Occipitalis_muscle",
+  "origin": "Superior nuchal line of the occipital bone and mastoid process of the temporal bone",
+  "insertion": "Galea aponeurosis",
+  "nerve": "Posterior auricular nerve (a branch of the facial nerve)",
+  "action": "Moves the scalp back"
+ },
+ "muscle_0132": {
+  "title": "Orbicularis oculi muscle",
+  "url": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle",
+  "origin": "Frontal bone; medial palpebral ligament; lacrimal bone",
+  "insertion": "Lateral palpebral raphe",
+  "nerve": "Temporal (orbital, palpebral) and zygomatic (lacrimal) branches of facial nerve",
+  "action": "Closes eyelids"
+ },
+ "muscle_0133": {
+  "title": "Nasalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Nasalis_muscle",
+  "origin": "Maxilla",
+  "insertion": "Nasal bone",
+  "nerve": "Buccal branch of the facial nerve",
+  "action": "Compresses bridge of nose, depresses tip of nose, elevates corners of nostrils"
+ },
+ "muscle_0134": {
+  "title": "Orbicularis oris muscle",
+  "url": "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle",
+  "origin": "Maxilla and mandible",
+  "insertion": "Skin around the lips",
+  "nerve": "Cranial nerve VII, buccal branch",
+  "action": "It is sometimes known as the kissing muscle because it is used to pucker the lips."
+ },
+ "muscle_0135": {
+  "title": "Levator labii superioris",
+  "url": "https://en.wikipedia.org/wiki/Levator_labii_superioris",
+  "origin": "Medial infra-orbital margin",
+  "insertion": "Skin and muscle of the upper lip (labii superioris)",
+  "nerve": "Buccal branch of the facial nerve (C.N. VII)",
+  "action": "Elevates the upper lip"
+ },
+ "muscle_0136": {
+  "title": "Zygomaticus major muscle",
+  "url": "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle",
+  "origin": "Anterior of zygomatic",
+  "insertion": "Modiolus of the mouth",
+  "nerve": "Zygomatic and buccal branches of the facial nerve",
+  "action": "Draws the angle of the mouth upward laterally"
+ },
+ "muscle_0137": {
+  "title": "Zygomaticus minor muscle",
+  "url": "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle",
+  "origin": "Zygomatic bone",
+  "insertion": "Skin of the upper lip",
+  "nerve": "Buccal branch",
+  "action": "Elevates upper lip"
+ },
+ "muscle_0138": {
+  "title": "Risorius",
+  "url": "https://en.wikipedia.org/wiki/Risorius",
+  "origin": "Parotid fascia",
+  "insertion": "Modiolus",
+  "nerve": "Buccal branch of the facial nerve",
+  "action": "Draws back angle of mouth"
+ },
+ "muscle_0139": {
+  "title": "Depressor anguli oris muscle",
+  "url": "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle",
+  "origin": "Tubercle of mandible",
+  "insertion": "Modiolus of mouth",
+  "nerve": "Marginal mandibular branch of the facial nerve",
+  "action": "Depresses angle of mouth"
+ },
+ "muscle_0140": {
+  "title": "Bucinator muscle",
+  "url": "https://en.wikipedia.org/wiki/Bucinator_muscle",
+  "origin": "From the alveolar processes of maxilla and mandible, buccinator crest and pterygomandibular raphe",
+  "insertion": "In the fibers of the orbicularis oris",
+  "nerve": "Buccal branch of the facial nerve (VII cranial nerve)",
+  "action": "The buccinator compresses the cheeks against the teeth and is used in acts such as blowing. It is an assistant muscle of mastication (chewing) and in neonates it is used to suckle."
+ },
+ "muscle_0141": {
+  "title": "Masseter muscle",
+  "url": "https://en.wikipedia.org/wiki/Masseter_muscle",
+  "origin": "Zygomatic arch and maxillary process of zygomatic bone",
+  "insertion": "Angle surface of ramus of mandible, coronoid process",
+  "nerve": "Mandibular nerve (V3)",
+  "action": "Elevation (as in closing of the mouth) and protrusion of mandible"
+ },
+ "muscle_0142": {
+  "title": "Temporalis muscle",
+  "url": "https://en.wikipedia.org/wiki/Temporalis_muscle",
+  "origin": "Temporal lines on the parietal bone of the skull and the superior temporal surface of the sphenoid bone",
+  "insertion": "Coronoid process of the mandible and retromolar fossa",
+  "nerve": "Deep temporal nerves, branches of the anterior division of the mandibular nerve (V3)",
+  "action": "Elevation and retraction of mandible"
+ },
+ "muscle_0143": {
+  "title": "Lateral pterygoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle",
+  "origin": "Superior head: infratemporal surface of sphenoid bone. Inferior head: lateral pterygoid plate",
+  "insertion": "Superior head: anterior side of the mandibular condyle. Inferior head: pterygoid fovea",
+  "nerve": "Lateral pterygoid nerve from mandibular nerve",
+  "action": "Depresses and protrudes mandible, side to side movement of mandible"
+ },
+ "muscle_0144": {
+  "title": "Medial pterygoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle",
+  "origin": "Deep head: medial side of lateral pterygoid plate behind the upper teeth、Superficial head: pyramidal process of palatine bone and maxillary tuberosity",
+  "insertion": "Medial angle of the mandible",
+  "nerve": "Mandibular nerve via nerve to medial pterygoid",
+  "action": "Elevates mandible, closes jaw, helps lateral pterygoids in moving the jaw from side to side"
+ },
+ "muscle_0145": {
+  "title": "Platysma muscle",
+  "url": "https://en.wikipedia.org/wiki/Platysma_muscle",
+  "origin": "Subcutaneous tissue of infraclavicular and supraclavicular regions",
+  "insertion": "Base of mandible; skin of cheek and lower lip; angle of mouth; orbicularis oris",
+  "nerve": "Cervical branch of the facial nerve",
+  "action": "Draws the corners of the mouth inferiorly and widens it (as in expressions of sadness and fright). Also draws the skin of the neck superiorly when teeth are clenched"
+ },
+ "muscle_0146": {
+  "title": "Sternocleidomastoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle",
+  "origin": "Manubrium and medial portion of the clavicle",
+  "insertion": "Mastoid process of the temporal bone, superior nuchal line",
+  "nerve": "Motor: spinal accessory nerve、sensory: cervical plexus、 Proprioceptive: ventral primary rami of C2 and C3",
+  "action": "Unilaterally: contralateral cervical rotation, ipsilateral cervical flexion Bilaterally: cervical flexion, elevation of sternum and assists in forced inhalation."
+ },
+ "muscle_0147": {
+  "title": "Digastric muscle",
+  "url": "https://en.wikipedia.org/wiki/Digastric_muscle",
+  "origin": "Anterior belly - digastric fossa (mandible); posterior belly - mastoid notch of temporal bone",
+  "insertion": "Intermediate tendon (hyoid bone)",
+  "nerve": "Anterior belly - mandibular division (V3) of the trigeminal (CN V) via the mylohyoid nerve; posterior belly - facial nerve (CN VII)",
+  "action": "Opens the jaw when the masseter and the temporalis are relaxed."
+ },
+ "muscle_0148": {
+  "title": "Mylohyoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Mylohyoid_muscle",
+  "origin": "Mylohyoid line (mandible)",
+  "insertion": "Body of hyoid bone and median ridge",
+  "nerve": "Mylohyoid nerve, from inferior alveolar branch of mandibular nerve",
+  "action": "Raises oral cavity floor, elevates hyoid, elevates tongue, depresses mandible"
+ },
+ "muscle_0149": {
+  "title": "Stylohyoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Stylohyoid_muscle",
+  "origin": "Styloid process (temporal)",
+  "insertion": "Greater cornu of hyoid bone",
+  "nerve": "Facial nerve (CN VII)",
+  "action": "Elevate the hyoid during swallowing"
+ },
+ "muscle_0150": {
+  "title": "Sternohyoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Sternohyoid_muscle",
+  "origin": "Manubrium of sternum",
+  "insertion": "Hyoid bone",
+  "nerve": "C1-C3 by a branch of ansa cervicalis",
+  "action": "Depresses hyoid"
+ },
+ "muscle_0151": {
+  "title": "Omohyoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Omohyoid_muscle",
+  "origin": "Upper border of the scapula (inferior belly), intermediate tendon (superior belly)",
+  "insertion": "Intermediate tendon (inferior belly), hyoid bone (superior belly)",
+  "nerve": "Ansa cervicalis (C1-C3)",
+  "action": "Depresses the larynx and hyoid bone. Also carries hyoid bone backward and to the side."
+ },
+ "muscle_0152": {
+  "title": "Sternothyroid muscle",
+  "url": "https://en.wikipedia.org/wiki/Sternothyroid_muscle",
+  "origin": "Manubrium",
+  "insertion": "Thyroid cartilage",
+  "nerve": "Ansa cervicalis",
+  "action": "Depresses thyroid cartilage"
+ },
+ "muscle_0153": {
+  "title": "Thyrohyoid muscle",
+  "url": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle",
+  "origin": "Thyroid cartilage of the larynx",
+  "insertion": "Hyoid bone",
+  "nerve": "First cervical nerve (C1) via hypoglossal nerve",
+  "action": "Elevates thyroid and depresses the hyoid bone"
+ },
+ "muscle_0154": {
+  "title": "Scalene muscles",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+  "origin": "Cervical vertebrae (CII-CVII)",
+  "insertion": "First and second ribs",
+  "nerve": "Cervical nerves (C3-C8)",
+  "action": "Elevation of first and second ribs"
+ },
+ "muscle_0155": {
+  "title": "Scalene muscles",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+  "origin": "Cervical vertebrae (CII-CVII)",
+  "insertion": "First and second ribs",
+  "nerve": "Cervical nerves (C3-C8)",
+  "action": "Elevation of first and second ribs"
+ },
+ "muscle_0156": {
+  "title": "Scalene muscles",
+  "url": "https://en.wikipedia.org/wiki/Scalene_muscles",
+  "origin": "Cervical vertebrae (CII-CVII)",
+  "insertion": "First and second ribs",
+  "nerve": "Cervical nerves (C3-C8)",
+  "action": "Elevation of first and second ribs"
+ },
+ "muscle_0157": {
+  "title": "Longus colli muscle",
+  "url": "https://en.wikipedia.org/wiki/Longus_colli_muscle",
+  "origin": "Transverse processes of C5 to T3",
+  "insertion": "Anterior arch of the atlas",
+  "nerve": "C2&ndash;C6",
+  "action": "Flexes the neck and head"
+ },
+ "muscle_0158": {
+  "title": "Longus capitis muscle",
+  "url": "https://en.wikipedia.org/wiki/Longus_capitis_muscle",
+  "origin": "Anterior tubercles of the transverse processes of the third, fourth, fifth, and sixth cervical vertebræ",
+  "insertion": "Basilar part of the occipital bone",
+  "nerve": "C1-C3",
+  "action": "Flexion of neck at atlanto-occipital joint"
+ },
+ "muscle_0159": {
+  "title": "Rectus capitis anterior muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle",
+  "origin": "Atlas (C1)",
+  "insertion": "Basilar part of the occipital bone",
+  "nerve": "Ventral primary rami of spinal nerves C1-2",
+  "action": "Flexion of neck at atlanto-occipital joint"
+ },
+ "muscle_0160": {
+  "title": "Rectus capitis lateralis muscle",
+  "url": "https://en.wikipedia.org/wiki/Rectus_capitis_lateralis_muscle",
+  "origin": "Upper surface of the transverse process of the atlas",
+  "insertion": "Under surface of the jugular process of the occipital bone",
+  "nerve": "C1, C2",
+  "action": "Lateral flexion, stabilise atlanto-occipital joint"
+ }
+}

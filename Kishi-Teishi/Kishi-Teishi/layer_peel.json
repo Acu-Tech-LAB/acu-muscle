@@ -1,0 +1,186 @@
+{
+ "version": 1,
+ "note": "層めくり。部位ごとの筋の層(浅層→深層)。層の順は人が書いた順で、監修前は draft(リリース版には出さない)。tools/build_learn_content.py で生成",
+ "regions": [
+  {
+   "id": "shoulder_back",
+   "title": "肩・肩甲骨(後面)",
+   "region": "上肢",
+   "view": "back",
+   "layers": [
+    [
+     "muscle_0026",
+     "muscle_0047"
+    ],
+    [
+     "muscle_0028",
+     "muscle_0030",
+     "muscle_0029",
+     "muscle_0044",
+     "muscle_0045",
+     "muscle_0046",
+     "muscle_0049"
+    ],
+    [
+     "muscle_0031"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "forearm_flexors",
+   "title": "前腕の屈筋(前面)",
+   "region": "上肢",
+   "view": "front",
+   "layers": [
+    [
+     "muscle_0055",
+     "muscle_0056",
+     "muscle_0057",
+     "muscle_0059"
+    ],
+    [
+     "muscle_0058"
+    ],
+    [
+     "muscle_0060",
+     "muscle_0061",
+     "muscle_0062"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "gluteal",
+   "title": "殿部(後面)",
+   "region": "下肢",
+   "view": "back",
+   "layers": [
+    [
+     "muscle_0087"
+    ],
+    [
+     "muscle_0088",
+     "muscle_0091",
+     "muscle_0093",
+     "muscle_0092",
+     "muscle_0094",
+     "muscle_0095"
+    ],
+    [
+     "muscle_0089"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "calf",
+   "title": "下腿(後面)",
+   "region": "下肢",
+   "view": "back",
+   "layers": [
+    [
+     "muscle_0118",
+     "muscle_0119"
+    ],
+    [
+     "muscle_0120",
+     "muscle_0121"
+    ],
+    [
+     "muscle_0122",
+     "muscle_0123",
+     "muscle_0124"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "abdomen",
+   "title": "腹壁(側面)",
+   "region": "体幹",
+   "view": "side",
+   "layers": [
+    [
+     "muscle_0014"
+    ],
+    [
+     "muscle_0015"
+    ],
+    [
+     "muscle_0016"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "back",
+   "title": "背部(後面)",
+   "region": "体幹",
+   "view": "back",
+   "layers": [
+    [
+     "muscle_0026",
+     "muscle_0027"
+    ],
+    [
+     "muscle_0028",
+     "muscle_0029",
+     "muscle_0030",
+     "muscle_0031",
+     "muscle_0032"
+    ],
+    [
+     "muscle_0034",
+     "muscle_0035",
+     "muscle_0036"
+    ],
+    [
+     "muscle_0038"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "adductors",
+   "title": "大腿の内側(前面)",
+   "region": "下肢",
+   "view": "front",
+   "layers": [
+    [
+     "muscle_0102",
+     "muscle_0103",
+     "muscle_0106"
+    ],
+    [
+     "muscle_0104"
+    ],
+    [
+     "muscle_0105"
+    ]
+   ],
+   "review_status": "draft"
+  },
+  {
+   "id": "neck_front",
+   "title": "頸部(前面)",
+   "region": "頭頸部",
+   "view": "front",
+   "layers": [
+    [
+     "muscle_0145"
+    ],
+    [
+     "muscle_0146",
+     "muscle_0150",
+     "muscle_0151"
+    ],
+    [
+     "muscle_0152",
+     "muscle_0153"
+    ]
+   ],
+   "review_status": "draft"
+  }
+ ]
+}

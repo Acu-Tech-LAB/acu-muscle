@@ -1,0 +1,2193 @@
+{
+ "schema_version": "1.0.0",
+ "nerves": [
+  {
+   "id": "femoral",
+   "name_ja": "大腿神経",
+   "name_en": "femoral nerve",
+   "segments": "L2〜L4",
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [
+    "saphenous"
+   ],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Femoral nerve",
+     "url": "https://en.wikipedia.org/wiki/Femoral_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 大腿神経",
+     "url": "https://ja.wikipedia.org/wiki/大腿神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "obturator",
+   "name_ja": "閉鎖神経",
+   "name_en": "obturator nerve",
+   "segments": "L2〜L4",
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Obturator nerve",
+     "url": "https://en.wikipedia.org/wiki/Obturator_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 閉鎖神経",
+     "url": "https://ja.wikipedia.org/wiki/閉鎖神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "superior_gluteal",
+   "name_ja": "上殿神経",
+   "name_en": "superior gluteal nerve",
+   "segments": "L4〜S1",
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Superior gluteal nerve",
+     "url": "https://en.wikipedia.org/wiki/Superior_gluteal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 上殿神経",
+     "url": "https://ja.wikipedia.org/wiki/上殿神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "inferior_gluteal",
+   "name_ja": "下殿神経",
+   "name_en": "inferior gluteal nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "sciatic",
+   "name_ja": "坐骨神経",
+   "name_en": "sciatic nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [
+    "tibial",
+    "common_fibular"
+   ],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Sciatic nerve",
+     "url": "https://en.wikipedia.org/wiki/Sciatic_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 坐骨神経",
+     "url": "https://ja.wikipedia.org/wiki/坐骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "tibial",
+   "name_ja": "脛骨神経",
+   "name_en": "tibial nerve",
+   "segments": "L4〜S3",
+   "origin": "",
+   "parent": "sciatic",
+   "branches": [
+    "medial_plantar",
+    "lateral_plantar",
+    "medial_sural_cutaneous",
+    "sural"
+   ],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Tibial nerve",
+     "url": "https://en.wikipedia.org/wiki/Tibial_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 脛骨神経",
+     "url": "https://ja.wikipedia.org/wiki/脛骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "common_fibular",
+   "name_ja": "総腓骨神経",
+   "name_en": "common fibular nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "sciatic",
+   "branches": [
+    "deep_fibular",
+    "superficial_fibular"
+   ],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Common fibular nerve",
+     "url": "https://en.wikipedia.org/wiki/Common_fibular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 総腓骨神経",
+     "url": "https://ja.wikipedia.org/wiki/総腓骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "deep_fibular",
+   "name_ja": "深腓骨神経",
+   "name_en": "deep fibular nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "common_fibular",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Deep fibular nerve",
+     "url": "https://en.wikipedia.org/wiki/Deep_fibular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 深腓骨神経",
+     "url": "https://ja.wikipedia.org/wiki/深腓骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "superficial_fibular",
+   "name_ja": "浅腓骨神経",
+   "name_en": "superficial fibular nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "common_fibular",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Superficial fibular nerve",
+     "url": "https://en.wikipedia.org/wiki/Superficial_fibular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 浅腓骨神経",
+     "url": "https://ja.wikipedia.org/wiki/浅腓骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "medial_plantar",
+   "name_ja": "内側足底神経",
+   "name_en": "medial plantar nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "tibial",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Medial plantar nerve",
+     "url": "https://en.wikipedia.org/wiki/Medial_plantar_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lateral_plantar",
+   "name_ja": "外側足底神経",
+   "name_en": "lateral plantar nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "tibial",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lateral plantar nerve",
+     "url": "https://en.wikipedia.org/wiki/Lateral_plantar_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lumbar_plexus",
+   "name_ja": "腰神経叢",
+   "name_en": "lumbar plexus",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "femoral",
+    "obturator",
+    "iliohypogastric",
+    "ilioinguinal",
+    "genitofemoral",
+    "lateral_femoral_cutaneous"
+   ],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lumbar plexus",
+     "url": "https://en.wikipedia.org/wiki/Lumbar_plexus"
+    },
+    {
+     "label": "Wikipedia (ja): 腰神経叢",
+     "url": "https://ja.wikipedia.org/wiki/腰神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "sacral_plexus",
+   "name_ja": "仙骨神経叢",
+   "name_en": "sacral plexus",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "superior_gluteal",
+    "inferior_gluteal",
+    "sciatic",
+    "pudendal",
+    "posterior_femoral_cutaneous",
+    "nerve_to_piriformis",
+    "nerve_to_quadratus_femoris"
+   ],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Sacral plexus",
+     "url": "https://en.wikipedia.org/wiki/Sacral_plexus"
+    },
+    {
+     "label": "Wikipedia (ja): 仙骨神経叢",
+     "url": "https://ja.wikipedia.org/wiki/仙骨神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "pudendal",
+   "name_ja": "陰部神経",
+   "name_en": "pudendal nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Pudendal nerve",
+     "url": "https://en.wikipedia.org/wiki/Pudendal_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "iliohypogastric",
+   "name_ja": "腸骨下腹神経",
+   "name_en": "iliohypogastric nerve",
+   "segments": "L1",
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Iliohypogastric nerve",
+     "url": "https://en.wikipedia.org/wiki/Iliohypogastric_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ilioinguinal",
+   "name_ja": "腸骨鼠径神経",
+   "name_en": "ilioinguinal nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "subcostal",
+   "name_ja": "肋下神経",
+   "name_en": "subcostal nerve",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "dorsal_rami",
+   "name_ja": "脊髄神経後枝",
+   "name_en": "dorsal rami of spinal nerves",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "phrenic",
+   "name_ja": "横隔神経",
+   "name_en": "phrenic nerve",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "cervical_ventral_rami",
+   "name_ja": "頚神経前枝",
+   "name_en": "ventral rami of cervical nerves",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ansa_cervicalis",
+   "name_ja": "頚神経ワナ",
+   "name_en": "ansa cervicalis",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "suboccipital",
+   "name_ja": "後頭下神経",
+   "name_en": "suboccipital nerve",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "accessory",
+   "name_ja": "副神経",
+   "name_en": "accessory nerve",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Accessory nerve",
+     "url": "https://en.wikipedia.org/wiki/Accessory_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 副神経",
+     "url": "https://ja.wikipedia.org/wiki/副神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "facial",
+   "name_ja": "顔面神経",
+   "name_en": "facial nerve",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "chorda_tympani"
+   ],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Facial nerve",
+     "url": "https://en.wikipedia.org/wiki/Facial_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 顔面神経",
+     "url": "https://ja.wikipedia.org/wiki/顔面神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "mandibular",
+   "name_ja": "下顎神経(三叉神経第3枝)",
+   "name_en": "mandibular nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "trigeminal",
+   "branches": [
+    "buccal",
+    "lingual",
+    "inferior_alveolar"
+   ],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Mandibular nerve",
+     "url": "https://en.wikipedia.org/wiki/Mandibular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 下顎神経",
+     "url": "https://ja.wikipedia.org/wiki/下顎神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "brachial_plexus_branch_unspecified",
+   "name_ja": "腕神経叢の小枝",
+   "name_en": "small branches of brachial plexus",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "筋の記載から名称を起こしたのみ。髄節・起始・走行は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "olfactory",
+   "name_ja": "嗅神経",
+   "name_en": "olfactory nerve (I)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Olfactory nerve",
+     "url": "https://en.wikipedia.org/wiki/Olfactory_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 嗅神経",
+     "url": "https://ja.wikipedia.org/wiki/嗅神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "optic",
+   "name_ja": "視神経",
+   "name_en": "optic nerve (II)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Optic nerve",
+     "url": "https://en.wikipedia.org/wiki/Optic_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 視神経",
+     "url": "https://ja.wikipedia.org/wiki/視神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "oculomotor",
+   "name_ja": "動眼神経",
+   "name_en": "oculomotor nerve (III)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Oculomotor nerve",
+     "url": "https://en.wikipedia.org/wiki/Oculomotor_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 動眼神経",
+     "url": "https://ja.wikipedia.org/wiki/動眼神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "trochlear",
+   "name_ja": "滑車神経",
+   "name_en": "trochlear nerve (IV)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Trochlear nerve",
+     "url": "https://en.wikipedia.org/wiki/Trochlear_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 滑車神経",
+     "url": "https://ja.wikipedia.org/wiki/滑車神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "trigeminal",
+   "name_ja": "三叉神経",
+   "name_en": "trigeminal nerve (V)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "mandibular",
+    "ophthalmic",
+    "maxillary"
+   ],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Trigeminal nerve",
+     "url": "https://en.wikipedia.org/wiki/Trigeminal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 三叉神経",
+     "url": "https://ja.wikipedia.org/wiki/三叉神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ophthalmic",
+   "name_ja": "眼神経(三叉神経第1枝)",
+   "name_en": "ophthalmic nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "trigeminal",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Ophthalmic nerve",
+     "url": "https://en.wikipedia.org/wiki/Ophthalmic_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 眼神経",
+     "url": "https://ja.wikipedia.org/wiki/眼神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "maxillary",
+   "name_ja": "上顎神経(三叉神経第2枝)",
+   "name_en": "maxillary nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "trigeminal",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Maxillary nerve",
+     "url": "https://en.wikipedia.org/wiki/Maxillary_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 上顎神経",
+     "url": "https://ja.wikipedia.org/wiki/上顎神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "buccal",
+   "name_ja": "頬神経",
+   "name_en": "buccal nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "mandibular",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Buccal nerve",
+     "url": "https://en.wikipedia.org/wiki/Buccal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 頬神経",
+     "url": "https://ja.wikipedia.org/wiki/頬神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lingual",
+   "name_ja": "舌神経",
+   "name_en": "lingual nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "mandibular",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lingual nerve",
+     "url": "https://en.wikipedia.org/wiki/Lingual_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 舌神経",
+     "url": "https://ja.wikipedia.org/wiki/舌神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "inferior_alveolar",
+   "name_ja": "下歯槽神経",
+   "name_en": "inferior alveolar nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "mandibular",
+   "branches": [
+    "mental",
+    "mylohyoid_nerve"
+   ],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Inferior alveolar nerve",
+     "url": "https://en.wikipedia.org/wiki/Inferior_alveolar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 下歯槽神経",
+     "url": "https://ja.wikipedia.org/wiki/下歯槽神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "mental",
+   "name_ja": "オトガイ神経",
+   "name_en": "mental nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "inferior_alveolar",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Mental nerve",
+     "url": "https://en.wikipedia.org/wiki/Mental_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): オトガイ神経",
+     "url": "https://ja.wikipedia.org/wiki/オトガイ神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "mylohyoid_nerve",
+   "name_ja": "顎舌骨筋神経",
+   "name_en": "nerve to mylohyoid",
+   "segments": null,
+   "origin": "",
+   "parent": "inferior_alveolar",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Mylohyoid nerve",
+     "url": "https://en.wikipedia.org/wiki/Mylohyoid_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 顎舌骨筋神経",
+     "url": "https://ja.wikipedia.org/wiki/顎舌骨筋神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "abducens",
+   "name_ja": "外転神経",
+   "name_en": "abducens nerve (VI)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Abducens nerve",
+     "url": "https://en.wikipedia.org/wiki/Abducens_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 外転神経",
+     "url": "https://ja.wikipedia.org/wiki/外転神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "chorda_tympani",
+   "name_ja": "鼓索神経",
+   "name_en": "chorda tympani",
+   "segments": null,
+   "origin": "",
+   "parent": "facial",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Chorda tympani",
+     "url": "https://en.wikipedia.org/wiki/Chorda_tympani"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "vestibulocochlear",
+   "name_ja": "内耳神経",
+   "name_en": "vestibulocochlear nerve (VIII)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "vestibular",
+    "cochlear"
+   ],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Vestibulocochlear nerve",
+     "url": "https://en.wikipedia.org/wiki/Vestibulocochlear_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 内耳神経",
+     "url": "https://ja.wikipedia.org/wiki/内耳神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "vestibular",
+   "name_ja": "前庭神経",
+   "name_en": "vestibular nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "vestibulocochlear",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Vestibular nerve",
+     "url": "https://en.wikipedia.org/wiki/Vestibular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 内耳神経",
+     "url": "https://ja.wikipedia.org/wiki/内耳神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "cochlear",
+   "name_ja": "蝸牛神経",
+   "name_en": "cochlear nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "vestibulocochlear",
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Cochlear nerve",
+     "url": "https://en.wikipedia.org/wiki/Cochlear_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 内耳神経",
+     "url": "https://ja.wikipedia.org/wiki/内耳神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "glossopharyngeal",
+   "name_ja": "舌咽神経",
+   "name_en": "glossopharyngeal nerve (IX)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Glossopharyngeal nerve",
+     "url": "https://en.wikipedia.org/wiki/Glossopharyngeal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 舌咽神経",
+     "url": "https://ja.wikipedia.org/wiki/舌咽神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "vagus",
+   "name_ja": "迷走神経",
+   "name_en": "vagus nerve (X)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Vagus nerve",
+     "url": "https://en.wikipedia.org/wiki/Vagus_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 迷走神経",
+     "url": "https://ja.wikipedia.org/wiki/迷走神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "hypoglossal",
+   "name_ja": "舌下神経",
+   "name_en": "hypoglossal nerve (XII)",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "頭頸部",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Hypoglossal nerve",
+     "url": "https://en.wikipedia.org/wiki/Hypoglossal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 舌下神経",
+     "url": "https://ja.wikipedia.org/wiki/舌下神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "spinal_nerve_roots",
+   "name_ja": "脊髄神経根(前根・後根)",
+   "name_en": "roots of spinal nerves",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Dorsal root of spinal nerve",
+     "url": "https://en.wikipedia.org/wiki/Dorsal_root_of_spinal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 脊髄神経",
+     "url": "https://ja.wikipedia.org/wiki/脊髄神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "cauda_equina",
+   "name_ja": "馬尾",
+   "name_en": "cauda equina",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Cauda equina",
+     "url": "https://en.wikipedia.org/wiki/Cauda_equina"
+    },
+    {
+     "label": "Wikipedia (ja): 馬尾",
+     "url": "https://ja.wikipedia.org/wiki/馬尾"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "sympathetic_trunk",
+   "name_ja": "交感神経幹",
+   "name_en": "sympathetic trunk",
+   "segments": null,
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Sympathetic trunk",
+     "url": "https://en.wikipedia.org/wiki/Sympathetic_trunk"
+    },
+    {
+     "label": "Wikipedia (ja): 交感神経幹",
+     "url": "https://ja.wikipedia.org/wiki/交感神経幹"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "genitofemoral",
+   "name_ja": "陰部大腿神経",
+   "name_en": "genitofemoral nerve",
+   "segments": "L1〜L2",
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Genitofemoral nerve",
+     "url": "https://en.wikipedia.org/wiki/Genitofemoral_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lateral_femoral_cutaneous",
+   "name_ja": "外側大腿皮神経",
+   "name_en": "lateral femoral cutaneous nerve",
+   "segments": "L2〜L3",
+   "origin": "",
+   "parent": "lumbar_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lateral cutaneous nerve of thigh",
+     "url": "https://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_thigh"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "saphenous",
+   "name_ja": "伏在神経",
+   "name_en": "saphenous nerve",
+   "segments": "L3〜L4",
+   "origin": "",
+   "parent": "femoral",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Saphenous nerve",
+     "url": "https://en.wikipedia.org/wiki/Saphenous_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "posterior_femoral_cutaneous",
+   "name_ja": "後大腿皮神経",
+   "name_en": "posterior femoral cutaneous nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Posterior cutaneous nerve of thigh",
+     "url": "https://en.wikipedia.org/wiki/Posterior_cutaneous_nerve_of_thigh"
+    },
+    {
+     "label": "Wikipedia (ja): 後大腿皮神経",
+     "url": "https://ja.wikipedia.org/wiki/後大腿皮神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "nerve_to_piriformis",
+   "name_ja": "梨状筋神経",
+   "name_en": "nerve to piriformis",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "Z-Anatomy の3Dモデルの名称から追加。髄節・起始・走行・支配は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "nerve_to_quadratus_femoris",
+   "name_ja": "大腿方形筋神経",
+   "name_en": "nerve to quadratus femoris",
+   "segments": null,
+   "origin": "",
+   "parent": "sacral_plexus",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "Z-Anatomy の3Dモデルの名称から追加。髄節・起始・走行・支配は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "medial_sural_cutaneous",
+   "name_ja": "内側腓腹皮神経",
+   "name_en": "medial sural cutaneous nerve",
+   "segments": "L4〜S3",
+   "origin": "",
+   "parent": "tibial",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Medial sural cutaneous nerve",
+     "url": "https://en.wikipedia.org/wiki/Medial_sural_cutaneous_nerve"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "sural",
+   "name_ja": "腓腹神経",
+   "name_en": "sural nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "tibial",
+   "branches": [],
+   "group": "下肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "Z-Anatomy の3Dモデルの名称から追加。髄節・起始・走行・支配は資料未確認。教科書で確認"
+   ],
+   "source_refs": [],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "brachial_plexus",
+   "name_ja": "腕神経叢",
+   "name_en": "brachial plexus",
+   "segments": "C5〜Th1",
+   "origin": "",
+   "parent": null,
+   "branches": [
+    "dorsal_scapular",
+    "long_thoracic",
+    "suprascapular",
+    "lateral_pectoral",
+    "medial_pectoral",
+    "upper_subscapular",
+    "lower_subscapular",
+    "thoracodorsal",
+    "medial_brachial_cutaneous",
+    "medial_antebrachial_cutaneous",
+    "musculocutaneous",
+    "axillary",
+    "radial",
+    "median",
+    "ulnar"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Brachial plexus",
+     "url": "https://en.wikipedia.org/wiki/Brachial_plexus"
+    },
+    {
+     "label": "Wikipedia (ja): 腕神経叢",
+     "url": "https://ja.wikipedia.org/wiki/腕神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "dorsal_scapular",
+   "name_ja": "肩甲背神経",
+   "name_en": "dorsal scapular nerve",
+   "segments": "C5",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Dorsal scapular nerve",
+     "url": "https://en.wikipedia.org/wiki/Dorsal_scapular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 肩甲背神経",
+     "url": "https://ja.wikipedia.org/wiki/肩甲背神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "long_thoracic",
+   "name_ja": "長胸神経",
+   "name_en": "long thoracic nerve",
+   "segments": "C5〜C7",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Long thoracic nerve",
+     "url": "https://en.wikipedia.org/wiki/Long_thoracic_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 長胸神経",
+     "url": "https://ja.wikipedia.org/wiki/長胸神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "suprascapular",
+   "name_ja": "肩甲上神経",
+   "name_en": "suprascapular nerve",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Suprascapular nerve",
+     "url": "https://en.wikipedia.org/wiki/Suprascapular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 腕神経叢",
+     "url": "https://ja.wikipedia.org/wiki/腕神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lateral_pectoral",
+   "name_ja": "外側胸筋神経",
+   "name_en": "lateral pectoral nerve",
+   "segments": "C5〜C7",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lateral pectoral nerve",
+     "url": "https://en.wikipedia.org/wiki/Lateral_pectoral_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 外側胸筋神経",
+     "url": "https://ja.wikipedia.org/wiki/外側胸筋神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "medial_pectoral",
+   "name_ja": "内側胸筋神経",
+   "name_en": "medial pectoral nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Medial pectoral nerve",
+     "url": "https://en.wikipedia.org/wiki/Medial_pectoral_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 内側胸筋神経",
+     "url": "https://ja.wikipedia.org/wiki/内側胸筋神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "upper_subscapular",
+   "name_ja": "上肩甲下神経",
+   "name_en": "upper subscapular nerve",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Upper subscapular nerve",
+     "url": "https://en.wikipedia.org/wiki/Upper_subscapular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 肩甲下神経",
+     "url": "https://ja.wikipedia.org/wiki/肩甲下神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lower_subscapular",
+   "name_ja": "下肩甲下神経",
+   "name_en": "lower subscapular nerve",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lower subscapular nerve",
+     "url": "https://en.wikipedia.org/wiki/Lower_subscapular_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 肩甲下神経",
+     "url": "https://ja.wikipedia.org/wiki/肩甲下神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "thoracodorsal",
+   "name_ja": "胸背神経",
+   "name_en": "thoracodorsal nerve",
+   "segments": "C6〜C8",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Thoracodorsal nerve",
+     "url": "https://en.wikipedia.org/wiki/Thoracodorsal_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 胸背神経",
+     "url": "https://ja.wikipedia.org/wiki/胸背神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "medial_brachial_cutaneous",
+   "name_ja": "内側上腕皮神経",
+   "name_en": "medial brachial cutaneous nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Medial cutaneous nerve of arm",
+     "url": "https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_arm"
+    },
+    {
+     "label": "Wikipedia (ja): 腕神経叢",
+     "url": "https://ja.wikipedia.org/wiki/腕神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "medial_antebrachial_cutaneous",
+   "name_ja": "内側前腕皮神経",
+   "name_en": "medial antebrachial cutaneous nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Medial cutaneous nerve of forearm",
+     "url": "https://en.wikipedia.org/wiki/Medial_cutaneous_nerve_of_forearm"
+    },
+    {
+     "label": "Wikipedia (ja): 腕神経叢",
+     "url": "https://ja.wikipedia.org/wiki/腕神経叢"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "musculocutaneous",
+   "name_ja": "筋皮神経",
+   "name_en": "musculocutaneous nerve",
+   "segments": "C5〜C7",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [
+    "lateral_antebrachial_cutaneous"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Musculocutaneous nerve",
+     "url": "https://en.wikipedia.org/wiki/Musculocutaneous_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 筋皮神経",
+     "url": "https://ja.wikipedia.org/wiki/筋皮神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "lateral_antebrachial_cutaneous",
+   "name_ja": "外側前腕皮神経",
+   "name_en": "lateral antebrachial cutaneous nerve",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "musculocutaneous",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Lateral cutaneous nerve of forearm",
+     "url": "https://en.wikipedia.org/wiki/Lateral_cutaneous_nerve_of_forearm"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "axillary",
+   "name_ja": "腋窩神経",
+   "name_en": "axillary nerve",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [
+    "superior_lateral_brachial_cutaneous"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Axillary nerve",
+     "url": "https://en.wikipedia.org/wiki/Axillary_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 腋窩神経",
+     "url": "https://ja.wikipedia.org/wiki/腋窩神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "superior_lateral_brachial_cutaneous",
+   "name_ja": "上外側上腕皮神経",
+   "name_en": "superior lateral cutaneous nerve of arm",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "axillary",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Superior lateral cutaneous nerve of arm",
+     "url": "https://en.wikipedia.org/wiki/Superior_lateral_cutaneous_nerve_of_arm"
+    },
+    {
+     "label": "Wikipedia (ja): 腋窩神経",
+     "url": "https://ja.wikipedia.org/wiki/腋窩神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "radial",
+   "name_ja": "橈骨神経",
+   "name_en": "radial nerve",
+   "segments": "C5〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [
+    "inferior_lateral_brachial_cutaneous",
+    "posterior_antebrachial_cutaneous",
+    "radial_superficial_branch",
+    "posterior_interosseous"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Radial nerve",
+     "url": "https://en.wikipedia.org/wiki/Radial_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 橈骨神経",
+     "url": "https://ja.wikipedia.org/wiki/橈骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "inferior_lateral_brachial_cutaneous",
+   "name_ja": "下外側上腕皮神経",
+   "name_en": "inferior lateral cutaneous nerve of arm",
+   "segments": "C5〜C6",
+   "origin": "",
+   "parent": "radial",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Inferior lateral cutaneous nerve of arm",
+     "url": "https://en.wikipedia.org/wiki/Inferior_lateral_cutaneous_nerve_of_arm"
+    },
+    {
+     "label": "Wikipedia (ja): 橈骨神経",
+     "url": "https://ja.wikipedia.org/wiki/橈骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "posterior_antebrachial_cutaneous",
+   "name_ja": "後前腕皮神経",
+   "name_en": "posterior cutaneous nerve of forearm",
+   "segments": "C5〜C8",
+   "origin": "",
+   "parent": "radial",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Posterior cutaneous nerve of forearm",
+     "url": "https://en.wikipedia.org/wiki/Posterior_cutaneous_nerve_of_forearm"
+    },
+    {
+     "label": "Wikipedia (ja): 橈骨神経",
+     "url": "https://ja.wikipedia.org/wiki/橈骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "radial_superficial_branch",
+   "name_ja": "橈骨神経浅枝",
+   "name_en": "superficial branch of the radial nerve",
+   "segments": "C6〜C8",
+   "origin": "",
+   "parent": "radial",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "公開資料で名称を確認できていない。教科書で確認"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Superficial branch of radial nerve",
+     "url": "https://en.wikipedia.org/wiki/Superficial_branch_of_radial_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 橈骨神経",
+     "url": "https://ja.wikipedia.org/wiki/橈骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "posterior_interosseous",
+   "name_ja": "後骨間神経",
+   "name_en": "posterior interosseous nerve",
+   "segments": "C7〜C8",
+   "origin": "",
+   "parent": "radial",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Posterior interosseous nerve",
+     "url": "https://en.wikipedia.org/wiki/Posterior_interosseous_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 橈骨神経",
+     "url": "https://ja.wikipedia.org/wiki/橈骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "median",
+   "name_ja": "正中神経",
+   "name_en": "median nerve",
+   "segments": "C5〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [
+    "anterior_interosseous",
+    "median_palmar_branch",
+    "common_palmar_digital"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Median nerve",
+     "url": "https://en.wikipedia.org/wiki/Median_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 正中神経",
+     "url": "https://ja.wikipedia.org/wiki/正中神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "anterior_interosseous",
+   "name_ja": "前骨間神経",
+   "name_en": "anterior interosseous nerve",
+   "segments": "C7〜Th1",
+   "origin": "",
+   "parent": "median",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Anterior interosseous nerve",
+     "url": "https://en.wikipedia.org/wiki/Anterior_interosseous_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 正中神経",
+     "url": "https://ja.wikipedia.org/wiki/正中神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "median_palmar_branch",
+   "name_ja": "正中神経掌枝",
+   "name_en": "palmar branch of the median nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "median",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "公開資料で名称を確認できていない。教科書で確認"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Palmar branch of the median nerve",
+     "url": "https://en.wikipedia.org/wiki/Palmar_branch_of_the_median_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 正中神経",
+     "url": "https://ja.wikipedia.org/wiki/正中神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "common_palmar_digital",
+   "name_ja": "総掌側指神経",
+   "name_en": "common palmar digital nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "median",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Common palmar digital nerves of median nerve",
+     "url": "https://en.wikipedia.org/wiki/Common_palmar_digital_nerves_of_median_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 正中神経",
+     "url": "https://ja.wikipedia.org/wiki/正中神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ulnar",
+   "name_ja": "尺骨神経",
+   "name_en": "ulnar nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "brachial_plexus",
+   "branches": [
+    "ulnar_dorsal_branch",
+    "ulnar_palmar_branch",
+    "ulnar_superficial_branch",
+    "ulnar_deep_branch"
+   ],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Ulnar nerve",
+     "url": "https://en.wikipedia.org/wiki/Ulnar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 尺骨神経",
+     "url": "https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ulnar_dorsal_branch",
+   "name_ja": "尺骨神経手背枝",
+   "name_en": "dorsal branch of ulnar nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "ulnar",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "公開資料で名称を確認できていない。教科書で確認"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Dorsal branch of ulnar nerve",
+     "url": "https://en.wikipedia.org/wiki/Dorsal_branch_of_ulnar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 尺骨神経",
+     "url": "https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ulnar_palmar_branch",
+   "name_ja": "尺骨神経掌枝",
+   "name_en": "palmar branch of ulnar nerve",
+   "segments": null,
+   "origin": "",
+   "parent": "ulnar",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "draft",
+   "review_notes": [
+    "公開資料で名称を確認できていない。教科書で確認"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Palmar branch of ulnar nerve",
+     "url": "https://en.wikipedia.org/wiki/Palmar_branch_of_ulnar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 尺骨神経",
+     "url": "https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ulnar_superficial_branch",
+   "name_ja": "尺骨神経浅枝",
+   "name_en": "superficial branch of ulnar nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "ulnar",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Superficial branch of ulnar nerve",
+     "url": "https://en.wikipedia.org/wiki/Superficial_branch_of_ulnar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 尺骨神経",
+     "url": "https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "ulnar_deep_branch",
+   "name_ja": "尺骨神経深枝",
+   "name_en": "deep branch of ulnar nerve",
+   "segments": "C8〜Th1",
+   "origin": "",
+   "parent": "ulnar",
+   "branches": [],
+   "group": "上肢",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Deep branch of ulnar nerve",
+     "url": "https://en.wikipedia.org/wiki/Deep_branch_of_ulnar_nerve"
+    },
+    {
+     "label": "Wikipedia (ja): 尺骨神経",
+     "url": "https://ja.wikipedia.org/wiki/尺骨神経"
+    }
+   ],
+   "schema_version": "1.0.0"
+  },
+  {
+   "id": "intercostal",
+   "name_ja": "肋間神経",
+   "name_en": "intercostal nerves",
+   "segments": "Th1〜Th11",
+   "origin": "",
+   "parent": null,
+   "branches": [],
+   "group": "体幹",
+   "note": "",
+   "review_status": "source_checked",
+   "review_notes": [
+    "公開資料(Wikipedia)との照合のみ。名称・親子関係を確認した。走行・髄節・支配の詳細は、分担解剖学など教科書での確認が未了"
+   ],
+   "source_refs": [
+    {
+     "label": "Wikipedia (en): Intercostal nerves",
+     "url": "https://en.wikipedia.org/wiki/Intercostal_nerves"
+    }
+   ],
+   "schema_version": "1.0.0"
+  }
+ ]
+}

@@ -1,0 +1,3021 @@
+{
+ "muscle_0001": {
+  "status": "agree",
+  "name": "大胸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pectoralis_major"
+   }
+  ]
+ },
+ "muscle_0002": {
+  "status": "agree",
+  "name": "小胸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E8%83%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pectoralis_minor"
+   }
+  ]
+ },
+ "muscle_0003": {
+  "status": "agree",
+  "name": "鎖骨下筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Subclavius_muscle"
+   }
+  ]
+ },
+ "muscle_0004": {
+  "status": "agree",
+  "name": "前鋸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serratus_anterior_muscle"
+   }
+  ]
+ },
+ "muscle_0005": {
+  "status": "agree",
+  "name": "外肋間筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/External_intercostal_muscles"
+   }
+  ]
+ },
+ "muscle_0006": {
+  "status": "agree",
+  "name": "内肋間筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Internal_intercostal_muscles"
+   }
+  ]
+ },
+ "muscle_0007": {
+  "status": "nosource",
+  "name": "最内肋間筋"
+ },
+ "muscle_0008": {
+  "status": "agree",
+  "name": "肋下筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Subcostalis_muscle"
+   }
+  ]
+ },
+ "muscle_0009": {
+  "status": "diff",
+  "name": "胸横筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "肋骨"
+    ],
+    "source_text": "Costal cartilages of last 3-4 true ribs, body of sternum and xiphoid process"
+   }
+  ]
+ },
+ "muscle_0010": {
+  "status": "diff",
+  "name": "肋骨挙筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎",
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse processes of C7 to T11 vertebrae"
+   },
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "肋間神経"
+    ],
+    "source_text": "Dorsal rami C8-T11 (Intercostal nerves)"
+   }
+  ]
+ },
+ "muscle_0011": {
+  "status": "nosource",
+  "name": "横隔膜"
+ },
+ "muscle_0012": {
+  "status": "agree",
+  "name": "腹直筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%85%B9%E7%9B%B4%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_abdominis_muscle"
+   }
+  ]
+ },
+ "muscle_0013": {
+  "status": "agree",
+  "name": "錐体筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pyramidalis_muscle"
+   }
+  ]
+ },
+ "muscle_0014": {
+  "status": "diff",
+  "name": "外腹斜筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%96%E8%85%B9%E6%96%9C%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "恥骨",
+     "胸骨"
+    ],
+    "source_text": "Xiphoid process,outer lip of the iliac crest, pubic crest, pubic tubercle, linea alba, inguinal ligament, anterior superior iliac spine (ASIS)"
+   }
+  ]
+ },
+ "muscle_0015": {
+  "status": "diff",
+  "name": "内腹斜筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abdominal_internal_oblique_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "恥骨"
+    ],
+    "source_text": "Linea alba, pectineal line of pubis (via conjoint tendon) and ribs 10-12."
+   }
+  ]
+ },
+ "muscle_0016": {
+  "status": "diff",
+  "name": "腹横筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Transverse_abdominal_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "腰椎"
+    ],
+    "source_text": "Iliac crest, inguinal ligament, thoracolumbar fascia, and costal cartilages 7-12"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "恥骨",
+     "胸骨"
+    ],
+    "source_text": "Xiphoid process, linea alba, pubic crest and pecten pubis via conjoint tendon"
+   }
+  ]
+ },
+ "muscle_0017": {
+  "status": "agree",
+  "name": "腰方形筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quadratus_lumborum_muscle"
+   }
+  ]
+ },
+ "muscle_0018": {
+  "status": "nosource",
+  "name": "恥骨尾骨筋"
+ },
+ "muscle_0019": {
+  "status": "nosource",
+  "name": "腸骨尾骨筋"
+ },
+ "muscle_0020": {
+  "status": "diff",
+  "name": "尾骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "仙骨"
+    ],
+    "source_text": "Sacrospinous ligament and ischial spine"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "仙骨"
+    ],
+    "source_text": "Lateral margin of coccyx and related border of sacrum"
+   }
+  ]
+ },
+ "muscle_0021": {
+  "status": "nosource",
+  "name": "外肛門括約筋"
+ },
+ "muscle_0022": {
+  "status": "nosource",
+  "name": "浅会陰横筋"
+ },
+ "muscle_0023": {
+  "status": "nosource",
+  "name": "深会陰横筋"
+ },
+ "muscle_0024": {
+  "status": "nosource",
+  "name": "坐骨海綿体筋"
+ },
+ "muscle_0025": {
+  "status": "nosource",
+  "name": "球海綿体筋"
+ },
+ "muscle_0026": {
+  "status": "diff",
+  "name": "僧帽筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%83%A7%E5%B8%BD%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trapezius"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "後頭骨の上項線、外後頭隆起、項靭帯 胸椎棘突起及び棘上靭帯"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎",
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Medial one-third of superior nuchal line, external occipital protuberance, spinous processes of vertebrae C7-T12, Nuchal ligament"
+   }
+  ]
+ },
+ "muscle_0027": {
+  "status": "diff",
+  "name": "広背筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E8%83%8C%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Latissimus_dorsi_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [
+     "肩甲骨"
+    ],
+    "source_only": [],
+    "source_text": "第５胸椎（Th5）～第５腰椎（L５）の棘突起、仙骨、腸骨稜、第９～１２肋骨"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "仙骨",
+     "胸椎"
+    ],
+    "source_only": [],
+    "source_text": "Spinous processes of vertebrae T7-S5, thoracolumbar fascia, iliac crest, inferior 4 ribs and inferior angle of scapula"
+   }
+  ]
+ },
+ "muscle_0028": {
+  "status": "diff",
+  "name": "肩甲挙筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Levator_scapulae_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Posterior tubercles of transverse processes of C1 - C4 vertebrae"
+   },
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "頚神経"
+    ],
+    "source_text": "Cervical nerve (C3, C4) and dorsal scapular nerve (C5)"
+   }
+  ]
+ },
+ "muscle_0029": {
+  "status": "diff",
+  "name": "小菱形筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rhomboid_minor_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [
+     "後頭骨"
+    ],
+    "source_text": "Nuchal ligaments and spinous processes of C7-T1"
+   }
+  ]
+ },
+ "muscle_0030": {
+  "status": "diff",
+  "name": "大菱形筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rhomboid_major_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎"
+    ],
+    "source_only": [],
+    "source_text": "Spinous processes of the T2 to T5 vertebrae"
+   }
+  ]
+ },
+ "muscle_0031": {
+  "status": "diff",
+  "name": "上後鋸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎",
+     "頚椎"
+    ],
+    "source_only": [
+     "後頭骨"
+    ],
+    "source_text": "Nuchal ligament (or ligamentum nuchae) and the spinous processes of the vertebrae C7 through T3"
+   }
+  ]
+ },
+ "muscle_0032": {
+  "status": "diff",
+  "name": "下後鋸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Serratus_posterior_inferior_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎",
+     "腰椎"
+    ],
+    "source_only": [],
+    "source_text": "Vertebrae: Spinous processes of T11 - L2"
+   }
+  ]
+ },
+ "muscle_0033": {
+  "status": "nosource",
+  "name": "板状筋"
+ },
+ "muscle_0034": {
+  "status": "diff",
+  "name": "腸肋筋(脊柱起立筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Iliocostalis"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "肋骨"
+    ],
+    "source_only": [
+     "仙骨",
+     "腰椎",
+     "腸骨"
+    ],
+    "source_text": "Sacrum, iliac crest, thoracolumbar fascia, spinous processes of vertebrae from T11 - L5"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Ribs"
+   }
+  ]
+ },
+ "muscle_0035": {
+  "status": "diff",
+  "name": "最長筋(脊柱起立筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Longissimus"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "仙骨",
+     "胸椎",
+     "腰椎",
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse process"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "側頭骨",
+     "肋骨",
+     "胸椎",
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse process"
+   }
+  ]
+ },
+ "muscle_0036": {
+  "status": "diff",
+  "name": "棘筋(脊柱起立筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spinalis"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [
+     "後頭骨"
+    ],
+    "source_text": "Thoracis: Spinous process of upper lumbar and lower thoracic vertebrae. 、Cervicis: nuchal ligament and spinous process of C7."
+   }
+  ]
+ },
+ "muscle_0037": {
+  "status": "nosource",
+  "name": "半棘筋(横突棘筋)"
+ },
+ "muscle_0038": {
+  "status": "diff",
+  "name": "多裂筋(横突棘筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Multifidus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [
+     "腸骨"
+    ],
+    "source_text": "Sacrum, erector spinae aponeurosis, PSIS, and iliac crest"
+   }
+  ]
+ },
+ "muscle_0039": {
+  "status": "diff",
+  "name": "回旋筋(横突棘筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rotatores_muscles"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse process"
+   }
+  ]
+ },
+ "muscle_0040": {
+  "status": "diff",
+  "name": "小後頭直筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_minor_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝"
+    ],
+    "source_only": [],
+    "source_text": "Branch of the dorsal primary division of the suboccipital nerve"
+   }
+  ]
+ },
+ "muscle_0041": {
+  "status": "diff",
+  "name": "大後頭直筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_capitis_posterior_major_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝"
+    ],
+    "source_only": [],
+    "source_text": "Dorsal ramus of C1 (suboccipital nerve), sub-occipital nerve"
+   }
+  ]
+ },
+ "muscle_0042": {
+  "status": "diff",
+  "name": "上頭斜筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_superior_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝"
+    ],
+    "source_only": [],
+    "source_text": "Suboccipital nerve"
+   }
+  ]
+ },
+ "muscle_0043": {
+  "status": "diff",
+  "name": "下頭斜筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Obliquus_capitis_inferior_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝"
+    ],
+    "source_only": [],
+    "source_text": "Suboccipital nerve"
+   }
+  ]
+ },
+ "muscle_0044": {
+  "status": "agree",
+  "name": "棘上筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8A%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Supraspinatus_muscle"
+   }
+  ]
+ },
+ "muscle_0045": {
+  "status": "agree",
+  "name": "棘下筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A3%98%E4%B8%8B%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Infraspinatus_muscle"
+   }
+  ]
+ },
+ "muscle_0046": {
+  "status": "agree",
+  "name": "小円筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%86%86%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Teres_minor_muscle"
+   }
+  ]
+ },
+ "muscle_0047": {
+  "status": "agree",
+  "name": "三角筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Deltoid_muscle"
+   }
+  ]
+ },
+ "muscle_0048": {
+  "status": "diff",
+  "name": "肩甲下筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%82%A9%E7%94%B2%E4%B8%8B%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Subscapularis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "肋骨"
+    ],
+    "source_only": [],
+    "source_text": "Subscapular fossa"
+   }
+  ]
+ },
+ "muscle_0049": {
+  "status": "agree",
+  "name": "大円筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%86%86%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Teres_major_muscle"
+   }
+  ]
+ },
+ "muscle_0050": {
+  "status": "agree",
+  "name": "烏口腕筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%83%8F%E5%8F%A3%E8%85%95%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Coracobrachialis_muscle"
+   }
+  ]
+ },
+ "muscle_0051": {
+  "status": "diff",
+  "name": "上腕二頭筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%BA%8C%E9%A0%AD%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Biceps"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Radial tuberosity and bicipital aponeurosis into deep fascia on medial part of forearm"
+   }
+  ]
+ },
+ "muscle_0052": {
+  "status": "agree",
+  "name": "上腕筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brachialis_muscle"
+   }
+  ]
+ },
+ "muscle_0053": {
+  "status": "diff",
+  "name": "上腕三頭筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E8%85%95%E4%B8%89%E9%A0%AD%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Triceps"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "橈骨"
+    ],
+    "source_text": "長頭: 肩甲骨関節下結節 、外側頭: 上腕骨橈骨神経溝上外側、内側頭: 上腕骨橈骨神経溝上内側"
+   },
+   {
+    "source": "ja",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "腋窩神経"
+    ],
+    "source_text": "橈骨神経及び腋窩神経（長頭）"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "上腕骨"
+    ],
+    "source_only": [],
+    "source_text": "Long head: infraglenoid tubercle of scapula 、Lateral head: above the radial groove、Medial head: below the radial groove"
+   }
+  ]
+ },
+ "muscle_0054": {
+  "status": "diff",
+  "name": "肘筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%82%98%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Anconeus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆後面上方"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Lateral epicondyle of the humerus proximally"
+   }
+  ]
+ },
+ "muscle_0055": {
+  "status": "diff",
+  "name": "円回内筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%86%86%E5%9B%9E%E5%86%85%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕頭: 上腕骨内側上顆 、 尺骨頭: 尺骨鉤状突起"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Humeral head: medial supracondylar ridge of humerus slightly above the medial epicondyle of humerus (common flexor tendon) 、 Ulnar head: coronoid process of ulna"
+   }
+  ]
+ },
+ "muscle_0056": {
+  "status": "diff",
+  "name": "橈側手根屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_carpi_radialis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨内側上顆"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Medial epicondyle of humerus (common flexor tendon)"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Bases of second and third metacarpal bones"
+   }
+  ]
+ },
+ "muscle_0057": {
+  "status": "diff",
+  "name": "長掌筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%8E%8C%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palmaris_longus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨内側上顆"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Medial epicondyle of humerus (common flexor tendon)"
+   }
+  ]
+ },
+ "muscle_0058": {
+  "status": "diff",
+  "name": "浅指屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B5%85%E6%8C%87%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨",
+     "橈骨"
+    ],
+    "source_text": "上腕尺骨頭:上腕骨内側上顆、尺骨粗面、橈側頭:橈骨前面"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨",
+     "橈骨"
+    ],
+    "source_text": "Medial epicondyle of the humerus (common flexor tendon) as well as parts of the radius and ulna"
+   }
+  ]
+ },
+ "muscle_0059": {
+  "status": "diff",
+  "name": "尺側手根屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨頭:上腕骨内側上顆、尺骨頭:前腕筋膜"
+   },
+   {
+    "source": "ja",
+    "item": "停止",
+    "app_only": [
+     "中手骨"
+    ],
+    "source_only": [],
+    "source_text": "豆状骨"
+   }
+  ]
+ },
+ "muscle_0060": {
+  "status": "agree",
+  "name": "深指屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%B7%B1%E6%8C%87%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_profundus_muscle"
+   }
+  ]
+ },
+ "muscle_0061": {
+  "status": "agree",
+  "name": "長母指屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0062": {
+  "status": "agree",
+  "name": "方形回内筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B9%E5%BD%A2%E5%9B%9E%E5%86%85%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pronator_quadratus_muscle"
+   }
+  ]
+ },
+ "muscle_0063": {
+  "status": "diff",
+  "name": "腕橈骨筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%85%95%E6%A9%88%E9%AA%A8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brachioradialis"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "橈骨"
+    ],
+    "source_text": "Lateral supracondylar ridge of the humerus and the orbicular ligament of the radius"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "側頭骨"
+    ],
+    "source_text": "Distal radius (radial styloid process)"
+   }
+  ]
+ },
+ "muscle_0064": {
+  "status": "diff",
+  "name": "長橈側手根伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_longus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "2nd metacarpal"
+   }
+  ]
+ },
+ "muscle_0065": {
+  "status": "diff",
+  "name": "短橈側手根伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%A9%88%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_carpi_radialis_brevis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Humerus at the anterior of lateral epicondyle (common extensor tendon)"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Posterior base of the 3rd metacarpal"
+   }
+  ]
+ },
+ "muscle_0066": {
+  "status": "diff",
+  "name": "総指伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B7%8F%E6%8C%87%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆"
+   }
+  ]
+ },
+ "muscle_0067": {
+  "status": "diff",
+  "name": "小指伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆（総指伸筋腱）"
+   },
+   {
+    "source": "ja",
+    "item": "停止",
+    "app_only": [
+     "指趾骨"
+    ],
+    "source_only": [],
+    "source_text": "第5指指背腱膜"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "The anterior portion of the lateral epicondyle of the humerus (common extensor tendon)"
+   }
+  ]
+ },
+ "muscle_0068": {
+  "status": "diff",
+  "name": "尺側手根伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%81%B4%E6%89%8B%E6%A0%B9%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "総指伸筋腱（上腕骨外側上顆）、尺骨尺側上部後面"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Humeral head: Lateral epicondyle of the humerus. (???-->)Ulnar head: Olecranon, posterior surface of ulna, antebrachial fascia"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "5th metacarpal"
+   }
+  ]
+ },
+ "muscle_0069": {
+  "status": "diff",
+  "name": "回外筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%9B%9E%E5%A4%96%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Supinator_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "上腕骨外側上顆・尺骨回外筋稜・外側側副靱帯・輪状靱帯"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上腕骨"
+    ],
+    "source_text": "Lateral epicondyle of humerus, supinator crest of ulna, radial collateral ligament, annular ligament"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "橈骨"
+    ],
+    "source_only": [],
+    "source_text": "Lateral proximal radial shaft"
+   }
+  ]
+ },
+ "muscle_0070": {
+  "status": "diff",
+  "name": "長母指外転筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_longus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Base of 1st metacarpal"
+   }
+  ]
+ },
+ "muscle_0071": {
+  "status": "agree",
+  "name": "短母指伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0072": {
+  "status": "agree",
+  "name": "長母指伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%AF%8D%E6%8C%87%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_pollicis_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0073": {
+  "status": "agree",
+  "name": "示指伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%A4%BA%E6%8C%87%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+   }
+  ]
+ },
+ "muscle_0074": {
+  "status": "agree",
+  "name": "短母指外転筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abductor_pollicis_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0075": {
+  "status": "diff",
+  "name": "母指対立筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Opponens_pollicis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Metacarpal bone of the thumb on its radial side"
+   }
+  ]
+ },
+ "muscle_0076": {
+  "status": "agree",
+  "name": "短母指屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%AF%8D%E6%8C%87%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0077": {
+  "status": "agree",
+  "name": "母指内転筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E6%8C%87%E5%86%85%E8%BB%A2%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+   }
+  ]
+ },
+ "muscle_0078": {
+  "status": "agree",
+  "name": "短掌筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E6%8E%8C%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palmaris_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0079": {
+  "status": "agree",
+  "name": "小指外転筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%A4%96%E8%BB%A2%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abductor_digiti_minimi_muscle_of_the_hand"
+   }
+  ]
+ },
+ "muscle_0080": {
+  "status": "agree",
+  "name": "短小指屈筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E5%B0%8F%E6%8C%87%E5%B1%88%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_digiti_minimi_brevis_muscle_of_hand"
+   }
+  ]
+ },
+ "muscle_0081": {
+  "status": "diff",
+  "name": "小指対立筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%8C%87%E5%AF%BE%E7%AB%8B%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Opponens_digiti_minimi_muscle_of_hand"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Medial border of 5th metacarpal (in hand, 3rd digit is orientation of mid-line)"
+   }
+  ]
+ },
+ "muscle_0082": {
+  "status": "diff",
+  "name": "虫様筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%99%AB%E6%A7%98%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "停止",
+    "app_only": [
+     "指趾骨"
+    ],
+    "source_only": [],
+    "source_text": "指背腱膜"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "指趾骨"
+    ],
+    "source_only": [],
+    "source_text": "Extensor expansion"
+   }
+  ]
+ },
+ "muscle_0083": {
+  "status": "diff",
+  "name": "掌側骨間筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%8E%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Sides of metacarpals facing midline"
+   }
+  ]
+ },
+ "muscle_0084": {
+  "status": "diff",
+  "name": "背側骨間筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%83%8C%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "手根骨"
+    ],
+    "source_text": "Metacarpals"
+   }
+  ]
+ },
+ "muscle_0085": {
+  "status": "agree",
+  "name": "腸骨筋(腸腰筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Iliacus_muscle"
+   }
+  ]
+ },
+ "muscle_0086": {
+  "status": "diff",
+  "name": "大腰筋(腸腰筋)",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Psoas_major_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "肋骨",
+     "胸椎",
+     "腰椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse processes of T12–L4 and the lateral aspects of the discs between them"
+   }
+  ]
+ },
+ "muscle_0087": {
+  "status": "diff",
+  "name": "大殿筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gluteus_maximus"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "腰椎"
+    ],
+    "source_text": "Gluteal surface of ilium, lumbar fascia, sacrum, sacrotuberous ligament"
+   }
+  ]
+ },
+ "muscle_0088": {
+  "status": "agree",
+  "name": "中殿筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gluteus_medius"
+   }
+  ]
+ },
+ "muscle_0089": {
+  "status": "agree",
+  "name": "小殿筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gluteus_minimus"
+   }
+  ]
+ },
+ "muscle_0090": {
+  "status": "diff",
+  "name": "大腿筋膜張筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Iliotibial tract (via greater trochanter)"
+   }
+  ]
+ },
+ "muscle_0091": {
+  "status": "agree",
+  "name": "梨状筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Piriformis_muscle"
+   }
+  ]
+ },
+ "muscle_0092": {
+  "status": "diff",
+  "name": "内閉鎖筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Internal_obturator_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "坐骨",
+     "恥骨"
+    ],
+    "source_text": "Ischiopubic ramus and obturator membrane"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Medial aspect of the greater trochanter"
+   }
+  ]
+ },
+ "muscle_0093": {
+  "status": "diff",
+  "name": "上双子筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gemelli_muscles"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "恥骨"
+    ],
+    "source_text": "Ischiopubic ramus and obturator membrane"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "大腿骨"
+    ],
+    "source_only": [],
+    "source_text": "| Blood ="
+   }
+  ]
+ },
+ "muscle_0094": {
+  "status": "diff",
+  "name": "下双子筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gemelli_muscles"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "恥骨"
+    ],
+    "source_text": "Ischiopubic ramus and obturator membrane"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "大腿骨"
+    ],
+    "source_only": [],
+    "source_text": "| Blood ="
+   }
+  ]
+ },
+ "muscle_0095": {
+  "status": "diff",
+  "name": "大腿方形筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quadratus_femoris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Intertrochanteric crest"
+   }
+  ]
+ },
+ "muscle_0096": {
+  "status": "agree",
+  "name": "縫工筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sartorius_muscle"
+   }
+  ]
+ },
+ "muscle_0097": {
+  "status": "diff",
+  "name": "大腿直筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_femoris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "脛骨"
+    ],
+    "source_only": [],
+    "source_text": "Inserts into the patellar tendon as one of the four quadriceps muscles"
+   }
+  ]
+ },
+ "muscle_0098": {
+  "status": "agree",
+  "name": "外側広筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vastus_lateralis_muscle"
+   }
+  ]
+ },
+ "muscle_0099": {
+  "status": "diff",
+  "name": "中間広筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vastus_intermedius_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "脛骨",
+     "膝蓋骨"
+    ],
+    "source_only": [],
+    "source_text": "Quadriceps tendon"
+   }
+  ]
+ },
+ "muscle_0100": {
+  "status": "diff",
+  "name": "内側広筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vastus_medialis"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "脛骨",
+     "膝蓋骨"
+    ],
+    "source_only": [],
+    "source_text": "Quadriceps tendon"
+   }
+  ]
+ },
+ "muscle_0101": {
+  "status": "diff",
+  "name": "膝関節筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Articularis_genus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "膝蓋骨"
+    ],
+    "source_text": "Suprapatellar bursa"
+   }
+  ]
+ },
+ "muscle_0102": {
+  "status": "diff",
+  "name": "恥骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pectineus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "恥骨"
+    ],
+    "source_text": "Pectineal line of the femur"
+   }
+  ]
+ },
+ "muscle_0103": {
+  "status": "agree",
+  "name": "長内転筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adductor_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0104": {
+  "status": "agree",
+  "name": "短内転筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adductor_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0105": {
+  "status": "diff",
+  "name": "大内転筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adductor_magnus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝",
+     "脛骨神経"
+    ],
+    "source_only": [],
+    "source_text": "Posterior branch of obturator nerve (adductor) and sciatic nerve (hamstring)"
+   }
+  ]
+ },
+ "muscle_0106": {
+  "status": "diff",
+  "name": "薄筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gracilis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "坐骨"
+    ],
+    "source_text": "Ischiopubic ramus"
+   }
+  ]
+ },
+ "muscle_0107": {
+  "status": "diff",
+  "name": "外閉鎖筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/External_obturator_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Trochanteric fossa of femur"
+   },
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脊髄神経後枝"
+    ],
+    "source_only": [
+     "腰神経"
+    ],
+    "source_text": "Posterior branch of obturator nerve (third and fourth lumbar nerves)"
+   }
+  ]
+ },
+ "muscle_0108": {
+  "status": "nosource",
+  "name": "長頭(大腿二頭筋)"
+ },
+ "muscle_0109": {
+  "status": "nosource",
+  "name": "短頭(大腿二頭筋)"
+ },
+ "muscle_0110": {
+  "status": "diff",
+  "name": "半腱様筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Semitendinosus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脛骨神経"
+    ],
+    "source_only": [],
+    "source_text": "Sciatic (tibial, L5, S1, S2)"
+   }
+  ]
+ },
+ "muscle_0111": {
+  "status": "diff",
+  "name": "半膜様筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Semimembranosus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [
+     "脛骨神経"
+    ],
+    "source_only": [],
+    "source_text": "Tibial part of sciatic nerve 、(L5, S1 and S2)"
+   }
+  ]
+ },
+ "muscle_0112": {
+  "status": "agree",
+  "name": "前脛骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tibialis_anterior_muscle"
+   }
+  ]
+ },
+ "muscle_0113": {
+  "status": "agree",
+  "name": "長母趾伸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_hallucis_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0114": {
+  "status": "agree",
+  "name": "長趾伸筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0115": {
+  "status": "agree",
+  "name": "第三腓骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fibularis_tertius"
+   }
+  ]
+ },
+ "muscle_0116": {
+  "status": "agree",
+  "name": "長腓骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fibularis_longus"
+   }
+  ]
+ },
+ "muscle_0117": {
+  "status": "agree",
+  "name": "短腓骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fibularis_brevis"
+   }
+  ]
+ },
+ "muscle_0118": {
+  "status": "nosource",
+  "name": "腓腹筋内側頭"
+ },
+ "muscle_0119": {
+  "status": "nosource",
+  "name": "腓腹筋外側頭"
+ },
+ "muscle_0120": {
+  "status": "agree",
+  "name": "ヒラメ筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Soleus_muscle"
+   }
+  ]
+ },
+ "muscle_0121": {
+  "status": "diff",
+  "name": "足底筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plantaris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Lateral supracondylar ridge of femur above lateral head of gastrocnemius"
+   }
+  ]
+ },
+ "muscle_0122": {
+  "status": "diff",
+  "name": "膝窩筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Popliteus_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "大腿骨"
+    ],
+    "source_text": "Lateral femoral epicondyle"
+   }
+  ]
+ },
+ "muscle_0123": {
+  "status": "diff",
+  "name": "後脛骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "脛骨",
+     "腓骨"
+    ],
+    "source_text": "Tibia and fibula"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [
+     "中足骨",
+     "手根骨"
+    ],
+    "source_only": [],
+    "source_text": "Navicular and medial cuneiform bone"
+   }
+  ]
+ },
+ "muscle_0124": {
+  "status": "agree",
+  "name": "長趾屈筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_longus_muscle"
+   }
+  ]
+ },
+ "muscle_0125": {
+  "status": "diff",
+  "name": "短趾伸筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%9F%AD%E8%B6%BE%E4%BC%B8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Extensor_digitorum_brevis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "停止",
+    "app_only": [
+     "指趾骨"
+    ],
+    "source_only": [],
+    "source_text": "第2～4趾の指背腱膜"
+   }
+  ]
+ },
+ "muscle_0126": {
+  "status": "diff",
+  "name": "母趾外転筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E6%AF%8D%E8%B6%BE%E5%A4%96%E8%BB%A2%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [
+     "踵骨"
+    ],
+    "source_only": [],
+    "source_text": "| Insertion ="
+   },
+   {
+    "source": "ja",
+    "item": "停止",
+    "app_only": [
+     "指趾骨"
+    ],
+    "source_only": [],
+    "source_text": "| Blood ="
+   }
+  ]
+ },
+ "muscle_0127": {
+  "status": "agree",
+  "name": "短趾屈筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Flexor_digitorum_brevis_muscle"
+   }
+  ]
+ },
+ "muscle_0128": {
+  "status": "agree",
+  "name": "足底方形筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
+   }
+  ]
+ },
+ "muscle_0129": {
+  "status": "agree",
+  "name": "底側骨間筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%95%E5%81%B4%E9%AA%A8%E9%96%93%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+   }
+  ]
+ },
+ "muscle_0130": {
+  "status": "agree",
+  "name": "前頭筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Frontalis_muscle"
+   }
+  ]
+ },
+ "muscle_0131": {
+  "status": "diff",
+  "name": "後頭筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Occipitalis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "側頭骨"
+    ],
+    "source_text": "Superior nuchal line of the occipital bone and mastoid process of the temporal bone"
+   }
+  ]
+ },
+ "muscle_0132": {
+  "status": "diff",
+  "name": "眼輪筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Orbicularis_oculi_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "前頭骨"
+    ],
+    "source_text": "Frontal bone; medial palpebral ligament; lacrimal bone"
+   }
+  ]
+ },
+ "muscle_0133": {
+  "status": "diff",
+  "name": "鼻筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Nasalis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上顎骨"
+    ],
+    "source_text": "Maxilla"
+   }
+  ]
+ },
+ "muscle_0134": {
+  "status": "agree",
+  "name": "口輪筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%BC%AA%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Orbicularis_oris_muscle"
+   }
+  ]
+ },
+ "muscle_0135": {
+  "status": "agree",
+  "name": "上唇挙筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Levator_labii_superioris"
+   }
+  ]
+ },
+ "muscle_0136": {
+  "status": "agree",
+  "name": "大頬骨筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%AC%E9%AA%A8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zygomaticus_major_muscle"
+   }
+  ]
+ },
+ "muscle_0137": {
+  "status": "agree",
+  "name": "小頬骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Zygomaticus_minor_muscle"
+   }
+  ]
+ },
+ "muscle_0138": {
+  "status": "agree",
+  "name": "笑筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E7%AC%91%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Risorius"
+   }
+  ]
+ },
+ "muscle_0139": {
+  "status": "diff",
+  "name": "口角下制筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%A7%92%E4%B8%8B%E5%88%B6%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Depressor_anguli_oris_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "三叉神経"
+    ],
+    "source_text": "Marginal mandibular branch of the facial nerve"
+   }
+  ]
+ },
+ "muscle_0140": {
+  "status": "diff",
+  "name": "頬筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A0%AC%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bucinator_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [
+     "蝶形骨"
+    ],
+    "source_only": [],
+    "source_text": "上顎骨と下顎骨の歯槽骨、顎関節"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "蝶形骨"
+    ],
+    "source_only": [],
+    "source_text": "From the alveolar processes of maxilla and mandible, buccinator crest and pterygomandibular raphe"
+   }
+  ]
+ },
+ "muscle_0141": {
+  "status": "diff",
+  "name": "咬筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Masseter_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上顎骨"
+    ],
+    "source_text": "Zygomatic arch and maxillary process of zygomatic bone"
+   }
+  ]
+ },
+ "muscle_0142": {
+  "status": "diff",
+  "name": "側頭筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Temporalis_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "側頭骨",
+     "前頭骨"
+    ],
+    "source_only": [],
+    "source_text": "Temporal lines on the parietal bone of the skull and the superior temporal surface of the sphenoid bone"
+   },
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "下顎骨"
+    ],
+    "source_text": "Coronoid process of the mandible and retromolar fossa"
+   }
+  ]
+ },
+ "muscle_0143": {
+  "status": "diff",
+  "name": "外側翼突筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lateral_pterygoid_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "停止",
+    "app_only": [],
+    "source_only": [
+     "蝶形骨"
+    ],
+    "source_text": "Superior head: anterior side of the mandibular condyle. Inferior head: pterygoid fovea"
+   }
+  ]
+ },
+ "muscle_0144": {
+  "status": "diff",
+  "name": "内側翼突筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Medial_pterygoid_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "上顎骨"
+    ],
+    "source_text": "Deep head: medial side of lateral pterygoid plate behind the upper teeth、Superficial head: pyramidal process of palatine bone and maxillary tuberosity"
+   },
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "仙骨神経叢"
+    ],
+    "source_text": "Mandibular nerve via nerve to medial pterygoid"
+   }
+  ]
+ },
+ "muscle_0145": {
+  "status": "diff",
+  "name": "広頚筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Platysma_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "鎖骨"
+    ],
+    "source_text": "Subcutaneous tissue of infraclavicular and supraclavicular regions"
+   }
+  ]
+ },
+ "muscle_0146": {
+  "status": "diff",
+  "name": "胸鎖乳突筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sternocleidomastoid_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "神経",
+    "app_only": [],
+    "source_only": [
+     "頚神経"
+    ],
+    "source_text": "Motor: spinal accessory nerve、sensory: cervical plexus、 Proprioceptive: ventral primary rami of C2 and C3"
+   }
+  ]
+ },
+ "muscle_0147": {
+  "status": "diff",
+  "name": "顎二腹筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E4%BA%8C%E8%85%B9%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Digastric_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "神経",
+    "app_only": [
+     "三叉神経"
+    ],
+    "source_only": [],
+    "source_text": "前腹:顎舌骨筋神経、後腹:顔面神経顎二腹筋枝"
+   }
+  ]
+ },
+ "muscle_0148": {
+  "status": "diff",
+  "name": "顎舌骨筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E9%A1%8E%E8%88%8C%E9%AA%A8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mylohyoid_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "舌骨"
+    ],
+    "source_text": "下顎骨顎舌骨筋線"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "舌骨"
+    ],
+    "source_text": "Mylohyoid line (mandible)"
+   }
+  ]
+ },
+ "muscle_0149": {
+  "status": "diff",
+  "name": "茎突舌骨筋",
+  "sources": [
+   {
+    "label": "日本語版Wikipedia",
+    "url": "https://ja.wikipedia.org/wiki/%E8%8C%8E%E7%AA%81%E8%88%8C%E9%AA%A8%E7%AD%8B"
+   },
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Stylohyoid_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "ja",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "側頭骨"
+    ],
+    "source_text": "側頭骨茎状突起"
+   },
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [],
+    "source_only": [
+     "側頭骨"
+    ],
+    "source_text": "Styloid process (temporal)"
+   }
+  ]
+ },
+ "muscle_0150": {
+  "status": "agree",
+  "name": "胸骨舌骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sternohyoid_muscle"
+   }
+  ]
+ },
+ "muscle_0151": {
+  "status": "agree",
+  "name": "肩甲舌骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Omohyoid_muscle"
+   }
+  ]
+ },
+ "muscle_0152": {
+  "status": "agree",
+  "name": "胸骨甲状筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sternothyroid_muscle"
+   }
+  ]
+ },
+ "muscle_0153": {
+  "status": "agree",
+  "name": "甲状舌骨筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Thyrohyoid_muscle"
+   }
+  ]
+ },
+ "muscle_0154": {
+  "status": "agree",
+  "name": "前斜角筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+   }
+  ]
+ },
+ "muscle_0155": {
+  "status": "agree",
+  "name": "中斜角筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+   }
+  ]
+ },
+ "muscle_0156": {
+  "status": "agree",
+  "name": "後斜角筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Scalene_muscles"
+   }
+  ]
+ },
+ "muscle_0157": {
+  "status": "diff",
+  "name": "頚長筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+   }
+  ],
+  "problems": [
+   {
+    "source": "en",
+    "item": "起始",
+    "app_only": [
+     "胸椎",
+     "頚椎"
+    ],
+    "source_only": [],
+    "source_text": "Transverse processes of C5 to T3"
+   }
+  ]
+ },
+ "muscle_0158": {
+  "status": "agree",
+  "name": "頭長筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Longus_capitis_muscle"
+   }
+  ]
+ },
+ "muscle_0159": {
+  "status": "agree",
+  "name": "前頭直筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_capitis_anterior_muscle"
+   }
+  ]
+ },
+ "muscle_0160": {
+  "status": "agree",
+  "name": "外側頭直筋",
+  "sources": [
+   {
+    "label": "English Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rectus_capitis_lateralis_muscle"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>3D Studio</title>
+  <style>
+    /* 描画専用のページ。ボタン・文字・一覧はアプリ(SwiftUI)側にある。ここにあるのは選択した構造のラベルだけ */
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); font-family: -apple-system, "Hiragino Sans", sans-serif; }
+    :root { --bg: #f4f0e7; --label-bg: rgba(15, 23, 42, .9); --label-fg: #fff; --scale: 1; }
+    :root.dark { --bg: #121318; --label-bg: rgba(248, 250, 252, .94); --label-fg: #0f172a; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #label { position: absolute; left: 0; top: 0; transform: translate(-50%, -130%); pointer-events: none; display: none; z-index: 7;
+      padding: calc(6px * var(--scale)) calc(10px * var(--scale)); border-radius: 10px; white-space: nowrap;
+      background: var(--label-bg); color: var(--label-fg); font-size: calc(15px * var(--scale)); font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+    #label::after { content: ""; position: absolute; left: 50%; bottom: -6px; margin-left: -6px; border: 6px solid transparent; border-bottom: 0; border-top-color: var(--label-bg); }
+    /* 答え合わせの札(正解=緑・あなたの選択=橙)。色だけに頼らず記号も付ける */
+    .tag { position: absolute; left: 0; top: 0; transform: translate(-50%, -130%); pointer-events: none; z-index: 6; display: none;
+      padding: calc(5px * var(--scale)) calc(9px * var(--scale)); border-radius: 10px; white-space: nowrap; color: #fff;
+      font-size: calc(14px * var(--scale)); font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+    .tag.ok { background: #15803d; }
+    .tag.ng { background: #b45309; }
+    .tag.below { transform: translate(-50%, 30%); }
+    /* 学ぶ(ガイド学習・層めくり・付着マップ)の筋名の札 */
+    .tag.name { background: var(--label-bg); color: var(--label-fg); font-size: calc(13px * var(--scale)); }
+    .tag.name.origin { background: #b45309; color: #fff; }
+    .tag.name.insertion { background: #0f766e; color: #fff; }
+    /* 全身: 中央の構造の名前札(種類ごとの色)と、中央の目印 */
+    .tag.name.k-bone { background: #6b6254; color: #fff; }
+    .tag.name.k-muscle { background: #9f2f2b; color: #fff; }
+    .tag.name.k-nerve { background: #8a6400; color: #fff; }
+    .tag.name.k-artery { background: #c0122d; color: #fff; }
+    .tag.name.k-vein { background: #1e4bb8; color: #fff; }
+    #leaders { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; }
+    #leaders line { stroke: var(--label-bg); stroke-width: 1.2; opacity: .7; }
+    #leaders circle { fill: var(--label-bg); }
+    #cross { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; pointer-events: none; display: none; z-index: 4; opacity: .65;
+      background: linear-gradient(var(--label-bg), var(--label-bg)) center / 2px 100% no-repeat, linear-gradient(var(--label-bg), var(--label-bg)) center / 100% 2px no-repeat; }
+  </style>
+</head>
+<body>
+  <div id="label"></div>
+  <div id="cross"></div>
+  <!-- 全身: 名前の札から構造への引き出し線 -->
+  <svg id="leaders"></svg>
+  <script type="module">
+    import * as THREE from './three.module.js';
+    import { OrbitControls } from './OrbitControls.js';
+
+    // ---------------------------------------------------------------- 送信(ネイティブへ)
+    const post = (msg) => { try { window.webkit.messageHandlers.studio.postMessage(msg); } catch (e) { /* ブラウザで開いたとき */ } };
+    window.onerror = (m, u, l) => post({ type: 'error', message: `${m} (${l})` });
+
+    // ---------------------------------------------------------------- 描画の準備
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+    renderer.setSize(innerWidth, innerHeight);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    document.body.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(36, innerWidth / innerHeight, 0.005, 20);
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true; controls.dampingFactor = 0.09;
+    controls.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+    scene.add(new THREE.AmbientLight(0xffffff, 1.4));
+    const key = new THREE.DirectionalLight(0xfffaf0, 2.0); key.position.set(-1.5, 3, 2.5); scene.add(key);
+    const rim = new THREE.DirectionalLight(0xe0f2fe, 1.4); rim.position.set(1.5, 2, -2.5); scene.add(rim);
+
+    // 色の意味は全画面で固定: 骨=象牙、筋=赤、神経=金、選択・強調=青
+    // 付着クイズ: 起始=橙・停止=青緑(アプリの「起始」「停止」の札と同じ色)
+    // 答え合わせ: 正解=緑・あなたの選択=橙(アプリの正解・誤答の色と同じ)
+    const C = { bone: 0xe7e2d6, muscle: 0xdc2626, nerve: 0xf5b800, branch: 0xffd94a, context: 0x94a3b8, select: 0x2563eb, origin: 0xd96b0d, insertion: 0x0d808c,
+                correct: 0x179a4d, wrong: 0xeb730d };
+    const mats = {};
+    let highContrast = false;
+    function makeMats(dark) {
+      const std = (o) => new THREE.MeshStandardMaterial({ roughness: .5, metalness: .03, side: THREE.DoubleSide, ...o });
+      mats.boneGhost = std({ color: C.bone, transparent: true, opacity: highContrast ? .75 : (dark ? .35 : .42), depthWrite: false });
+      mats.boneSolid = std({ color: dark ? 0xcfc8b8 : C.bone });
+      mats.muscle = std({ color: C.muscle, roughness: .45 });
+      mats.muscleSoft = std({ color: C.muscle, transparent: true, opacity: .4, depthWrite: false });
+      mats.nerve = std({ color: C.nerve, emissive: 0x6b4a00, roughness: .35 });
+      mats.branch = std({ color: C.branch, emissive: 0x4a3600, roughness: .35 });
+      mats.context = std({ color: C.context, transparent: true, opacity: .55 });
+      mats.select = std({ color: C.select, emissive: 0x1e3a8a, roughness: .4 });
+      // 神経マップ: 神経の走行を筋の手前に重ねて描く(筋に隠れても走行が分かるように)
+      mats.nerveTop = new THREE.MeshBasicMaterial({ color: C.nerve, depthTest: false, transparent: true, opacity: .95 });
+      mats.branchTop = new THREE.MeshBasicMaterial({ color: C.branch, depthTest: false, transparent: true, opacity: .85 });
+      mats.highlight = std({ color: 0x60a5fa, emissive: 0x1d4ed8, transparent: true, opacity: .9 });
+      mats.originBone = std({ color: C.origin, emissive: 0x3a1a00, transparent: true, opacity: .82, depthWrite: false });
+      mats.insertionBone = std({ color: C.insertion, emissive: 0x002a2e, transparent: true, opacity: .82, depthWrite: false });
+      mats.correct = std({ color: C.correct, emissive: 0x053d1c, roughness: .4 });
+      mats.wrong = std({ color: C.wrong, emissive: 0x4a2000, roughness: .4 });
+      // 答え合わせで、正解・選択以外の筋を退かせる
+      mats.dim = std({ color: C.context, transparent: true, opacity: highContrast ? .5 : .28, depthWrite: false });
+      // 付着マップ: その骨から起こる筋(起始)=橙、その骨に停止する筋=青緑
+      mats.originMuscle = std({ color: C.origin, emissive: 0x3a1a00, roughness: .45 });
+      mats.insertionMuscle = std({ color: C.insertion, emissive: 0x002a2e, roughness: .45 });
+      // 点線は骨に隠れないよう、常に手前に描く
+      const dot = (color) => new THREE.MeshBasicMaterial({ color, depthTest: false, transparent: true });
+      mats.dot = dot(dark ? 0xff6b6b : C.muscle);
+      mats.originDot = dot(C.origin);
+      mats.insertionDot = dot(C.insertion);
+    }
+    makeMats(false);
+
+    // lines: 付着クイズの点線(タップの対象にしない)
+    const layers = { bones: new THREE.Group(), muscles: new THREE.Group(), nerves: new THREE.Group(), context: new THREE.Group(), lines: new THREE.Group(), body: new THREE.Group() };
+    Object.values(layers).forEach(g => scene.add(g));
+
+    // ---------------------------------------------------------------- 全身(皮膚・筋膜・筋・骨・神経・血管)
+    // kind: 1つの構造の種類 / layer: 表示の切り替えと濃さをまとめる単位(血管 = 動脈 + 静脈)
+    const BODY_KINDS = { skin: { layer: 'skin', color: 0xd9a58a }, fascia: { layer: 'fascia', color: 0xc9d6dc }, muscle: { layer: 'muscle', color: 0xb8433d },
+      bone: { layer: 'bone', color: 0xe7e2d6 }, nerve: { layer: 'nerve', color: 0xf5b800 }, artery: { layer: 'vessel', color: 0xe3263c }, vein: { layer: 'vessel', color: 0x2f62d6 } };
+    const LABEL_KINDS = ['bone', 'muscle', 'nerve', 'artery', 'vein'];
+    const bodyMats = {}, bodyGroups = {};
+    for (const [k, v] of Object.entries(BODY_KINDS)) {
+      bodyMats[k] = new THREE.MeshStandardMaterial({ color: v.color, roughness: .5, metalness: .03, side: THREE.DoubleSide });
+      bodyGroups[k] = new THREE.Group(); layers.body.add(bodyGroups[k]);
+    }
+    bodyMats.select = new THREE.MeshStandardMaterial({ color: 0x22c55e, emissive: 0x0f6b30, roughness: .4, side: THREE.DoubleSide });
+    // 初期値: 皮膚 20%・筋膜 25%・ほかは 100%。アプリ側(BodyDisplaySettings)と同じ値
+    const display = { layers: { skin: { on: true, opacity: .2 }, fascia: { on: true, opacity: .25 }, muscle: { on: true, opacity: 1 },
+      bone: { on: true, opacity: 1 }, nerve: { on: true, opacity: 1 }, vessel: { on: true, opacity: 1 } },
+      labels: { on: false, bone: true, muscle: true, nerve: true, artery: true, vein: true } };
+    const layerShown = (kind) => { const l = display.layers[BODY_KINDS[kind].layer]; return l.on && l.opacity > 0.005; };
+    function applyDisplay() {
+      for (const [k, v] of Object.entries(BODY_KINDS)) {
+        const o = display.layers[v.layer].opacity, mat = bodyMats[k], see = o < 0.995;
+        if (mat.transparent !== see) mat.needsUpdate = true;
+        mat.transparent = see; mat.opacity = o; mat.depthWrite = !see;
+        bodyGroups[k].visible = layerShown(k);
+      }
+      if (state.selected && state.mode === 'body' && !layerShown(state.selected.userData.kind)) select(null);
+    }
+
+    // ---------------------------------------------------------------- データ
+    let atlas, muscleIndex, nervesIdx, nerveBin, nerveMaster, innervation, names, attachLines, tapScenes;
+    const chunkCache = new Map(); let partByName = new Map();
+    // 筋のメッシュ名 → その部品を含む筋のID(1つの部品が複数の筋に属することがある。例: 半棘筋)
+    const partMuscles = new Map(); const muscleById = new Map();
+    const state = { mode: null, id: null, side: 'right', reduceMotion: false, scale: 1, selected: null, center: new THREE.Vector3(0, 1, 0), distance: 1,
+                    insetTop: 0, insetBottom: 0, marginLeft: 8, marginRight: 8, labels: false, home: null, homeView: 'front' };
+    // 見出しと情報パネルで隠れる分だけ、描画の中心を上下にずらす(モデルが見えている範囲の中央に来る)
+    function applyInsets() {
+      const W = innerWidth, H = innerHeight;
+      camera.aspect = W / H;
+      camera.setViewOffset(W, H, 0, (state.insetBottom - state.insetTop) / 2, W, H);
+      camera.updateProjectionMatrix();
+    }
+    const visibleFraction = () => Math.max(0.35, (innerHeight - state.insetTop - state.insetBottom) / innerHeight);
+
+    async function jget(u) { const r = await fetch(u); if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); }
+    async function init() {
+      const t0 = performance.now();
+      [atlas, muscleIndex, nervesIdx, nerveMaster, innervation, names, attachLines] = await Promise.all([
+        jget('/models/atlas.json'), jget('/muscle_mesh_index.json'), jget('/nerves.json'), jget('/nerve_master.json'),
+        jget('/muscle_innervation_map.json'), jget('/structure_names_ja.json'), jget('/attachment_lines.json')]);
+      // 3D筋タップの場面(tools/build_tap_scenes.py で前もって計算)。無ければ出題のたびにその場で計算する
+      tapScenes = await jget('/tap_scenes.json').catch(() => null);
+      nerveBin = await (await fetch('/nerves.bin')).arrayBuffer();
+      // 公開基準: リリース版では、未確認(draft)の神経の3Dを出さない(アプリ側が STUDIO_HIDE_DRAFT を設定する)
+      if (window.STUDIO_HIDE_DRAFT) {
+        const ok = new Set(nerveMaster.nerves.filter(n => n.review_status !== 'draft').map(n => n.id));
+        nervesIdx.parts = nervesIdx.parts.filter(p => ok.has(p.nerve_id));
+      }
+      // 名前は完全一致で引く(アトラスには大文字小文字だけ違う別メッシュがある。例: 肋間筋の右 external… と左 External…)。無ければ小文字で引く
+      atlas.parts.forEach(p => { partByName.set(p.name, p); if (!partByName.has(p.name.toLowerCase())) partByName.set(p.name.toLowerCase(), p); });
+      for (const mi of muscleIndex.muscles) {
+        muscleById.set(mi.id, mi);
+        for (const n of [...(mi.parts_right || []), ...(mi.parts_left || [])]) {
+          const ids = partMuscles.get(n) || []; if (!ids.includes(mi.id)) ids.push(mi.id); partMuscles.set(n, ids);
+        }
+      }
+      post({ type: 'ready', ms: Math.round(performance.now() - t0) });
+      if (window._pending) { const p = window._pending; window._pending = null; studio.setMode(p.mode, p.id); }
+    }
+    async function chunk(i) {
+      if (!chunkCache.has(i)) chunkCache.set(i, fetch(atlas.chunks[i].url).then(r => r.arrayBuffer()));
+      return chunkCache.get(i);
+    }
+    async function atlasMesh(part, mat, kind) {
+      const buf = await chunk(part.chunk);
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(buf, part.positions, part.vertexCount * 3), 3));
+      g.setAttribute('normal', new THREE.BufferAttribute(new Int16Array(buf, part.normals, part.vertexCount * 3), 3, true));
+      g.setIndex(new THREE.BufferAttribute(new Uint32Array(buf, part.indices, part.indexCount), 1));
+      const m = new THREE.Mesh(g, mat);
+      m.userData = { key: part.name.toLowerCase(), name: part.name, kind, baseMat: mat };
+      return m;
+    }
+    function nerveMesh(part, mat) {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(nerveBin, part.positions, part.vertexCount * 3), 3));
+      g.setIndex(new THREE.BufferAttribute(new Uint16Array(nerveBin, part.indices, part.indexCount), 1));
+      g.computeVertexNormals();
+      const m = new THREE.Mesh(g, mat);
+      m.userData = { key: `nerve:${part.id}`.toLowerCase(), kind: 'nerve', baseMat: mat, nerveId: part.nerve_id };
+      return m;
+    }
+    function clearAll() {
+      const drop = (g) => { while (g.children.length) { const o = g.children[0]; o.geometry.dispose(); o.dispose?.(); g.remove(o); } };
+      for (const g of Object.values(layers)) if (g !== layers.body) drop(g);
+      Object.values(bodyGroups).forEach(drop);
+      document.getElementById('cross').style.display = 'none';
+      select(null);
+      clearTags(); state.revealed = false; state.boneSel = null; state.focusId = null;
+    }
+    const partOf = (n) => partByName.get(n) || partByName.get(n.toLowerCase());
+    // 骨か。アトラスでは一部の筋・腱(前脛骨筋・肩甲下筋・腸脛靭帯など)が骨格系に入っているため、名前の種類で判定する
+    const isBone = (p) => p.system === 'skeletal' && (names[p.name.toLowerCase()]?.kind ?? 'bone') === 'bone';
+    const sides = () => state.side === 'both' ? ['right', 'left'] : [state.side];
+    const nameOf = (key) => names[key]?.ja || key.replace(/^nerve:/, '');
+
+    // ---------------------------------------------------------------- モード
+    async function loadMuscle(id) {
+      const mi = muscleIndex.muscles.find(m => m.id === id);
+      if (!mi) throw new Error('muscle not found: ' + id);
+      const box = new THREE.Box3();
+      for (const s of sides()) {
+        for (const n of (s === 'right' ? mi.parts_right : mi.parts_left) || []) {
+          const p = partOf(n); if (!p) continue;
+          const m = await atlasMesh(p, mats.muscle, 'muscle'); layers.muscles.add(m); box.expandByObject(m);
+        }
+        for (const n of (s === 'right' ? mi.bones_right : mi.bones_left) || []) {
+          const p = partOf(n); if (!p) continue;
+          const m = await atlasMesh(p, mats.boneGhost, 'bone'); layers.bones.add(m);
+          if (!mi.parts_right?.length) box.expandByObject(m);   // 筋の3Dモデルが無い筋は骨で枠を決める
+        }
+      }
+      if (box.isEmpty()) layers.bones.children.forEach(m => box.expandByObject(m));
+      return { box, parts: layers.muscles.children.length };
+    }
+
+    // ---------------------------------------------------------------- 付着クイズ: 筋は出さず、起始の骨・停止の骨と、筋の走行をなぞる点線だけを描く
+    const dotGeo = new THREE.SphereGeometry(1, 10, 8);
+    // 折れ線(起始→停止。筋のメッシュの上をたどった走行)に沿って、等間隔に点を置く
+    function dottedPath(points, r) {
+      const P = points.map(q => new THREE.Vector3(...q));
+      const seg = P.slice(1).map((q, i) => q.distanceTo(P[i])), len = seg.reduce((t, x) => t + x, 0);
+      const n = Math.max(5, Math.round(len / (r * 3.2)));
+      const dots = new THREE.InstancedMesh(dotGeo, mats.dot, n + 1), m = new THREE.Matrix4();
+      for (let k = 0, i = 0, done = 0; k <= n; k++) {
+        const s = len * k / n;
+        while (i < seg.length - 1 && done + seg[i] < s) done += seg[i++];
+        const p = P[i].clone().lerp(P[i + 1], seg[i] > 0 ? Math.min(1, (s - done) / seg[i]) : 0);
+        dots.setMatrixAt(k, m.compose(p, new THREE.Quaternion(), new THREE.Vector3(r, r, r)));
+      }
+      dots.userData = { kind: 'line', baseMat: mats.dot }; dots.renderOrder = 10;
+      const end = (p, mat) => { const e = new THREE.Mesh(dotGeo, mat); e.position.copy(p); e.scale.setScalar(r * 2.4); e.renderOrder = 11; e.userData = { kind: 'line', baseMat: mat }; return e; };
+      layers.lines.add(dots, end(P[0], mats.originDot), end(P[P.length - 1], mats.insertionDot));
+    }
+    async function loadAttach(id) {
+      const rec = attachLines.muscles[id];
+      if (!rec) throw new Error('attachment lines not found: ' + id);
+      const box = new THREE.Box3();
+      for (const s of sides()) {
+        const r = rec[s], shown = new Set();
+        for (const [list, mat] of [[r.origin_bones, mats.originBone], [r.insertion_bones, mats.insertionBone]]) {
+          for (const n of list) {
+            if (shown.has(n)) continue; shown.add(n);   // 起始にも停止にもある骨は、起始の色で1回だけ
+            const p = partOf(n); if (!p) continue;
+            const mesh = await atlasMesh(p, mat, 'bone'); layers.bones.add(mesh); box.expandByObject(mesh);
+          }
+        }
+        const pts = r.lines.flat().map(q => new THREE.Vector3(...q));
+        const span = new THREE.Box3().setFromPoints(pts).getSize(new THREE.Vector3()).length();
+        const rad = Math.min(0.0032, Math.max(0.0012, span * 0.012));
+        // 走行(paths)が無い古いデータは、起始と停止を直線で結ぶ
+        (r.paths || r.lines).forEach(p => { dottedPath(p, rad); p.forEach(q => box.expandByPoint(new THREE.Vector3(...q))); });
+        // 付着点が骨の後ろ側にある筋(背部の筋など)は、後ろから見た視点で始める
+        const c = box.getCenter(new THREE.Vector3()), z = pts.reduce((t, q) => t + q.z, 0) / pts.length;
+        if (z < c.z - 0.005) state.homeView = 'back';
+      }
+      // 向きが分かるよう、近くの骨(2cm以内)を薄く出す
+      for (const p of atlas.parts) {
+        if (isBone(p) && !/tooth|gingiva|intervertebral/i.test(p.name) && !layers.bones.children.some(m => m.userData.key === p.name.toLowerCase()) && near(box, p.bounds, 0.02))
+          layers.context.add(await atlasMesh(p, mats.boneGhost, 'bone'));
+      }
+      return { box, parts: layers.lines.children.length };
+    }
+
+    function descendants(id) { return [id, ...nerveMaster.nerves.filter(n => n.parent === id).flatMap(n => descendants(n.id))]; }
+    // 箱(Box3)と部品の範囲(bounds)が、余白 pad(m) 込みで重なるか
+    const near = (box, b, pad) => b && b[0][0] <= box.max.x + pad && b[1][0] >= box.min.x - pad && b[0][1] <= box.max.y + pad
+      && b[1][1] >= box.min.y - pad && b[0][2] <= box.max.z + pad && b[1][2] >= box.min.z - pad;
+    async function loadNerve(id, withMuscles = true) {
+      const ids = new Set(descendants(id)); const box = new THREE.Box3();
+      const scs = new Set(sides().map(s => s === 'right' ? 'r' : 'l')); scs.add('c');   // 正中の神経(馬尾など)は左右どちらでも出す
+      const mine = nervesIdx.parts.filter(p => scs.has(p.side) && ids.has(p.nerve_id));
+      for (const p of mine) { const m = nerveMesh(p, p.nerve_id === id ? mats.nerve : mats.branch); layers.nerves.add(m); box.expandByObject(m); }
+      // 周りの神経は、選んだ神経の近く(4cm以内)だけ薄く出す
+      for (const p of nervesIdx.parts) if (scs.has(p.side) && !ids.has(p.nerve_id) && near(box, p.bounds, 0.04)) layers.context.add(nerveMesh(p, mats.context));
+      // 骨は、選んだ神経の近く(3cm以内)のものを出す(頭・上肢・体幹・下肢のどこでも同じ規則)
+      if (!box.isEmpty()) for (const p of atlas.parts) {
+        if (isBone(p) && !/tooth|gingiva/i.test(p.name) && near(box, p.bounds, 0.03)) layers.bones.add(await atlasMesh(p, mats.boneGhost, 'bone'));
+      }
+      for (const s of (withMuscles ? sides() : [])) {
+        const seen = new Set();
+        for (const e of innervation.entries) {
+          if (!(ids.has(e.nerve_id) || (e.branch && ids.has(e.branch))) || seen.has(e.muscle_id)) continue;
+          seen.add(e.muscle_id);
+          const mi = muscleIndex.muscles.find(m => m.id === e.muscle_id);
+          for (const n of (mi ? (s === 'right' ? mi.parts_right : mi.parts_left) : []) || []) {
+            const p = partOf(n); if (p) { const m = await atlasMesh(p, mats.muscleSoft, 'muscle'); m.userData.muscle = e.muscle_id; layers.muscles.add(m); }
+          }
+        }
+      }
+      return { box, parts: layers.nerves.children.length };
+    }
+    // 全身で出す構造の種類。臓器・靱帯などは出さない(null)
+    function bodyKind(p) {
+      const info = names[p.name.toLowerCase()] || {};
+      if (/gingiva|tooth|intervertebral/i.test(p.name)) return null;
+      if (p.system === 'integumentary') return 'skin';
+      if (p.system === 'skeletal') return info.kind === 'muscle' || info.kind === 'tendon' ? 'muscle' : 'bone';
+      if (p.system === 'muscular') return 'muscle';
+      if (p.system === 'arterial') return 'artery';
+      if (p.system === 'venous') return 'vein';
+      if (p.system === 'connective') {
+        if (info.kind === 'muscle') return 'muscle';
+        if (info.kind === 'fascia' || /fascia|aponeurosis|septum|retinaculum|iliotibial/i.test(p.name)) return 'fascia';
+      }
+      return null;   // 神経は nerves.json(神経の詳細画面と同じ形)を使う
+    }
+    function addBody(kind, mesh, name) {
+      mesh.userData.kind = kind; mesh.userData.label = name; mesh.userData.baseMat = bodyMats[kind]; mesh.material = bodyMats[kind];
+      mesh.renderOrder = kind === 'skin' ? 3 : kind === 'fascia' ? 2 : 0;
+      mesh.geometry.computeBoundingSphere();
+      bodyGroups[kind].add(mesh);
+    }
+    async function loadBody() {
+      const box = new THREE.Box3(), list = atlas.parts.map(p => [p, bodyKind(p)]).filter(e => e[1]);
+      let done = 0;
+      for (const [p, kind] of list) {
+        const m = await atlasMesh(p, bodyMats[kind], kind);
+        // 「右大腿動脈（右）」のように左右が二重になる名前は、後ろの（右）だけにする
+        addBody(kind, m, nameOf(m.userData.key).replace(/^[右左](?=.*（[右左]）$)/, ''));
+        if (kind === 'bone' || kind === 'skin') box.expandByObject(m);
+        if (++done % 80 === 0) post({ type: 'progress', value: done / list.length });
+      }
+      for (const p of nervesIdx.parts) {
+        const m = nerveMesh(p, bodyMats.nerve), n = names[m.userData.key]?.ja || p.name_ja;
+        addBody('nerve', m, p.side === 'r' ? `${n.replace(/（右）$/, '')}（右）` : p.side === 'l' ? `${n.replace(/（左）$/, '')}（左）` : n);
+      }
+      applyDisplay();
+      return { box, parts: done };
+    }
+
+    // ---------------------------------------------------------------- 全身: 画面の中央にある構造
+    // 中央の円の中に、構造の頂点が覆っているマス目の数(中央ほど重い)と手前にある度合いで順位を付ける
+    const GRID = 7;
+    const screenCenter = () => ({ x: innerWidth / 2, y: (innerHeight + state.insetTop - state.insetBottom) / 2 });
+    let centerHits = new Map(), centerTimer = null;
+    function scheduleCenter() { if (state.mode !== 'body' || state.loading) return; clearTimeout(centerTimer); centerTimer = setTimeout(updateCenter, 220); }
+    function updateCenter() {
+      if (state.mode !== 'body' || state.loading) return;
+      camera.updateMatrixWorld();
+      const c = screenCenter(), W = innerWidth, H = innerHeight;
+      const R = Math.max(30, Math.min(H - state.insetTop - state.insetBottom, W) * 0.09);
+      const e = new THREE.Matrix4().multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse).elements;
+      const scale = (H / 2) / Math.tan(camera.fov * Math.PI / 360);
+      const cells = new Uint8Array(GRID * GRID);
+      centerHits = new Map();
+      const found = {};
+      for (const kind of LABEL_KINDS) {
+        found[kind] = [];
+        if (!layerShown(kind)) continue;
+        for (const m of bodyGroups[kind].children) {
+          const s = m.geometry.boundingSphere, p = s.center.clone().project(camera);
+          const rpx = s.radius / Math.max(0.01, camera.position.distanceTo(s.center) - s.radius) * scale;
+          if (Math.hypot((p.x * .5 + .5) * W - c.x, (-p.y * .5 + .5) * H - c.y) > R + rpx) continue;
+          const a = m.geometry.attributes.position.array;
+          cells.fill(0);
+          let score = 0, depth = Infinity, best = Infinity, at = -1;
+          for (let i = 0; i < a.length; i += 3) {
+            const x = a[i], y = a[i + 1], z = a[i + 2], w = e[3] * x + e[7] * y + e[11] * z + e[15];
+            if (w <= 0) continue;
+            const dx = ((e[0] * x + e[4] * y + e[8] * z + e[12]) / w * .5 + .5) * W - c.x;
+            const dy = (-(e[1] * x + e[5] * y + e[9] * z + e[13]) / w * .5 + .5) * H - c.y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 >= R * R) continue;
+            const d = Math.sqrt(d2), cell = Math.floor((dy + R) / (2 * R) * GRID) * GRID + Math.floor((dx + R) / (2 * R) * GRID);
+            if (!cells[cell]) { cells[cell] = 1; score += 1.2 - d / R; }
+            if (w < depth) depth = w;
+            if (d2 < best) { best = d2; at = i; }
+          }
+          if (at < 0) continue;
+          const hit = { m, score, depth, point: new THREE.Vector3(a[at], a[at + 1], a[at + 2]) };
+          found[kind].push(hit);
+        }
+        // 手前にあるものを上にする(奥に 10cm 下がるごとに点を約 4 割にする)。奥のものも一覧には残る
+        const front = Math.min(...found[kind].map(h => h.depth));
+        found[kind].forEach(h => { h.score *= Math.exp(-(h.depth - front) / 0.11); });
+        found[kind].sort((x, y) => y.score - x.score || x.depth - y.depth);
+        // 同じ名前の部品(枝分かれした神経など)は1つにまとめる
+        const seen = new Set();
+        found[kind] = found[kind].filter(h => !seen.has(h.m.userData.label) && seen.add(h.m.userData.label)).slice(0, 20);
+        found[kind].forEach(h => centerHits.set(h.m.userData.key, h));
+      }
+      clearTags();
+      if (display.labels.on) for (const kind of LABEL_KINDS) {
+        if (!display.labels[kind]) continue;
+        for (const h of found[kind].slice(0, 3)) { const at = labelPoint(h.m, e); addTag('name k-' + kind, h.m.userData.label, new THREE.Box3(at, at), 'name'); }
+      }
+      const cross = document.getElementById('cross');
+      cross.style.display = 'block'; cross.style.left = `${c.x}px`; cross.style.top = `${c.y}px`;
+      post({ type: 'center', lists: Object.fromEntries(LABEL_KINDS.map(k => [k, found[k].map(h => ({ key: h.m.userData.key, name: h.m.userData.label }))])) });
+    }
+    // 名前の札を付ける位置: 画面に映っている部分の真ん中に最も近い、構造上の点(札が中央の1か所に重ならない)
+    function labelPoint(mesh, e) {
+      const a = mesh.geometry.attributes.position.array, pts = [];
+      let sx = 0, sy = 0;
+      for (let i = 0; i < a.length; i += 3) {
+        const x = a[i], y = a[i + 1], z = a[i + 2], w = e[3] * x + e[7] * y + e[11] * z + e[15];
+        if (w <= 0) continue;
+        const nx = (e[0] * x + e[4] * y + e[8] * z + e[12]) / w, ny = (e[1] * x + e[5] * y + e[9] * z + e[13]) / w;
+        if (Math.abs(nx) > 1 || Math.abs(ny) > 1) continue;
+        pts.push([nx, ny, i]); sx += nx; sy += ny;
+      }
+      let best = Infinity, at = 0;
+      for (const [nx, ny, i] of pts) { const d = (nx - sx / pts.length) ** 2 + (ny - sy / pts.length) ** 2; if (d < best) { best = d; at = i; } }
+      return new THREE.Vector3(a[at], a[at + 1], a[at + 2]);
+    }
+    controls.addEventListener('change', scheduleCenter);
+
+    // ---------------------------------------------------------------- 筋の色分けと、個別表示の名前札
+    // 2つ以上の筋(または1つの筋の2つ以上の部分)が出ているときは色を分けて、境界を見えるようにする。金(神経)と青(選択)は使わない
+    const PALETTE = [0xdc2626, 0x0f9d8a, 0x7c3aed, 0xea6a0c, 0x2f9e44, 0xd6336c, 0x0b7fab, 0x8d5524, 0x74940f, 0x9c36b5];
+    const TENDON_COLOR = 0xd9cdb8;
+    // 1つの筋を作る部品の日本語名(部品の英語名から左右を除いたもの)
+    const PART_JA = {
+      'Clavicular head of pectoralis major muscle': '鎖骨部', 'Sternocostal head of pectoralis major muscle': '胸肋部',
+      'Levatores breves costarum': '短肋骨挙筋', 'Levatores longi costarum': '長肋骨挙筋',
+      'Ascending part of trapezius muscle': '上行部', 'Descending part of trapezius muscle': '下行部', 'Transverse part of trapezius muscle': '横行部',
+      'Splenius capitis muscle': '頭板状筋', 'Splenius colli muscle': '頚板状筋',
+      'Iliocostalis colli muscle': '頚腸肋筋', 'Iliocostalis lumborum muscle': '腰腸肋筋', 'Iliocostalis thoracis muscle': '胸腸肋筋',
+      'Longissimus capitis muscle': '頭最長筋', 'Longissimus colli muscle': '頚最長筋', 'Longissimus thoracis muscle': '胸最長筋',
+      'Spinalis capitis muscle': '頭棘筋', 'Spinalis colli muscle': '頚棘筋', 'Spinalis thoracis muscle': '胸棘筋',
+      'Semispinalis colli muscle': '頚半棘筋', 'Semispinalis thoracis muscle': '胸半棘筋',
+      'Multifidus colli muscle': '頚多裂筋', 'Multifidus thoracis muscle': '胸多裂筋', 'Multifidus lumborum muscle': '腰多裂筋',
+      'Acromial part of deltoid muscle': '肩峰部', 'Clavicular part of deltoid muscle': '鎖骨部', 'Scapular spinal part of deltoid muscle': '肩甲棘部',
+      'Long head of biceps brachii': '長頭', 'Short head of biceps brachii': '短頭',
+      'Lateral head of triceps brachii': '外側頭', 'Long head of triceps brachii': '長頭', 'Medial head of triceps brachii': '内側頭',
+      'Superficial head of pronator teres': '上腕頭(浅頭)', 'Deep head of pronator teres': '尺骨頭(深頭)',
+      'Humero-ulnar head of flexor digitorum superficialis': '上腕尺骨頭', 'Radial head of flexor digitorum superficialis': '橈骨頭',
+      'Humeral head of flexor carpi ulnaris': '上腕頭', 'Ulnar head of flexor carpi ulnaris': '尺骨頭',
+      'Humeral head of extensor carpi ulnaris': '上腕頭', 'Ulnar head of extensor carpi ulnaris': '尺骨頭',
+      'Superficial head of flexor pollicis brevis': '浅頭', 'Deep head of flexor pollicis brevis': '深頭',
+      'Oblique head of adductor pollicis': '斜頭', 'Transverse head of adductor pollicis': '横頭',
+      'Tensor fasciae latae': '大腿筋膜張筋', 'Iliotibial tract': '腸脛靱帯', 'Soleus muscle': 'ヒラメ筋', 'Calcaneal tendon': '踵骨腱',
+      'Extensor digitorum brevis': '短趾伸筋', 'Extensor hallucis brevis': '短母趾伸筋',
+      'Orbital part of orbicularis oculi': '眼窩部', 'Palpebral part of orbicularis oculi': '眼瞼部',
+      'Superficial part of masseter': '浅部', 'Deep part of masseter': '深部',
+      'Superior head of lateral pterygoid muscle': '上頭', 'Inferior head of lateral pterygoid muscle': '下頭',
+      'Anterior belly of digastric muscle': '前腹', 'Posterior belly of digastric muscle': '後腹', 'Intermediate tendon of digastric muscle': '中間腱' };
+    const colorMats = new Map();
+    function colorMat(color, soft) {
+      const k = `${color}:${soft}`;
+      if (!colorMats.has(k)) colorMats.set(k, new THREE.MeshStandardMaterial({ color, roughness: .5, metalness: .03, side: THREE.DoubleSide,
+        ...(soft ? { transparent: true, opacity: .6 } : {}) }));   // 薄い筋も奥行きは書く(手前の筋の色が混ざらず、境界が分かる)
+      return colorMats.get(k);
+    }
+    const baseName = (m) => m.userData.name.replace(/\.[rl]$/, '');
+    // meshes を groupOf で分けて色を付ける。戻り値: [{ key, color, meshes }](上にあるものから順)。分けるものが無ければ色は変えない
+    function colorize(meshes, groupOf) {
+      const groups = new Map();
+      for (const m of meshes) { const k = groupOf(m); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(m); }
+      const list = [...groups].map(([key, ms]) => { const box = new THREE.Box3(); ms.forEach(m => box.expandByObject(m)); return { key, meshes: ms, box, y: (box.min.y + box.max.y) / 2 }; })
+        .sort((a, b) => b.y - a.y);
+      let n = 0;
+      for (const g of list) {
+        const tendon = /tendon|tract/i.test(g.meshes[0].userData.name) && list.length > 1;
+        g.color = tendon ? TENDON_COLOR : PALETTE[n++ % PALETTE.length];
+        if (list.length < 2) continue;
+        for (const m of g.meshes) {
+          const mat = colorMat(g.color, m.userData.baseMat === mats.muscleSoft);
+          m.userData.baseMat = mat; if (m !== state.selected) m.material = mat;
+        }
+      }
+      return list;
+    }
+    const hex = (c) => '#' + c.toString(16).padStart(6, '0');
+    // 点の集まりのうち、重心に最も近い点(名前の札の引き出し先)
+    function anchorOf(meshes) {
+      const big = meshes.reduce((a, b) => a.geometry.attributes.position.count >= b.geometry.attributes.position.count ? a : b);
+      const a = big.geometry.attributes.position, c = new THREE.Box3().setFromObject(big).getCenter(new THREE.Vector3()), v = new THREE.Vector3();
+      let best = Infinity; const at = c.clone();
+      for (let i = 0; i < a.count; i++) { const d = v.fromBufferAttribute(a, i).distanceToSquared(c); if (d < best) { best = d; at.copy(v); } }
+      return at;
+    }
+    function tagAt(name, meshes, color) {
+      const at = anchorOf(meshes);
+      addTag('name', name, new THREE.Box3(at, at), 'name');
+      if (color !== undefined) tags[tags.length - 1].el.style.background = hex(color);
+    }
+    // 筋・神経を1つ出す画面: 色分けと、画面に添える色の凡例
+    let detailGroups = [], detailNerve = false;
+    function colorDetail() {
+      detailNerve = state.mode === 'nerve';
+      detailGroups = colorize(layers.muscles.children, detailNerve ? (m) => m.userData.muscle : baseName);
+      const nameOfGroup = (g) => detailNerve ? nameOfMuscle(g.key) : (detailGroups.length > 1 ? (PART_JA[g.key] || nameOf(g.meshes[0].userData.key)) : nameOfMuscle(state.id));
+      detailGroups.forEach(g => { g.name = nameOfGroup(g); });
+      post({ type: 'legend', items: detailGroups.length > 1 ? detailGroups.map(g => ({ name: g.name, color: hex(g.color) })) : [] });
+    }
+    function tagDetail() {
+      if (state.mode !== 'muscle' && state.mode !== 'nerve') return;
+      clearTags();
+      if (!state.labels) return;
+      detailGroups.forEach(g => tagAt(g.name, g.meshes, detailGroups.length > 1 ? g.color : 0x9f2f2b));
+      const group = (meshes, label) => meshes.reduce((map, m) => { const k = label(m); if (!map.has(k)) map.set(k, []); map.get(k).push(m); return map; }, new Map());
+      if (state.mode === 'nerve') group(layers.nerves.children, m => nerveMaster.nerves.find(n => n.id === m.userData.nerveId)?.name_ja || nameOf(m.userData.key))
+        .forEach((ms, name) => tagAt(name, ms, 0x8a6400));
+      // 筋の画面: 付着する骨の名前(左右と番号をまとめる)
+      else group(layers.bones.children, m => nameOf(m.userData.key).replace(/^[右左]|（[右左]）$/g, '').replace(/^第\d+(?=肋|中手|中足)/, '').replace(/^第\d+(頚|胸|腰)椎$/, '$1椎'))
+        .forEach((ms, name) => tagAt(name, ms.slice(0, 1), 0x6b6254));
+    }
+
+    // ---------------------------------------------------------------- 筋タップクイズ・答え合わせ
+    // 筋(ID)のメッシュを layers.muscles に足す。同じ部品は1回だけ読み、属する筋のIDをすべて持たせる。戻り値は足した筋の範囲
+    async function addMuscles(ids, mat, alive) {
+      const list = [];
+      for (const id of ids) for (const s of sides()) list.push(...(muscleById.get(id)?.[s === 'right' ? 'parts_right' : 'parts_left'] || []));
+      return addParts(list, mat, alive);
+    }
+    // 筋の部品(メッシュ名)を layers.muscles に足す。戻り値は足した部品の範囲
+    async function addParts(list, mat, alive) {   // alive: 読み込み中に別の内容へ切り替わったら false を返す関数
+      const box = new THREE.Box3(), token = loadToken;   // 読み込み中に別の表示へ切り替わったら、新しい画面に足さない
+      const have = new Map(layers.muscles.children.map(m => [m.userData.part, m]));
+      for (const n of list) {
+        let m = have.get(n);
+        if (!m) {
+          const p = partOf(n); if (!p) continue;
+          m = await atlasMesh(p, mat, 'muscle'); if (token !== loadToken || (alive && !alive())) return box;
+          m.userData.part = n; m.userData.muscleIds = partMuscles.get(n) || [];
+          layers.muscles.add(m); have.set(n, m);
+        }
+        box.expandByObject(m);
+      }
+      return box;
+    }
+    const nameOfMuscle = (id) => muscleById.get(id)?.cleanName || '';
+    const ownsTarget = (m) => (m.userData.muscleIds || []).includes(state.id);
+    // 2つの箱の隙間(重なっていれば0)
+    const gap = (box, b) => Math.hypot(...[0, 1, 2].map(k => Math.max(0, b[0][k] - box.max.getComponent(k), box.min.getComponent(k) - b[1][k])));
+    const viewDir = (v) => new THREE.Vector3(...({ front: [0, .05, 1], back: [0, .05, -1], side: [state.side === 'left' ? 1 : -1, .05, 0] }[v])).normalize();
+
+    // 筋タップ: 出題の筋と、その周りの筋(近い順に最大24筋)を同じ色で出す。骨は薄く出し、タップの対象にしない。
+    // 周りの筋と最初の視点は、前もって計算した場面(tap_scenes.json)を使う。無い筋(左側など)はその場で計算する
+    async function loadTap(id) {
+      const sc = tapScenes && tapScenes.side === state.side && tapScenes.muscles[id];
+      if (sc) {
+        await addParts(sc.parts, mats.muscle); state.homeView = sc.view;
+        const tbox = new THREE.Box3(); layers.muscles.children.filter(ownsTarget).forEach(m => tbox.expandByObject(m));
+        if (tbox.isEmpty()) throw new Error('muscle mesh not found: ' + id);
+        return frameTap(tbox);
+      }
+      const tbox = await addMuscles([id], mats.muscle);
+      if (tbox.isEmpty()) throw new Error('muscle mesh not found: ' + id);
+      const pad = tapPad(tbox);
+      const cands = [];
+      for (const mi of muscleIndex.muscles) {
+        if (mi.id === id) continue;
+        let d = Infinity;
+        for (const s of sides()) for (const n of (s === 'right' ? mi.parts_right : mi.parts_left) || []) {
+          const b = partOf(n)?.bounds; if (b && near(tbox, b, pad)) d = Math.min(d, gap(tbox, b));
+        }
+        if (d < Infinity) cands.push([mi.id, d]);
+      }
+      cands.sort((a, b) => a[1] - b[1]);
+      await addMuscles(cands.slice(0, 24).map(c => c[0]), mats.muscle);
+      hideOccluders();
+      return frameTap(tbox);
+    }
+    const tapPad = (tbox) => Math.min(0.05, Math.max(0.02, tbox.getSize(new THREE.Vector3()).length() * 0.25));
+    // 出題の筋の近くの骨を薄く出し、表示の枠を決める
+    async function frameTap(tbox) {
+      const pad = tapPad(tbox);
+      for (const p of atlas.parts) {
+        if (isBone(p) && !/tooth|gingiva|intervertebral/i.test(p.name) && near(tbox, p.bounds, 0.03))
+          layers.bones.add(await atlasMesh(p, mats.boneGhost, 'bone'));
+      }
+      // 出題の筋が画面の真ん中に来ると位置で答えが分かるので、枠を少しずらす(残した周りの筋の範囲からははみ出さない)
+      const all = new THREE.Box3(); layers.muscles.children.forEach(m => all.expandByObject(m));
+      const view = tbox.clone().expandByScalar(pad * 1.5)
+        .translate(new THREE.Vector3((Math.random() - .5) * pad * 1.5, (Math.random() - .5) * pad * 1.5, 0)).intersect(all);
+      return { box: view.isEmpty() ? tbox : view, parts: layers.muscles.children.length };
+    }
+    // 深い筋は、手前の筋に隠れてタップできない。正面・後面・側面のうち出題の筋がいちばん見える向きを選び、
+    // その向きで出題の筋を隠す周りの筋(調べた点の1割以上を隠すもの)を外す
+    function hideOccluders() {
+      const tgt = layers.muscles.children.filter(ownsTarget), others = layers.muscles.children.filter(m => !ownsTarget(m));
+      const pts = [];
+      const total = tgt.reduce((t, m) => t + m.geometry.attributes.position.count, 0), step = Math.max(1, Math.floor(total / 36));
+      let k = 0;
+      for (const m of tgt) { const a = m.geometry.attributes.position; for (let i = 0; i < a.count; i++, k++) if (k % step === 0) pts.push(new THREE.Vector3().fromBufferAttribute(a, i)); }
+      const r = new THREE.Raycaster(); r.far = 3;
+      let best = null;
+      for (const v of ['front', 'back', 'side']) {
+        const dir = viewDir(v), block = new Map(); let seen = 0;
+        for (const p of pts) {
+          r.set(p.clone().addScaledVector(dir, 0.002), dir);
+          const hits = new Set(r.intersectObjects(others, false).map(h => h.object));
+          if (!hits.size) seen++;
+          hits.forEach(o => block.set(o, (block.get(o) || 0) + 1));
+        }
+        if (!best || seen > best.seen) best = { v, seen, block };
+      }
+      state.homeView = best.v;
+      const drop = new Set();
+      best.block.forEach((n, o) => { if (n >= Math.max(2, pts.length * 0.1)) o.userData.muscleIds.forEach(id => drop.add(id)); });
+      for (const m of others) if (m.userData.muscleIds.some(id => drop.has(id))) { m.geometry.dispose(); layers.muscles.remove(m); }
+    }
+    // タップで選んだ筋を青にする(答えるまで名前は出さない)。アプリへは選んだ筋のIDを送る
+    function tapChoose(mesh) {
+      layers.muscles.children.forEach(m => { m.material = m.userData.baseMat; });
+      if (!mesh) { post({ type: 'tapped', muscleId: null }); return; }
+      const ids = mesh.userData.muscleIds || [];
+      const pick = ids.includes(state.id) ? state.id : ids[0];
+      layers.muscles.children.forEach(m => { if ((m.userData.muscleIds || []).includes(pick)) m.material = mats.select; });
+      post({ type: 'tapped', muscleId: pick, muscleIds: ids, name: nameOfMuscle(pick) });
+    }
+
+    // 比較: 正解の筋と選んだ筋だけを、付着する骨と一緒に出す(4択で筋を取り違えたとき)
+    async function loadCompare(ids) {
+      const box = await addMuscles(ids, mats.muscle);
+      const bones = new Set();
+      for (const id of ids) for (const s of sides()) (muscleById.get(id)?.[s === 'right' ? 'bones_right' : 'bones_left'] || []).forEach(n => bones.add(n));
+      for (const n of bones) { const p = partOf(n); if (p) layers.bones.add(await atlasMesh(p, mats.boneGhost, 'bone')); }
+      if (box.isEmpty()) layers.bones.children.forEach(m => box.expandByObject(m));
+      return { box, parts: layers.muscles.children.length };
+    }
+
+    // 答え合わせ: 正解の筋を緑、選んだ筋(誤答のとき)を橙にして名前の札を付け、両方が収まる視点にする。
+    // 筋が出ていない画面(付着クイズ)では、ここで筋を読み込む
+    const tags = [];
+    const clearTags = () => { tags.forEach(t => t.el.remove()); tags.length = 0; document.getElementById('leaders').replaceChildren(); };
+    // 札を足す。kind: reveal(答え合わせの2枚。上下に振り分ける) / name(筋名。重ならないよう下へずらす)
+    function addTag(cls, text, box, kind) {
+      if (box.max.x < box.min.x) return;
+      const el = document.createElement('div'); el.className = 'tag ' + cls; el.textContent = text; document.body.appendChild(el);
+      tags.push({ el, kind, anchor: box.getCenter(new THREE.Vector3()) });
+    }
+    async function reveal(correctId, chosenId) {
+      select(null); state.revealed = true;
+      if (chosenId === correctId) chosenId = null;
+      const token = loadToken;
+      await addMuscles([correctId, chosenId].filter(Boolean), mats.muscleSoft);
+      if (token !== loadToken) return;
+      const bc = new THREE.Box3(), bw = new THREE.Box3();
+      for (const m of layers.muscles.children) {
+        const ids = m.userData.muscleIds || [];
+        const ok = ids.includes(correctId), ng = !ok && chosenId && ids.includes(chosenId);
+        const mat = ok ? mats.correct : ng ? mats.wrong : state.mode === 'tap' ? mats.dim : m.userData.baseMat;
+        m.userData.baseMat = mat; m.material = mat;
+        if (ok) bc.expandByObject(m); if (ng) bw.expandByObject(m);
+      }
+      // 付着クイズで誤答の筋(橙)を出すときは、起始の骨(橙)と見分けられるよう骨の色を消す
+      if (state.mode === 'attach' && !bw.isEmpty()) layers.bones.children.forEach(m => { m.userData.baseMat = mats.boneGhost; m.material = mats.boneGhost; });
+      clearTags();
+      addTag('ok', '✓ 正解 ' + nameOfMuscle(correctId), bc, 'reveal');
+      if (chosenId) addTag('ng', '✕ 選択 ' + nameOfMuscle(chosenId), bw, 'reveal');
+      const box = bc.clone().union(bw);
+      if (state.mode === 'attach' && state.home) box.union(state.home);   // 付着クイズは骨と点線も収める
+      if (!box.isEmpty()) { state.home = box.clone(); frame(box); }
+      post({ type: 'revealed', correct: !bc.isEmpty(), chosen: !bw.isEmpty() });
+    }
+
+    // ---------------------------------------------------------------- 学ぶ: ガイド学習・層めくり
+    // sp: { key, all: 場面で使う筋, show: 表示する筋, focus: 強調する筋, dimOthers, labels, tapNames, view, frame: 'focus' | 'show' }
+    async function loadScene() {
+      const sp = state.sceneSpec;
+      const box = await addMuscles(sp.all, mats.muscle);
+      if (box.isEmpty()) throw new Error('scene muscles not found: ' + sp.key);
+      // 向きが分かるよう、近くの骨を薄く出す
+      for (const p of atlas.parts)
+        if (isBone(p) && !/tooth|gingiva|intervertebral/i.test(p.name) && near(box, p.bounds, 0.02)) layers.bones.add(await atlasMesh(p, mats.boneGhost, 'bone'));
+      return { box, parts: layers.muscles.children.length };
+    }
+    function applyScene(sp) {
+      select(null); clearTags();
+      const show = new Set(sp.show || sp.all), focus = new Set(sp.focus || []);
+      const fbox = new THREE.Box3(), sbox = new THREE.Box3(), each = new Map();
+      for (const m of layers.muscles.children) {
+        const ids = m.userData.muscleIds || [];
+        m.visible = ids.some(i => show.has(i));
+        if (!m.visible) continue;
+        const f = ids.find(i => focus.has(i));
+        const mat = f || !sp.dimOthers ? mats.muscle : mats.dim;
+        m.userData.baseMat = mat; m.material = mat;
+        sbox.expandByObject(m);
+        if (f) { fbox.expandByObject(m); if (!each.has(f)) each.set(f, new THREE.Box3()); each.get(f).expandByObject(m); }
+      }
+      // 強調する筋(薄くしない筋)が2つ以上あれば色を分ける。名前の札も同じ色にする
+      const colored = colorize(layers.muscles.children.filter(m => m.visible && m.userData.baseMat !== mats.dim), m => (m.userData.muscleIds || []).find(i => focus.has(i)) || (m.userData.muscleIds || [])[0]);
+      if (sp.labels) each.forEach((b, id) => {
+        addTag('name', nameOfMuscle(id), b, 'name');
+        const g = colored.length > 1 && colored.find(c => c.key === id); if (g && !b.isEmpty()) tags[tags.length - 1].el.style.background = hex(g.color);
+      });
+      state.sceneTapNames = sp.tapNames !== false;
+      if (sp.view) state.homeView = sp.view;
+      const box = sp.frame === 'show' || fbox.isEmpty() ? sbox : fbox;
+      if (!box.isEmpty()) { state.home = box.clone(); frame(box); }
+      post({ type: 'scene', key: sp.key });
+    }
+
+    // ---------------------------------------------------------------- 学ぶ: 神経マップ
+    // sp: { key, nerve, main: 主に支配する筋, partial: 一部を支配する筋, view }。支配の対応はアプリ(照合状態で絞った後)が渡す
+    async function loadNerveMap() {
+      const sp = state.nerveSpec;
+      const r = await loadNerve(sp.nerve, false);
+      // 周りの神経(灰色)は出さず、選んだ神経と枝を筋の手前に描く
+      while (layers.context.children.length) { const o = layers.context.children[0]; o.geometry.dispose(); layers.context.remove(o); }
+      for (const m of layers.nerves.children) {
+        const top = m.userData.baseMat === mats.nerve ? mats.nerveTop : mats.branchTop;
+        m.material = top; m.userData.baseMat = top; m.renderOrder = 5;
+      }
+      const box = r.box.clone();
+      box.union(await addMuscles(sp.main, mats.muscle));
+      box.union(await addMuscles(sp.partial, mats.muscleSoft));
+      // 支配筋が骨より後ろ側にあれば(橈骨神経・坐骨神経など)、後ろから見た視点で始める
+      if (sp.view) state.homeView = sp.view;
+      else {
+        const bb = new THREE.Box3(); layers.bones.children.forEach(m => bb.expandByObject(m));
+        const zs = layers.muscles.children.map(m => new THREE.Box3().setFromObject(m).getCenter(new THREE.Vector3()).z);
+        const mz = zs.length ? zs.reduce((t, z) => t + z, 0) / zs.length : 0;
+        state.homeView = !bb.isEmpty() && zs.length && mz < bb.getCenter(new THREE.Vector3()).z - 0.005 ? 'back' : 'front';
+      }
+      return { box, parts: layers.muscles.children.length };
+    }
+
+    // ---------------------------------------------------------------- 学ぶ: 付着マップ
+    // sp: { key, bones: 部位の骨(メッシュ名), view }。骨をタップするとアプリへ知らせ、アプリがその骨につく筋を渡す
+    async function loadBoneMap() {
+      const sp = state.boneSpec, box = new THREE.Box3(), mine = new Set(sp.bones);
+      for (const n of sp.bones) { const p = partOf(n); if (!p) continue; const m = await atlasMesh(p, mats.boneSolid, 'bone'); layers.bones.add(m); box.expandByObject(m); }
+      // 部位の外の骨は、向きが分かるよう薄く出す(タップの対象にしない)
+      for (const p of atlas.parts)
+        if (isBone(p) && !mine.has(p.name) && !/tooth|gingiva|intervertebral/i.test(p.name) && near(box, p.bounds, 0)) layers.context.add(await atlasMesh(p, mats.boneGhost, 'bone'));
+      state.homeView = sp.view || 'front'; state.regionHome = box.clone();
+      return { box, parts: layers.bones.children.length };
+    }
+    function chooseBone(mesh) {
+      select(null);
+      if (state.boneSel) state.boneSel.material = state.boneSel.userData.baseMat;
+      state.boneSel = mesh; mesh.material = mats.highlight;
+      post({ type: 'boneTapped', bone: mesh.userData.name, name: nameOf(mesh.userData.key) });
+    }
+    // items: [{ id, role: 'origin' | 'insertion' }]。骨を強調し、起始の筋を橙・停止の筋を青緑で出す
+    let attachTok = 0;
+    async function showBoneAttachments(bone, items) {
+      const tok = ++attachTok, alive = () => tok === attachTok;
+      const mesh = layers.bones.children.find(m => m.userData.name === bone);
+      // 骨を選び直すとき(bone が空): 強調と筋を消し、部位全体の視点に戻す
+      if (!mesh && state.boneSel) { state.boneSel.material = state.boneSel.userData.baseMat; state.boneSel = null; }
+      if (mesh && state.boneSel !== mesh) { if (state.boneSel) state.boneSel.material = state.boneSel.userData.baseMat; state.boneSel = mesh; mesh.material = mats.highlight; }
+      select(null); clearTags(); state.focusId = null;
+      while (layers.muscles.children.length) { const o = layers.muscles.children[0]; o.geometry.dispose(); layers.muscles.remove(o); }
+      for (const it of items) { await addMuscles([it.id], it.role === 'origin' ? mats.originMuscle : mats.insertionMuscle, alive); if (!alive()) return; }
+      const box = new THREE.Box3();
+      if (mesh) box.expandByObject(mesh);
+      layers.muscles.children.forEach(m => box.expandByObject(m));
+      if (box.isEmpty() && state.regionHome) box.copy(state.regionHome);
+      if (!box.isEmpty()) { state.home = box.clone(); frame(box); }
+      post({ type: 'attachmentsShown', bone, count: items.length });
+    }
+    // 一覧で選んだ筋を青くして名前を出す
+    // zoom: その筋に寄る(神経マップで1筋ずつ見るとき)
+    function focusMuscle(id, zoom = false) {
+      select(null); clearTags(); state.focusId = id;
+      const box = new THREE.Box3();
+      for (const m of layers.muscles.children) {
+        const on = (m.userData.muscleIds || []).includes(id);
+        m.material = on ? mats.select : m.userData.baseMat;
+        if (on && m.visible) box.expandByObject(m);
+      }
+      addTag('name', nameOfMuscle(id), box, 'name');
+      if (zoom && !box.isEmpty()) frame(box.clone().expandByScalar(Math.max(0.03, box.getSize(new THREE.Vector3()).length() * 0.35)));
+    }
+
+    function frame(box) {
+      if (box.isEmpty()) return;
+      state.center = box.getCenter(new THREE.Vector3());
+      const size = box.getSize(new THREE.Vector3());
+      state.distance = Math.max(0.18, (Math.max(size.x, size.y, size.z) / 2) / Math.tan(camera.fov * Math.PI / 360) * 1.35 / visibleFraction());
+      controls.minDistance = state.distance * 0.15; controls.maxDistance = state.distance * 6;
+      setView(state.homeView);
+    }
+
+    function setView(preset) {
+      const c = state.center, d = state.distance;
+      // right / left は体の右側・左側から(体の左が +x)
+      const pos = { front: [0, .05, 1], back: [0, .05, -1], side: [state.side === 'left' ? 1 : -1, .05, 0], right: [-1, .05, 0], left: [1, .05, 0],
+                    top: [0, 1.2, .001], bottom: [0, -1.2, .001] }[preset] || [0, .05, 1];
+      const place = () => { camera.position.set(c.x + pos[0] * d, c.y + pos[1] * d, c.z + pos[2] * d); controls.target.copy(c); camera.lookAt(c); };
+      // 回転・ピンチの慣性(減衰中の動き)が残っていると、視点を戻した後にずれる。減衰を切って一度更新し、残りを捨ててから置き直す
+      place(); const damping = controls.enableDamping; controls.enableDamping = false; controls.update();
+      controls.enableDamping = damping; place(); controls.update();
+    }
+
+    // ---------------------------------------------------------------- 選択・ラベル
+    const labelEl = document.getElementById('label');
+    let anchor = null;   // ラベルを出す位置(タップした点。無ければ構造の中心)
+    function select(mesh, point) {
+      if (state.selected) state.selected.material = state.selected.userData.baseMat;
+      state.selected = mesh;
+      anchor = point ? point.clone() : (mesh ? new THREE.Box3().setFromObject(mesh).getCenter(new THREE.Vector3()) : null);
+      if (!mesh) { labelEl.style.display = 'none'; post({ type: 'selected', key: null }); return; }
+      mesh.material = state.mode === 'body' ? bodyMats.select : mats.select;
+      const name = mesh.userData.label || nameOf(mesh.userData.key);
+      labelEl.textContent = name;
+      labelEl.style.display = 'block';
+      const info = names[mesh.userData.key] || {};
+      post({ type: 'selected', key: mesh.userData.key, kind: mesh.userData.kind, name,
+             muscleId: info.muscle_id || null, nerveId: mesh.userData.nerveId || info.nerve_id || null });
+    }
+    // 全身の名前札: 体の左右の2列に分けて上から並べ、線で構造を指す(中央で重ならない)
+    function placeSideTags() {
+      const c = screenCenter(), off = Math.min(230, innerWidth * .2), top = state.insetTop + 24, bottom = innerHeight - state.insetBottom - 14;
+      const sides = [[], []], body = state.mode === 'body', ml = body ? state.marginLeft : 8, mr = body ? state.marginRight : 70;
+      for (const t of tags) {
+        const p = t.anchor.clone().project(camera), x = (p.x * .5 + .5) * innerWidth, y = (-p.y * .5 + .5) * innerHeight;
+        const shown = p.z <= 1 && x >= 0 && x <= innerWidth && y >= state.insetTop && y <= innerHeight - state.insetBottom;
+        t.el.style.display = shown ? 'block' : 'none';
+        if (shown) sides[x < c.x ? 0 : 1].push({ t, x, y, ly: y, h: t.el.offsetHeight || 28, w: t.el.offsetWidth || 120 });
+      }
+      let lines = '';
+      sides.forEach((list, side) => {
+        list.sort((a, b) => a.y - b.y);
+        list.forEach((q, i) => { q.ly = Math.max(q.y, i ? list[i - 1].ly + q.h + 5 : top); });
+        for (let i = list.length - 1; i >= 0; i--) list[i].ly = Math.min(list[i].ly, i === list.length - 1 ? bottom : list[i + 1].ly - list[i].h - 5);
+        for (const q of list) {
+          const lx = Math.min(innerWidth - q.w / 2 - mr, Math.max(q.w / 2 + ml, c.x + (side ? off : -off)));
+          q.t.el.style.transform = 'translate(-50%, -50%)'; q.t.el.style.left = `${lx}px`; q.t.el.style.top = `${q.ly}px`;
+          lines += `<line x1="${lx + (side ? -q.w / 2 : q.w / 2)}" y1="${q.ly}" x2="${q.x}" y2="${q.y}"/><circle cx="${q.x}" cy="${q.y}" r="3"/>`;
+        }
+      });
+      document.getElementById('leaders').innerHTML = lines;
+    }
+    function placeLabel() {
+      // 答え合わせの札: 2枚あるときは、画面で上にある筋の札を上側に、下にある筋の札を下側に出し、重ならないよう離す
+      // 札は右端の視点ボタン(幅約60px)に掛からないよう、左右の位置を札の幅に合わせて収める
+      const sideTags = state.mode === 'body' || state.mode === 'muscle' || state.mode === 'nerve';
+      if (sideTags) { if (tags.length) placeSideTags(); }
+      const pos = (sideTags ? [] : tags).map(t => { const p = t.anchor.clone().project(camera), half = (t.el.offsetWidth || 180) / 2;
+        return { t, hidden: p.z > 1, x: Math.min(Math.max(half + 8, innerWidth - 64 - half), Math.max(half + 8, (p.x * .5 + .5) * innerWidth)),
+                 y: Math.min(innerHeight - 30, Math.max(40, (-p.y * .5 + .5) * innerHeight)) }; });
+      const shown = pos.filter(q => !q.hidden).sort((a, b) => a.y - b.y);
+      const hasNames = shown.some(q => q.t.kind === 'name');
+      shown.forEach((q, i) => q.t.el.classList.toggle('below', !hasNames && shown.length > 1 && i === shown.length - 1));
+      if (hasNames) {   // 筋名の札が重なったら、下へずらす
+        const placed = [];
+        for (const q of shown) {
+          const w = q.t.el.offsetWidth || 120, h = q.t.el.offsetHeight || 28;
+          for (let n = 0; n < 20 && placed.some(o => Math.abs(o.x - q.x) < (o.w + w) / 2 + 4 && Math.abs(o.y - q.y) < h + 4); n++) q.y += h + 4;
+          placed.push({ x: q.x, y: q.y, w });
+        }
+      } else if (shown.length === 2) {
+        const [a, b] = shown, h = Math.max(a.t.el.offsetHeight, b.t.el.offsetHeight) || 30;
+        // 上の札は anchor の上(高さ×1.3)、下の札は anchor の下(高さ×0.3)に出る。札どうしの隙間が6px未満なら下の札をずらす
+        const gap = (b.y + h * 0.3) - (a.y - h * 0.3);
+        if (Math.abs(a.x - b.x) < Math.max(a.t.el.offsetWidth, b.t.el.offsetWidth) && gap < 6) b.y += 6 - gap;
+      }
+      for (const q of pos) {
+        if (q.hidden) { q.t.el.style.display = 'none'; continue; }
+        q.t.el.style.display = 'block';
+        q.t.el.style.left = `${q.x}px`;
+        q.t.el.style.top = `${Math.min(innerHeight - 30, q.y)}px`;
+      }
+      if (!state.selected) return;
+      if (!anchor) return;
+      const p = anchor.clone().project(camera);
+      if (p.z > 1) { labelEl.style.display = 'none'; return; }
+      labelEl.style.display = 'block';
+      labelEl.style.left = `${Math.min(innerWidth - 90, Math.max(90, (p.x * .5 + .5) * innerWidth))}px`;
+      const y = (-p.y * .5 + .5) * innerHeight - (state.mode === 'body' ? 0 : (state.insetBottom - state.insetTop) / 2);
+      labelEl.style.top = `${Math.min(innerHeight - state.insetBottom - 10, Math.max(state.insetTop + 60, y))}px`;
+    }
+    // タップ(移動が小さく短い押下)で選択、ダブルタップで寄る
+    const ray = new THREE.Raycaster(); let down = null, lastTap = 0;
+    renderer.domElement.addEventListener('pointerdown', e => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; });
+    renderer.domElement.addEventListener('pointerup', e => {
+      if (!down) return;
+      const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y), dt = performance.now() - down.t; down = null;
+      if (moved > 8 || dt > 450) return;
+      const ndc = new THREE.Vector2(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+      ray.setFromCamera(ndc, camera);
+      // 筋タップクイズ(答える前): 筋だけを当たり判定にし、名前は出さない
+      if (state.mode === 'tap' && !state.revealed) { tapChoose(ray.intersectObjects(layers.muscles.children, false)[0]?.object); return; }
+      // 付着マップ: 筋をタップすると名前、骨をタップするとその骨につく筋を出す(周りの薄い骨は対象にしない)
+      if (state.mode === 'bonemap') {
+        const hm = ray.intersectObjects(layers.muscles.children.filter(c => c.visible), false)[0];
+        if (hm) { select(hm.object, hm.point); return; }
+        const hb = ray.intersectObjects(layers.bones.children, false)[0];
+        if (hb) chooseBone(hb.object); else select(null);
+        return;
+      }
+      // 層めくりの予想モードでは、答えを見るまで名前を出さない
+      if (state.mode === 'scene' && !state.sceneTapNames) return;
+      // 全身: 薄くしている層(濃さ50%未満の皮膚・筋膜など)は通り抜けて、その奥を選ぶ
+      const targets = state.mode === 'body'
+        ? Object.entries(bodyGroups).filter(([k, g]) => g.visible && display.layers[BODY_KINDS[k].layer].opacity >= 0.5).flatMap(([, g]) => g.children)
+        : [layers.nerves, layers.muscles, layers.context, layers.bones].filter(g => g.visible).flatMap(g => g.children).filter(c => c.visible);
+      const hit = ray.intersectObjects(targets, false)[0];
+      const now = performance.now();
+      if (hit && now - lastTap < 320 && state.selected === hit.object) { focusOn(hit.object); lastTap = 0; return; }
+      lastTap = now;
+      select(hit ? hit.object : null, hit ? hit.point : null);
+    });
+    function focusOn(obj) {
+      const b = new THREE.Box3().setFromObject(obj);
+      state.center = b.getCenter(new THREE.Vector3()); anchor = state.center.clone();
+      state.distance = Math.max(0.08, b.getSize(new THREE.Vector3()).length() * 1.6);
+      const dir = camera.position.clone().sub(controls.target).normalize();
+      camera.position.copy(state.center.clone().add(dir.multiplyScalar(state.distance)));
+      controls.target.copy(state.center); controls.update();
+      post({ type: 'focused', key: obj.userData.key });
+    }
+
+    // ---------------------------------------------------------------- 公開API(ネイティブから呼ぶ)
+    let loadToken = 0;
+    const studio = {
+      async setMode(mode, id) {
+        if (!atlas) { window._pending = { mode, id }; return; }
+        const token = ++loadToken; const t0 = performance.now();
+        state.mode = mode; state.id = id; state.homeView = 'front'; state.loading = true; window._pendingReveal = null;
+        try {
+          clearAll(); centerHits = new Map(); post({ type: 'loading' });
+          const r = mode === 'muscle' ? await loadMuscle(id) : mode === 'nerve' ? await loadNerve(id) : mode === 'attach' ? await loadAttach(id)
+            : mode === 'tap' ? await loadTap(id) : mode === 'compare' ? await loadCompare(id.split(','))
+            : mode === 'scene' ? await loadScene() : mode === 'bonemap' ? await loadBoneMap()
+            : mode === 'nervemap' ? await loadNerveMap() : await loadBody();
+          if (token !== loadToken) return;
+          state.loading = false;
+          state.home = r.box.clone(); frame(r.box);   // home: 読み込んだときの枠(視点を戻す・初期化で使う)
+          scheduleCenter();
+          if (mode === 'muscle' || mode === 'nerve') { colorDetail(); tagDetail(); }
+          post({ type: 'loaded', mode, id, parts: r.parts, ms: Math.round(performance.now() - t0),
+                 visibleMuscles: mode === 'body' ? (layerShown('muscle') ? bodyGroups.muscle.children.length : 0) : layers.muscles.children.length });
+          if (mode === 'compare') { const [a, b] = id.split(','); await reveal(a, b); }
+          if (mode === 'scene' && state.sceneSpec) applyScene(state.sceneSpec);
+          if (window._pendingReveal) { const p = window._pendingReveal; window._pendingReveal = null; await studio.reveal(p.correct, p.chosen); }
+        } catch (e) { state.loading = false; post({ type: 'error', message: String(e) }); }
+      },
+      setSide(side) { state.side = side; if (state.mode && state.mode !== 'body') studio.setMode(state.mode, state.id); },
+      // 寄った後(ダブルタップ)でも、読み込んだときの全体が収まる正面の視点に戻す
+      setView, resetView() { if (state.home) frame(state.home); else setView('front'); },
+      // 全身: 層の表示・濃さと、名前の札の設定
+      setDisplay(d) {
+        for (const [k, v] of Object.entries(d.layers || {})) Object.assign(display.layers[k], v);
+        Object.assign(display.labels, d.labels || {});
+        applyDisplay(); scheduleCenter();
+      },
+      // 筋・神経の画面: 名前の札を出すか
+      setLabels(on) { state.labels = !!on; if (!state.loading) tagDetail(); },
+      // 全身: 左右のメニューで隠れる幅(名前の札を重ねない)
+      setMargins(left, right) { state.marginLeft = left; state.marginRight = right; },
+      // 全身: 視点を回す(度)・寄る/離れる
+      orbit(azimuth, polar) {
+        const v = camera.position.clone().sub(controls.target), s = new THREE.Spherical().setFromVector3(v);
+        s.theta += azimuth * Math.PI / 180; s.phi = Math.min(Math.PI - .02, Math.max(.02, s.phi + polar * Math.PI / 180));
+        camera.position.copy(controls.target).add(v.setFromSpherical(s)); controls.update();
+      },
+      zoom(factor) {
+        const v = camera.position.clone().sub(controls.target);
+        v.setLength(Math.min(controls.maxDistance, Math.max(controls.minDistance, v.length() * factor)));
+        camera.position.copy(controls.target).add(v); controls.update();
+      },
+      // 全身: 一覧で選んだ構造を緑にして名前を出す。同じものをもう一度選ぶと寄る
+      pick(key) {
+        const h = centerHits.get(key); if (!h) return;
+        if (state.selected === h.m) { focusOn(h.m); return; }
+        select(h.m, h.point);
+      },
+      setTheme({ dark, scale, highContrast: hc }) {
+        highContrast = !!hc;
+        document.documentElement.style.setProperty('--label-bg', hc ? (dark ? '#ffffff' : '#000000') : '');
+        document.documentElement.classList.toggle('dark', !!dark);
+        state.scale = scale || 1; document.documentElement.style.setProperty('--scale', state.scale);
+        const keep = {}; Object.entries(mats).forEach(([k, v]) => keep[k] = v); makeMats(!!dark);
+        scene.traverse(o => { if (o.isMesh) { const k = Object.keys(keep).find(k => keep[k] === o.userData.baseMat); if (k) { o.userData.baseMat = mats[k]; if (o !== state.selected) o.material = mats[k]; } } });
+      },
+      setReduceMotion(on) { state.reduceMotion = !!on; controls.enableDamping = !on; if (on) controls.autoRotate = false; },
+      setAutoRotate(on) { controls.autoRotate = !!on && !state.reduceMotion; controls.autoRotateSpeed = 1.6; },
+      // 付着骨のチップ(例: 肩甲骨・肋骨)に当てはまる骨を強調する。空なら解除
+      highlightCategory(cat) {
+        let n = 0; const box = new THREE.Box3();
+        layers.bones.children.forEach(m => {
+          const hit = cat && (names[m.userData.key]?.categories || []).includes(cat);
+          m.material = hit ? mats.highlight : m.userData.baseMat; if (hit) { n++; box.expandByObject(m); }
+        });
+        post({ type: 'highlighted', category: cat, count: n });
+      },
+      clearSelection() { select(null); },
+      // 学ぶ: ガイド学習・層めくりの場面を出す。同じ場面(key)なら読み直さず、表示・強調・視点だけを変える
+      showScene(sp) {
+        state.sceneSpec = sp;
+        if (state.mode === 'scene' && state.id === sp.key) { if (!state.loading) applyScene(sp); return; }
+        return studio.setMode('scene', sp.key);
+      },
+      // 付着マップ: 部位の骨を出す
+      showBoneMap(sp) {
+        state.boneSpec = sp;
+        if (state.mode === 'bonemap' && state.id === sp.key) return;
+        return studio.setMode('bonemap', sp.key);
+      },
+      // 神経マップ: 神経の走行と支配筋を出す
+      showNerveMap(sp) {
+        state.nerveSpec = sp;
+        if (state.mode === 'nervemap' && state.id === sp.key) return;
+        return studio.setMode('nervemap', sp.key);
+      },
+      // 神経マップ: 筋の強調を消して、全体が収まる視点に戻す
+      clearFocus() { select(null); clearTags(); state.focusId = null; layers.muscles.children.forEach(m => { m.material = m.userData.baseMat; }); if (state.home) frame(state.home); },
+      showBoneAttachments, focusMuscle,
+      // 答え合わせ(筋タップ・付着クイズ)。読み込み中に呼ばれたら、読み込みが終わってから行う
+      async reveal(correct, chosen) {
+        if (!atlas || state.loading) { window._pendingReveal = { correct, chosen }; return; }
+        await reveal(correct, chosen || null);
+      },
+      setInsets({ top, bottom }) { state.insetTop = top || 0; state.insetBottom = bottom || 0; applyInsets(); scheduleCenter(); },
+    };
+    window.studio = studio;
+
+    // 答え合わせの後に表示の大きさが変わったら(解説パネルの上に収まるよう縮んだとき)、正解と選んだ筋が収まるよう枠を取り直す
+    addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight); applyInsets(); if (state.revealed && state.home) frame(state.home); scheduleCenter(); });
+    (function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); placeLabel(); })();
+    init().catch(e => post({ type: 'error', message: '読み込みに失敗: ' + e }));
+  </script>
+</body>
+</html>
